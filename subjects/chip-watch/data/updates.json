@@ -1,1 +1,2305 @@
-[]
+[
+  {
+    "id": "u-20261207-yle-finds-300-plus-middlemen-shipped-nvidia-parts-",
+    "d": "2026-12-07",
+    "title": "Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List",
+    "body": "Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List",
+    "why": "This sector explains how political borders dictate who can access the world's best chips.",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Tech Times",
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSS1BYnJuMkI4eHZWemtXLUhwREJHbmtoRUEwWHdkcWRycTFLay1nVEFOZ2Iwd3BDZ1JPZHB5QzZXd1MzZ0ZRYnhQY2s5RlJnejEtaEdLVVdBNHBJbElzREpqQ0pkTFlNdmhjRXo1a3kxN0I2cGdaclN3RVd0dTdMUkE4bFZEMmNvaG4xVlo2YjczZmJvVzA5c1dNYzZQZWV3NUh5RFJOcDlZdmpibW1CeDNBajVxMU5mOEdmUEc5UFllRFdTN1I1S1lBWEdzcmxXUTdlS0dJV01ZVUN5?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261207-remember-his-face-tsmc-leader-puts-ceos-of-asml-la",
+    "d": "2026-12-07",
+    "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+    "body": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "Supply Shock",
+    "companies": [
+      "TSMC",
+      "ASML",
+      "Applied Materials",
+      "Lam Research"
+    ],
+    "src": {
+      "t": "Tom's Hardware",
+      "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "TSMC",
+      "ASML",
+      "Lam Research",
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261207-tsmc-s-wei-tells-customers-to-stop-squeezing-him-a",
+    "d": "2026-12-07",
+    "title": "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+    "body": "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC",
+      "ASML",
+      "Applied Materials",
+      "Lam Research"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNmplNnVXZzJGcVE4S3F0WDNVMWMwLUJka3JFbnpSU2tzamVuMlY2ajluOXpVQnp5RlpXcHpYMWg4UUtJYlJHdGJ3QjhWUjBTMktaVDVOX3QyNTdRQWN1V0ZKTkkxc3JFbDFpN0FZQUEwSFFSd1E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "TSMC",
+      "ASML",
+      "Applied Materials",
+      "Lam Research"
+    ]
+  },
+  {
+    "id": "u-20261207-google-exploring-potential-data-center-build-in-de",
+    "d": "2026-12-07",
+    "title": "Google exploring potential data center build in Delaware County",
+    "body": "Google exploring potential data center build in Delaware County",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Google"
+    ],
+    "src": {
+      "t": "WTHR",
+      "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNYjZKTUE4ZW81RXU5RGpsMGZzYW0zcDdQUjlscFo5cDBWUDRLaERtT0FWZnZnc3hxdkI3TF9BZ21Ob29kSnR0WC1JcnhqTnJUNnlMSnFVLTdoNGNpcEExQ2psakVZUzdaQ3BTeXJ0cG1wN014b2d0TnNJV2IyQ2pvTUFWYl90SEdTaXAwOEtQQUJYNTkwalF2Ul9MUm9fMDR3OFpKUktYLXVWX1RacnVMdnhUYk5td0lYXzdJQ0lKZjQwODBaYkp1RVhJOEdQcl9JVFJzVHQ5Yy1kQUdROVNwV0xUTXpEX1AycW5MV2dRcVlKWmNaalg1dFZDcWhJNWZKQkNJNGUtNkFVcFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Google"
+    ]
+  },
+  {
+    "id": "u-20261207-miraini-s-first-half-operating-profit-doubles-on-m",
+    "d": "2026-12-07",
+    "title": "MIRAINI's first-half operating profit doubles on memory and car-chip demand, but a ¥6.4bn accounting gain lifts net profit",
+    "body": "MIRAINI's first-half operating profit doubles on memory and car-chip demand, but a ¥6.4bn accounting gain lifts net profit",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "MIRAINI"
+    ],
+    "src": {
+      "t": "Tokyo Brief",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnpCc1Fmcm5uZzNLd19mTm8zYlFxWHZrcUtGb3p5NXAtNlF2d2xva2E1SGxLWVpWaENQTjNrMURIenpxSk55M0h1cmJYNWtxemZmNDJSYkViRVRCQ1czWlFVbVFwdE9GOWRfaE9ZeHhVSUV5bjFxTEk3aXd3eFJPV0pYNlp5RC01SUU2b2xTVQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "MIRAINI"
+    ]
+  },
+  {
+    "id": "u-20261207-ai-chip-demand-surges-southern-taiwan-science-park",
+    "d": "2026-12-07",
+    "title": "AI Chip Demand Surges, Southern Taiwan Science Park Revenue Tops NT$3.24 Trillion in First 10 Months, Setting Same-Period Record",
+    "body": "AI Chip Demand Surges, Southern Taiwan Science Park Revenue Tops NT$3.24 Trillion in First 10 Months, Setting Same-Period Record",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Southern Taiwan Science"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FMkNRZnhVcnI3YXU5N3FDRzE2ckpQQ2RnQldIeWZYUmZiYUtkcmhIc3lpcnFIUW4xUkxjaXhqSTdaSTZHSUNKRUY1dk1ETWo3NkRzZEY1MnozZldLeHkxLW9ncWJBTDZpVDdvMlhqTllBSmMxdmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Southern Taiwan Science"
+    ]
+  },
+  {
+    "id": "u-20261206-amazon-expands-custom-silicon-portfolio-with-train",
+    "d": "2026-12-06",
+    "title": "Amazon expands custom silicon portfolio with Trainium3SR and Graviton5 instances",
+    "body": "Amazon expands custom silicon portfolio with Trainium3SR and Graviton5 instances",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon"
+    ],
+    "src": {
+      "t": "TechGig",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTlRpelJLazRCMGcyN1RFbjItX0p1S3lKRGlVTGRBTEY1cnE3TkU5c0ZBbzFhVVFVeVo5NHdiUWp0Q2pnd2Z6RVNtV3VqYTJOYmQ0VVdhT2c3UEdqeERSSEVCVXlnVm1Bd0YyWlVlQlowTks3WUZ4QmpVemlDdENzQjE1QjVHRGp2Mkxzckg2bzVmZjJUXzJYX2lEbjd2WXNKUkJ1cUlkaXN6YWNPZ0xuRUxQa2U5TnVoTkxNUzJPcUdDMGdDa3NOemZpQkZkOXdxZGfSAdcBQVVfeXFMTXlKZ1owWFM5V29PU0FsMnQwbnVUMEdNWkstcERNczQzT1k0TXFDRmhtNk9QQjZ1bnR6ZkFrR1VDcWJIOXJrNG1SREN1U2w3U1hqaU5WeEtYU1M1NDQ3cGZZcE1rWUx1WWh5bjZPQUVBREcwZnhIODBER1pCTXpyQ0hhcG9JRWQ3OW5QODZYTFZrMWItZzQtMU51Nkk1NXRVY09Rc3NEbXNxRnBsYXRUS3drUjc3UXJtbW1vZlVIWmhtZHdlbzE1c3dLZzFZcFhIVEE2dl82Q2s?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Amazon"
+    ]
+  },
+  {
+    "id": "u-20261206-move-over-nvidia-google-tpu-vs-amazon-trainium-tak",
+    "d": "2026-12-06",
+    "title": "\"Move Over, Nvidia\": Google TPU vs. Amazon Trainium Takes Shape",
+    "body": "\"Move Over, Nvidia\": Google TPU vs. Amazon Trainium Takes Shape",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Amazon Trainium",
+      "Google"
+    ],
+    "src": {
+      "t": "Seoul Economic Daily",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmpZMG5qbEFzSEdGZ0RtN0FFbmtPUEZNMU1JbHhQeldWR3NHWkJLRVpjVUlMVHFPSjhraDZBeHJVbUZiQmMxTHNQZDJ1d25rMXdBd0NDaG5HYm5uZk5vUGtQdVhwaEVXcTRUMFZfM2JWLVByWnF1TWQwZXpUYnF5QWozSDBSMW1WYzZzXzRQUmE4YnNTTUZoekp4TnBqaDQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Amazon Trainium",
+      "Google"
+    ]
+  },
+  {
+    "id": "u-20261206-marvell-mrvl-pre-earnings-aug-26-google-custom-sil",
+    "d": "2026-12-06",
+    "title": "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report",
+    "body": "Marvell MRVL Pre-Earnings Aug 26: Google Custom Silicon $120B Agreement, Q1 $2.418B, Q2 $2.70B Guidance, Aug 27 Report",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Google"
+    ],
+    "src": {
+      "t": "TradingKey",
+      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaGRfZmFzdVpTVVRNZlIxY21QZGJrMWsySFE2bnV4VjhQRmRLTklDN25JZ2hzWTZ5cEw4VFJLT1E3aEVMX1J5V1d4T0o3V2N4YnNaX2dyd1loUXczXzlITVFqYXplSVZleHFDSkU2ang3aVJkNmlvLVlYR3FXcFBPdGdWMG43VUw2UGFUejlDZkI1elZmY3VIVmwyQjhTVlhnSGp5Yy1SY0JHakc0cWVLNEZpMXJYOXZJcTFkNlZWd2w4ejV1Tl9ZYXJ3U01UNDN4YnhBRTVhU2FhdFloaG83a2pMSTZHUlU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Google"
+    ]
+  },
+  {
+    "id": "u-20261206-coalition-warns-of-environmental-impact-from-data-",
+    "d": "2026-12-06",
+    "title": "Coalition warns of environmental impact from data center build-out in Indiana",
+    "body": "Coalition warns of environmental impact from data center build-out in Indiana",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Coalition"
+    ],
+    "src": {
+      "t": "Lebanon Reporter",
+      "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQM0xlaG9CNUxfeE5RLVJzOS1ycGtCWlJzWnRFbEIzam1oaDVneFBja1JGTkJPdDJLTUJTVWNZaFUtWTJ2VFJGcm1qTS1SdmdGNDBpSl9ZRnVqbkNGWmREdWFVRXFPWW9wb3lTTTNkcGl6V3FSNE5nTndXdTB1QjJsSkw5ZnRIYkFMTU5GTnNUMHdVUDJHN3FhclFZeDNlM000WGlRUmk0b0pkZENKYnItMjZtdnVUaS13TXBveHBZaXNtemJSbDk5Z0o5aVZHRzNwdGZOZ3V4Z2RzY0VVNHBIbmtvdGFDYk5IdWd5a1Zn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Coalition"
+    ]
+  },
+  {
+    "id": "u-20261206-south-korea-exports-forecast-to-reach-1-4-trillion",
+    "d": "2026-12-06",
+    "title": "South Korea exports forecast to reach $1.4 trillion in 2027 on chip demand",
+    "body": "South Korea exports forecast to reach $1.4 trillion in 2027 on chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Korea JoongAng Daily",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaHc5SEpYUkJTT2c2ckdhYXA5bm5sMFotRE9KRUdBcWlCdFRKM1RFNHNEZWZmcFVTWEJlMUQyajZoalRQMTd2WnFVZDVuQTdDUF9wbWZ3b1AyVnFjN2hJSDVqanVxbGZqU1U0eVlpY29BQk5ZZTBqY0J1dUhxZmhXMTNRUjlxNlpRREJhN0J3bjBUcmtUSVFkQXhGb0g3UWk4emF4eEk4UzNnZjRkeXNqU2ZoMWVIS0Q3Zjlv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-amazon-web-services-cuts-data-center-build-time-to",
+    "d": "2026-12-06",
+    "title": "Amazon Web Services cuts data center build time to about 12 months",
+    "body": "Amazon Web Services cuts data center build time to about 12 months",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon Web Services"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BQ0l6T09HZEZvVmphTVdPWk13ZDhCTDlGamhMT1NVMXYxU0pkUDRWbFNsMG40T2VVcDBxNmNrSnV2R1Q0TlNMMVVfQU8wQndBUnprLWFuc3NITGpFZjZfcGZMV0FhcWNGOTFMaE9RM0RQRXZnbWVTMw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Amazon Web Services"
+    ]
+  },
+  {
+    "id": "u-20261206-aws-says-it-cut-data-center-build-time-from-30-mon",
+    "d": "2026-12-06",
+    "title": "AWS Says It Cut Data Center Build Time From 30 Months to 12: What Matt Wood Claimed at re:Invent",
+    "body": "AWS Says It Cut Data Center Build Time From 30 Months to 12: What Matt Wood Claimed at re:Invent",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "explainx.ai",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXpRTE9IT2dlZkNiTTVGQlZMV0w1ZUNsbGVvOWlvNzRZU2QtbDdFVENkMVh5OGxkS0pqM1dBeks0aVJYVzR6M3JZLUR4bkxZVl95ZGFQZW1oall1c0VaNk5WaER4RGF1bThyalVBM2RHQlhGUXFBR1VQUHYwV1REeW1yNlhmQ2UyZTlxNC1aSXUwdzF5RG52RTcxb2E3a2s5ZG1QY3IxUjBmLUVoeWdQUGZLaGplZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-global-semiconductor-industry-faces-new-challenges",
+    "d": "2026-12-06",
+    "title": "Global Semiconductor Industry Faces New Challenges as AI Chip Demand Reshapes Supply Chains",
+    "body": "Global Semiconductor Industry Faces New Challenges as AI Chip Demand Reshapes Supply Chains",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Global Semiconductor Industry"
+    ],
+    "src": {
+      "t": "Bold News",
+      "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1ZnT0xTZ1FKUnctcG1STXY1V05ObVZpTmhSSFEtU2tlTmFUN3pPY1B3bUJEX0xMb1A3WnhLR2pQMzc3TDBwNW9JdkdPcDdERGQ4aGZPSkZNYWNrS21WZFRJX1R0SjIyamxyclZtSWNaZU0yUWV5SmFUUWdWQ1dsNzlrdHJmVDd1eThwVEN0bWdsa3dXZDBWS3BHTncyS09xN19zN2FLQWJ1amZnZExjaGVONktKTm9EUmcw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Global Semiconductor Industry"
+    ]
+  },
+  {
+    "id": "u-20261206-lutnick-says-u-s-will-manufacture-half-of-its-chip",
+    "d": "2026-12-06",
+    "title": "Lutnick Says U.S. Will Manufacture Half of Its Chip Demand",
+    "body": "Lutnick Says U.S. Will Manufacture Half of Its Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "www.tokenpost.com",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xNGVYRTFxbGFkZVRZSFNTc1JzaWxkZ2NaLUZXWlVybWpNdWlJX3lZaHFON2U0RlozZE9JejlmSnlrcVFza05YS0tQRTVnd3U5bXBFNk5HLXAtRk0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-aws-says-it-can-cut-data-center-build-time-to-abou",
+    "d": "2026-12-06",
+    "title": "AWS Says It Can Cut Data Center Build Time to About 12 Months",
+    "body": "AWS Says It Can Cut Data Center Build Time to About 12 Months",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "www.tokenpost.com",
+      "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBpcGpBYnJlbUZvU1dBM083aGwtSkFJNnRfSVlNNFdja2MzR21BX1J2VkRTa2trWHRaUUpFZHk4R2FiWENqMWRXQnN1Ylh6VlNhQlRKTjZCZTVOWGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261206-aws-cuts-data-center-build-time-to-12-months",
+    "d": "2026-12-06",
+    "title": "AWS Cuts Data Center Build Time to 12 Months",
+    "body": "AWS Cuts Data Center Build Time to 12 Months",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Data Center"
+    ],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTHNmWGdzOFdLMFF2TW9ZMHNob1h1QjNOLWRvWkUydEJkZ2txaUNvZmtxY2NKVWtCRjF5OFhTbTZjcC1kN21WdVFUbGF5MUdXQ3k0VkVQZ3lFdkFINklMSGJnMkZxRTRQa2JINVBCbVduWXJGNG1ma3J4MXU2eHB1azJOa0tFN1RMenhv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Data Center"
+    ]
+  },
+  {
+    "id": "u-20261205-tsmc-to-invest-100b-more-in-us-chip-infrastructure",
+    "d": "2026-12-05",
+    "title": "TSMC to invest $100B more in US chip infrastructure",
+    "body": "Taiwan Semiconductor Manufacturing Co. today announced plans to invest an additional $100 billion in its U.S. operations. Chief Executive C.C. Wei detailed the initiative during a groundbreaking ceremony for the company’s fifth stateside fab.",
+    "why": "This sector reveals how fab owners monetize their assets and where the real profit lies.",
+    "sectors": [
+      "foundryeconomics"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC",
+      "Taiwan Semiconductor Manufacturing Co"
+    ],
+    "src": {
+      "t": "Silicon Angle",
+      "u": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "TSMC",
+      "Taiwan Semiconductor Manufacturing Co"
+    ]
+  },
+  {
+    "id": "u-20261205-musk-s-terafab-could-need-100-euv-machines-asml-se",
+    "d": "2026-12-05",
+    "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+    "body": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+    "why": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXZsTFI0enI5ckhBYjNBbG9KZEp0c3VQcllVdnFsQThxWnF1anIzOE42ZS1KdDI2LXg1cWJJVVhhdVVKclByWkdZakcwb0JldzZpblpvek9kZnE4Yl9HeHdld3AtOWR0dlRENWxQekVlWXVULVNRQmhwQjZpZGJrelViQW5hOFlWblVacnA4TS1tc0lkenJtNTh3Tk9jb2hkdktzUXgzSjNQR3pqYVNJNTl4RnZ3WldNMDE0TTNadDIxQWxjWVlaZExIUUFfTU1NMFQ4Ng?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "ASML"
+    ]
+  },
+  {
+    "id": "u-20261205-meta-google-tpu-deal-2027-plan-vs-nvidia-s-million",
+    "d": "2026-12-05",
+    "title": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions",
+    "body": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "shattered.io",
+      "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOENTRWlCeGJ5QWlvaGVTWXZ4MWVjTkVNbExfNE8taWhmWGVtd0JNeVlhaERtZ1JLTjJJdjgwd3VCakFvT0pDRGRTdXpuNVR3TkV1M05TWkZPVWdnblRDa0ZuZmtEcFpfLXduZUlSMUpiVmRXY3BETEdENXNNNHFybUx5VU9GZnNjWC1kWA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261205-huawei-ai-accelerator-roadmap-highlights-ascend-96",
+    "d": "2026-12-05",
+    "title": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin",
+    "body": "Huawei AI Accelerator Roadmap Highlights Ascend 960DT & Ascend 980, Starting In Q1 2027; Up To 384GB Memory, 38.4TB/s Bandwidth To Outpace NVIDIA Rubin",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Huawei AI Accelerator"
+    ],
+    "src": {
+      "t": "Wccftech",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWUFkYlRheXlROExxVVBtdjVZMi1MYjVEcFc4TDlCNmxhd0t2dFdieXJLM1VWNjNudkhEdU9XdXltajg1RDRuOVdRS0JQc0k2YjVXTENpdEFaN0cyWnF0X09OVWp3cnhPQXRNWllrYVRzdlhsUTc5TDJGQnVXbHZraHV3TTQxaU1naUHSAY8BQVVfeXFMT1Q5QVMwMG82OHZEd29UcjF2MmtxZ1ZXZWRCQmxsdEp5WmdvNkJsWmJQREVRa3F4SWNUOFVjT1hiOXFCXzV3cG9EQWpVdmc2VXA0S3lUR0liNmxKVHdsblVlT3dZMlhPYjFmZkJveE5qZVJpYnNZYTZFc3BkamlDWVBCdmJWNWlZWHJfSkFybFk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Huawei AI Accelerator"
+    ]
+  },
+  {
+    "id": "u-20261205-applied-materials-vs-nvidia-50-4-vs-74-8-margins",
+    "d": "2026-12-05",
+    "title": "Applied Materials vs Nvidia: 50.4% vs 74.8% Margins",
+    "body": "Applied Materials vs Nvidia: 50.4% vs 74.8% Margins",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "shattered.io",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX01wODdDQlRMRFdqRy1SQ1RlemVBMUJBQWhRVktNM1RJM2JybU1wd1UxYkNuREZMWDBMdzU1ZmloUW9nODFGQnZBc045OF81X3BSbE9sTlJ0WEVMQUdZdkdwZGhBQ1FuTVR0aTdnQ214bFpQUWNzMlVTbjYxQzBKdFFONXlBcXpZbFFFMGwyWWJ2RnBybG53Y1d3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261205-applied-materials-is-up-20-in-a-year-stacy-rasgon-",
+    "d": "2026-12-05",
+    "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
+    "body": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFo4UFo1aUZsMHd6QXVuM05VaFZMZmxSS3pyWmVzMHFvXzU4MUc1Umx0OWVQY3N2UTlNbUlZTW4wTGd4UDVwT21zSXhlM2NIVWZUZjBld1ZUTkFOeFk4bjVzS0QyNVBBMWZHaW1BT2ZKOUg4VGFyd2dkU3pkWXJNNWJvdzBTcENJVEJXS25qLXVqZ01nXzRWMWRpdE43eU1HQ18xRzZFdkNWSlR1R0ZjejRzeTdlcDdaNm9xbUV2U0J2QkxSeDdKNA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261205-micron-revenue-soars-379-amid-ai-data-center-build",
+    "d": "2026-12-05",
+    "title": "Micron revenue soars 379% amid AI data center build-out",
+    "body": "Micron revenue soars 379% amid AI data center build-out",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sZ1FmY1ZjX2lndWl3R1lpNVBIa0xWNW80Z0t0LWQ2QmdPZVdqU0xiS1Y0TmVpRG5Yd3U0RjdCb1h6My1yLXJWamxiOXRuYjlZWU5kY2FiOFJJNDRqZ0JCdWY5M08wN2VFLTdMZ3g3ZnBHOWoxUGJJ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-nvidia-openai-earnings-revelations-send-tech-stock",
+    "d": "2026-12-04",
+    "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+    "body": "A pair of reports about Nvidia Corp. and OpenAI Group PBC set off a broad selloff in tech stocks today. The chipmaker’s shares dropped almost 8% after sources told Semafor that it will “likely” miss a key regulatory deadline.",
+    "why": "This sector tracks which players are actually winning the arms race for AI dominance.",
+    "sectors": [
+      "competitivelandscape"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "OpenAI Group",
+      "Semafor"
+    ],
+    "src": {
+      "t": "Silicon Angle",
+      "u": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia Corp",
+      "OpenAI Group",
+      "Semafor"
+    ]
+  },
+  {
+    "id": "u-20261204-uk-ai-minister-kanishka-narayan-unveils-uk-india-a",
+    "d": "2026-12-04",
+    "title": "UK AI Minister Kanishka Narayan Unveils UK–India AI Accelerator, Maps Chip & Cyber Ties",
+    "body": "UK AI Minister Kanishka Narayan Unveils UK–India AI Accelerator, Maps Chip & Cyber Ties",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Maps Chip & Cyber Ties"
+    ],
+    "src": {
+      "t": "Business Today",
+      "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWUpQa3pOOE5PUFpOcjY0dWh1VVo3NHZ1d016TkNwOTVMN3ZZWUZLMkR2S0lzUzFtbWxad3BiUEdncXlvRlh0UzlwVXB1MTFlcWxZd1czcXp2a0ZpdmZzaVRMcWlHMExhSEt0U0VsbTlyWEY4d25tTXZ6RXE2MFZfSUc0UXBBNXNaSlRKa1J2a21IYzJYT3o0aENCcUlnY2hxVDdzeWdmVHU2YURienRfR2tpaGc0VG1kODhUQzU0Q2NlUG5QVUtvMlZCMlYyU1lKVTd0TFhOcmNDSHN4d0wxeURQdWRXU1dqNk5jWkI3RDg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Maps Chip & Cyber Ties"
+    ]
+  },
+  {
+    "id": "u-20261204-applied-materials-sinks-6-lam-research-down-7-as-o",
+    "d": "2026-12-04",
+    "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+    "body": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Lam Research"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDQzcEltWHZDdEhLbkprcl80UjRDQWJhVWJQUTc4Qml0cE5Da1JrMkN6UzdBWGhpTE84b2FvLVJUeGluRmJESDhWT1N3dmFMZkpqa1JZRVluckRQaUNpZDBOMFlCVlhOME4taDhhekthQVR0NVUxYmJVM09qQ2h3OVNNNHNLdkdxQU15SEpwNEQ3LXBXeTdQYk5DU25TMUIzcmZNQTEyal9vMzZ4UlpwTzF5OHBmY2s?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Lam Research",
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261204-applied-materials-declines-amid-broader-semiconduc",
+    "d": "2026-12-04",
+    "title": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+    "body": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Semiconductor"
+    ],
+    "src": {
+      "t": "재경일보",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaWtPSTNvMjZCZnhTMUZYc01UTFhJcjB3TlVmWEh4aTlMUXJhdVZWQ2M1d2swOTFLR1RNR21iT2hUMEJZRDZMS3BHamE3MEdodGEzUEZsamhvWnJkWEdNOFV3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials",
+      "Semiconductor"
+    ]
+  },
+  {
+    "id": "u-20261204-amd-stock-falls-9-as-openai-revenue-shortfall-thre",
+    "d": "2026-12-04",
+    "title": "AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand",
+    "body": "AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "AMD",
+      "OpenAI"
+    ],
+    "src": {
+      "t": "Beinsure",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR18xRG1SOTZHZS00dDdkTkZPQlJvT2k3bTFLOGVPUzNOemw0Zm50bWdfdGc5ektrUFJPYjgwTXVBMGhfX3FSb28xOEVCdjZIQnRveVBuRW5mUW5pcUJGUnB6UEFLTGxFYUt2QUtBZ1J3QXVQUWphUTc3LUIySVhzQW9pdDlVR3R3X3EzNTZWS1A4WXpxM3JRMElQWkdPUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "AMD",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "u-20261204-data-center-build-out-could-erase-years-of-environ",
+    "d": "2026-12-04",
+    "title": "Data center build-out could erase years of environmental gains in West Virginia",
+    "body": "Data center build-out could erase years of environmental gains in West Virginia",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Register-Herald",
+      "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPX2ZaaFFvY1NQUkdhVERFY1BIY2UwWDNLOWRTaDBoTk9fN0wyZ3RoRHM3cVMxTzZTZHozVDVQM29FUmM4emc5MFZlR19mM1M0Sm5tQjRXZFR1ZnltcDZaRmRUWTNVQXYwaWp2VGdla2xhT1plQVJtSUlJSDNsd1dXM010TlpYVnlWa1V1U0VWT3NXdzdqemIzeU5NYVl2UGFqMEVpd0EyblNCYTlaTHJ0X1pTX2JtRF8xM1NIMXUwc0hWZVJDaEJlcXhLTDJQSmtKZHd0cEVJNE5ldzVobHhhZ1BocXR0VTUyZGc2ekVkMnhQcDA3YWJ4aDNaZGdWMmNzcHZCQWFkamQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-tsmc-poised-for-growth-as-apple-and-nvidia-drive-c",
+    "d": "2026-12-04",
+    "title": "TSMC poised for growth as Apple and Nvidia drive chip demand",
+    "body": "TSMC poised for growth as Apple and Nvidia drive chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC",
+      "NVIDIA",
+      "Apple"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMickFVX3lxTFBrMnAwVHAxOGZIc1VaS1htVGpkUThMUHNvWHBZQ3pabFItc1BxeWt3eUN6RkNoejVlMGlHTlN1MVYwUFhiUjEzQXV4cU1fXzVJZGZRWERZTHp2VDBtZWt4Nk04VVl6NjFxV2o1UGFZVXdtUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "TSMC",
+      "Apple"
+    ]
+  },
+  {
+    "id": "u-20261204-samsung-identifies-11-us-sites-for-semiconductor-f",
+    "d": "2026-12-04",
+    "title": "Samsung Identifies 11 US Sites For Semiconductor Fabs As AI Chip Demand Grows",
+    "body": "Samsung Identifies 11 US Sites For Semiconductor Fabs As AI Chip Demand Grows",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Electronics For You BUSINESS",
+      "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNjJCbzNtWThFdFZCcE12N0d1X0YzS2RuZDNTVkJuNmdWdWxTNUpjNWlfSUw1SFJnVFMxMThEOFQ1MjFwb1lCck9QX3BEaDVhdDQ1aVhjanlEZmM0MVBiMklGdDNnM3lNemNDdHU2T1dkS2NZWS1lalB1dVNJM3ROeXpkVkk3QmRMME1xcGQxdUhYNTZ5WmE5NXoydi11UHl6bzNVWmplTy13RmFFUGZjbVJReE85ZmtucjhEWGd4Yk5IOUF0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-mike-rowe-ai-data-center-build-out-faces-skilled-t",
+    "d": "2026-12-04",
+    "title": "Mike Rowe: AI Data Center Build-Out Faces Skilled Trades Shortage - News and Statistics",
+    "body": "Mike Rowe: AI Data Center Build-Out Faces Skilled Trades Shortage - News and Statistics",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "Supply Shock",
+    "companies": [
+      "AI Data Center",
+      "News",
+      "Statistics"
+    ],
+    "src": {
+      "t": "IndexBox",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUjZnVmdvcVE3cV9RX3Q0Rll3THB4MWdHVkZ3REEyTWUybU9GLWJCVllVZDBxMmtDcWpVN25Na2pwbEZ0V2I3RkFLTFBrXzd1VXhkYUwtbG0xM0pkalBaeWlnOEZXQ1drcm43eXNoVW80UnAzQ3RhNnhJU2tBMV8zVlRtYjZlSDFkcWItTnBwNV9Sek13TjVraUZSUzhrQkQySUdQbTdwUHFuMm0w?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "AI Data Center",
+      "News",
+      "Statistics"
+    ]
+  },
+  {
+    "id": "u-20261204-terawulf-stock-wulf-slides-on-5b-bond-sale-plan-to",
+    "d": "2026-12-04",
+    "title": "TeraWulf Stock (WULF) Slides on $5B Bond Sale Plan to Fund Anthropic (ANT) Data Center Build",
+    "body": "TeraWulf Stock (WULF) Slides on $5B Bond Sale Plan to Fund Anthropic (ANT) Data Center Build",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "TipRanks",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTmdyR2ZSSmNqWE1XZXh5QW95akVaNVJrNThMV0lJd09sd0x6Q2NkQ1I1dXNQejZ5bmlNWG5rTkJVTkl1eGdmZ1pqSUpkbWh0OWRXRXdLUFRacVVBS3ZoeEMxMjJ6TFR4cEdhMHI4cHozQzZSZjJKOUVUN20tUGlPeEthWWlaY2szOWplTURIbTJjekVmN2pORFdCb1NDYWgyNlI3emVwNUtXWEcxQlppUExjREV6TjNU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261204-marvell-raises-forecast-on-ai-chip-demand",
+    "d": "2026-12-04",
+    "title": "Marvell Raises Forecast on AI Chip Demand",
+    "body": "Marvell Raises Forecast on AI Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd0VGYlhpWHZrVkdNVUVuWjhuQ29zay03WEJ0VnMzTkREUklGelVtazZ2Yi1qTllrRG5tUkZFREdDdmxMRGxsNW5DVngtamc4enM4a2RQZEEwSFdic3lwT1JJSTJRclM5bDQtemFtN25qVk8yeFhRMHROQnRBelVqeFQ5ZnVGS2M5NVBSdjlObm9sMFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-tesla-tsla-terafab-reportedly-orders-100-asml-euv-",
+    "d": "2026-12-03",
+    "title": "Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+    "body": "Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+    "why": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML",
+      "Tesla",
+      "TSLA",
+      "Terafab"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS1hlMGdrcXFGYVZ0SnN2dTVJVmRDYk80cThrWmFJeFl4bnpHcG5sOG1CanlXZG1KZUZMSUZuWjZhUWp2OEF4Ny1sQUdDaUw2RU02Z21YY2xBSzVRXzRBT0ZiRUF6T3pvd0JWMGVhb01zNFNqMFlETTYyV0pOUkZKbmdwRVQyVUlxT1gyT3Y3am1lanFKbHg3U3BFMlJZTV9IZDVuV1A3aHhrS2I5cG5EU2gyU1Y?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Tesla",
+      "TSLA",
+      "Terafab"
+    ]
+  },
+  {
+    "id": "u-20261203-tesla-tsla-terafab-plans-100-asml-euv-machines-in-",
+    "d": "2026-12-03",
+    "title": "Tesla (TSLA) Terafab Plans 100 ASML EUV Machines in $40B Chip Push",
+    "body": "Tesla (TSLA) Terafab Plans 100 ASML EUV Machines in $40B Chip Push",
+    "why": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML",
+      "Tesla",
+      "Terafab",
+      "TSLA"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVWc3Ujl3QzlpRDRHcWRZdnJqbTQ4anE1bkpUNzFUaVBUQ0lPbFN5WnFzQmpBbVZuUjVvdXdpQndYN2FGeF96ZEk1OThGMlc0UVhvM2w0bm92ZVhoOHhTNUlRYmViV2dxYnBVT3dNZERPWGtXR1A4Rkl5Y1c3azQtaUJPNE1VbUI5MWNSa1plSmFOZVF0QmlKZ25tVVdTZzZuMW1NQg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Tesla",
+      "Terafab",
+      "TSLA"
+    ]
+  },
+  {
+    "id": "u-20261203-why-a-10x-surge-in-ai-agents-is-reshaping-custom-s",
+    "d": "2026-12-03",
+    "title": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud",
+    "body": "Why a 10x surge in AI agents is reshaping custom silicon for AWS and the cloud",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "SiliconANGLE",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcjJmWUFYRUdNSlRxUFBzUUpvRjBPSGlGcW5pRUNIUHB2SUtxSnl4d1pNdkFYRVNSUU9ZQ3NoazFfdXlrUVdfMWRGd0NmeWFna0NJMFkwZXFiM291S01INkVheGpiLUlwcy16dGZfUm54VnVYRndLbVdrRkRlLVJna2lMc05FeFZWOVM3ZFc0WE5Ra0gtdkRB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-asus-launches-intel-arc-pro-b70-powered-ai-acceler",
+    "d": "2026-12-03",
+    "title": "ASUS Launches Intel Arc Pro B70-Powered AI Accelerator at Around ¥350,000; Four-Card Setup Delivers 128GB VRAM",
+    "body": "ASUS Launches Intel Arc Pro B70-Powered AI Accelerator at Around ¥350,000; Four-Card Setup Delivers 128GB VRAM",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Intel",
+      "ASUS"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oQTlaMnpPWXkxRTE2UGR5ZkdWWFc4MzZMSXNxRDg1NlZ2THRib0ZOMGNNMnFsZWY1TnFoS2NReWhaRzhkRGN1N1dyTVcwZnpwUEFyeWdrd0FwMUdwSEZUWHgzWlRKdkRLSFlTcnBMdHIyc3dEVHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "ASUS"
+    ]
+  },
+  {
+    "id": "u-20261203-amazon-unveils-open-weight-ai-model-ergo-and-new-c",
+    "d": "2026-12-03",
+    "title": "Amazon unveils open-weight AI model Ergo and new custom silicon chip",
+    "body": "Amazon unveils open-weight AI model Ergo and new custom silicon chip",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "TechGig",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjdvd3JCT2ZqRDBwX1g2bmQtVHNGNG5HbkFrUG5JRWZ5SEczUlctQ29pRVZlTFl3VzRvLVV3YkxiN2xYYXpFMzdqWVd6MkRWNDUyamhGQ1JGZWFWQ3J3UWpHVU1jQ1lhVU5SZVZHUU9uS0hDR3BZU05xcV84VzExTm04SmRRWmxCWEJ2eTFFdm1HNTVtTDAtTW9iQlFGeW9pSHRnemRrOVQ2UdIBrwFBVV95cUxPdzlfcmJ3UkxzXzY2OGUyTzRMY0xHVFROa3pzeTVMVm9KZ3EyZUZQR1ZvZlJOWkQtTnEwbmNTcFNTclpxeW5tVXVZUl9rVjRjZUV6V0dNcGtURDdjbC03c0Zxd2haRzV1Y3NNZ2owdV9lRnJzeXE5b2JTSWxJejhDMmMyZW1kQk8xM293aGE4dkxNTWNuUHpuWDY2dDNuMGxHZzlPRVdGZ1dmTkZnX2Zj?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-meta-nears-deal-with-google-s-crux-ai-to-lease-375",
+    "d": "2026-12-03",
+    "title": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition",
+    "body": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition",
+    "why": "This sector tracks which players are actually winning the arms race for AI dominance.",
+    "sectors": [
+      "competitivelandscape"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Google",
+      "Faces"
+    ],
+    "src": {
+      "t": "Kotak Neo",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlc0NHEyS1A1UlBtVUZjTWgyMXJWMWNZX3dXdGZTSkE4TDgyLWRWTFV1V1dOX3IzZFljLXZna0NpZjVaX3A4c0lwbFI4UEFjb21xcC0yRW0zaFd4cTlpUlh1Vjkzell4azctOWpGaDdQR0lfWW5aSDRGd1dBT0luVDNIeUltdHJWNkZUQWl3bjdGNXk0OXIxVlFlNXZtVEtzekU4bTIzQjdCYVF4cTl1V2hlRnQyZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Google",
+      "Faces"
+    ]
+  },
+  {
+    "id": "u-20261203-up-to-four-cards-for-a-combined-128gb-vram-asus-la",
+    "d": "2026-12-03",
+    "title": "Up to Four Cards for a Combined 128GB VRAM! ASUS Launches \"UGen Intel Arc Pro B70 32GB\" AI Accelerator",
+    "body": "Up to Four Cards for a Combined 128GB VRAM! ASUS Launches \"UGen Intel Arc Pro B70 32GB\" AI Accelerator",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Intel"
+    ],
+    "src": {
+      "t": "ASCII.jp",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rOGdFUmRIdGh3TU5wQkFQRzlsUGEwcGE5Sk16RXpzZzk2ZE1PdGdHejlVWFBTZk8zRFVIeGd1RHBVWTNHM21qeVRZWlBzY21HRnRRNHpMbkI?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-applied-materials-stock-ceo-sees-strong-chip-equip",
+    "d": "2026-12-03",
+    "title": "Applied Materials stock: CEO sees strong chip-equipment demand",
+    "body": "Applied Materials stock: CEO sees strong chip-equipment demand",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "AD HOC NEWS",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYTctMkNvbTZkeHhocjlQalh6ZEgxSHcwUk4ydlFfUm9fcHpwQnUtR01rVFBNbmxrMEdaWFhTTXZzY3VfRW83a1pyN1V1T0JJTWdLRjhWcUczZTRiUnJBOHVaZXR2WmJIOHROX0VCZTVhMTJzU2hFQzJRRTloRl9xc2VsS0lWc1FDWHo1azJaVXQzOFlRNV9QZkVkSmFXb0ZzV25RejVsZnNoM085d3lOLUhNaE81c000N0NKS0djd2d1Zw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261203-chip-equipment-stocks-just-got-a-big-2027-forecast",
+    "d": "2026-12-03",
+    "title": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+    "body": "Chip Equipment Stocks Just Got a Big 2027 Forecast From Applied Materials",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Materials"
+    ],
+    "src": {
+      "t": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDBTWkV0bkg2NHZvd19JUEQzNEZlY2tvUzQyS3RjdGlZSUVHbEpKSm9mOHdpM2hDUFJCYlV4TDgxVXJrQllZWU1Bb0lrLWdDS3A0VXpvSG1hTVk4b1c2dlNKRnhnWVFYa2hJR1hmWnc5V3MyWFdheFJZaFI5cHNTVE9WSXgtM2NPdGhERFBvN1B6WWdfeFpGNHB0bGNveEpWaFJfSmJ6UGlnRVgwX2s3Tk53SWMwQkJu?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Materials"
+    ]
+  },
+  {
+    "id": "u-20261203-marvell-rallies-6-as-chip-stocks-rebound-during-hu",
+    "d": "2026-12-03",
+    "title": "Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%",
+    "body": "Marvell Rallies 6% as Chip Stocks Rebound During Huang’s Senate Testimony; Arm and Applied Materials Gain 5%",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Arm"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRDZQSDZIcUJlQ1BEYmZEd3UwSUlTMjVfNEk2Snh4dHduNUU0LWQ1YzlIWlBVRFd6VGlnMDNjTkwxekV0WWtmWGdaSlpfMUs3cU9JM1dYVlBTaGFZRE9aN2RxdFNISTRBZlU5SWM3WWNpZENyMlZnOUFfS29EWnZ5YktfeE9xOFZLRzFENHJRU2lET3NkYmVaSkRR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Arm",
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261203-applied-materials-nasdaq-amat-stock-climbs-5-as-tw",
+    "d": "2026-12-03",
+    "title": "Applied Materials (NASDAQ:AMAT) Stock Climbs 5% as Two Banks Push Back on MATCH Act Sell-Off in Chip Equipment",
+    "body": "Applied Materials (NASDAQ:AMAT) Stock Climbs 5% as Two Banks Push Back on MATCH Act Sell-Off in Chip Equipment",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Kalkine",
+      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPUmd6NmlQbFVMeWlmRktGejFaa2NLanpaempBcENXUEVnQWpxTkZhUHJnVlE1bk82Nk1aY1FHUzRBSVRGcGxmdmh2dk9uazJwblJaZ3M3LUVQTWlmMGtuUndxSzY5dUM3ejBpNTJBZFh6eGdkczZjVkJxU256eUM3NmNyN1hxVGoyWW9vNEIxWjVhNjJtSno5MkZSc0FHLTZKRy1Yb0xBZkNrZGNnSVRHM1pNMGxRNy1UZ3dtblN6V2E2TzJMSGxMVWZUTFZNOG9XR1ppazA5YmdFempRTEE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-applied-materials-stock-price-falls-4-1-to-us-331-",
+    "d": "2026-12-03",
+    "title": "Applied Materials Stock Price Falls 4.1% to US$331.23 as Investors Weigh AI Chip Demand and Growth Outlook",
+    "body": "Applied Materials Stock Price Falls 4.1% to US$331.23 as Investors Weigh AI Chip Demand and Growth Outlook",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials",
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Kotak Neo",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdERFOWc0dnhYeXN5ZjU2Q0lQQlpTZll5NEdIOTNSbl9xTzd3VnU4TUJIN0hsSlY5aWJma054cFlrNnY1Ry04Tmc4ckZ0TmF3TjNaYWVzeUltaDMyd2FMc29UZVhDTG5SMm9ZQ1ZwX2tXOE9Yb3JPdmZUWmtYSGhqVVk4dXViTEhHYzI5R0ZBQUVJT2lfZzJMX2UzTmdvSWRTbU1ZVnBrci1iSGowSEV6TXlOVjVCLUR0VnFVOWdSbE1mNE0tTUViME0ycUZCd0k?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261203-applied-materials-nasdaq-amat-jumps-5-as-two-banks",
+    "d": "2026-12-03",
+    "title": "Applied Materials (NASDAQ:AMAT) Jumps 5% as Two Banks Push Back on Chip Equipment Sell-Off",
+    "body": "Applied Materials (NASDAQ:AMAT) Jumps 5% as Two Banks Push Back on Chip Equipment Sell-Off",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "kalkine.ca",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0trWDJNZENuVy0xTDgxdEVrQVFCeVAxUFNJYWEwQUlrSkZqaVU3RVJHRzUxMTlXOTR3ampNTlZ5ZEdhTE50Tm1WUWREMXV3d3pDN0pSaEhzOTZqdkNnVWJQMnRIbThxOGQwUVdBdUNwcDBBc1lmLWtRZDlVLXd6MjdkTzRSUnI1R2lEa2t1MTBTeUtMU2Q4V3M2Ym5RSVAxRWpPLTFLMUJSZWpiMm5pcTM4YlV1VkQ5bjZMTWJn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-commentary-data-center-build-out-could-erase-years",
+    "d": "2026-12-03",
+    "title": "Commentary: Data center build-out could erase years of environmental gains in West Virginia",
+    "body": "Commentary: Data center build-out could erase years of environmental gains in West Virginia",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "West Virginia Watch",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdWJEeXNGdXhfYjMzZXE5M0VEd3kwQnlMNnRYV3M0VURVbmZKT3l5b001eHJmamQ1UG1OaDNQMkFxZXNybTd3TEQ4ZUg2cThnbXVLUzVMcmVXYlAzVXRUcERyNU0yYWN2RmRRaTNEcnJ3MGpMV2VvOHo0MkNER1F2LVBieHVFWnpFSkJlZXNMT0ZTNnBoeTJhek45bFpZOXJxcTIzVm9PYUY2VmNZeXFfZUMwMUtZNDRhQktUMnFn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-broadcom-avgo-heads-into-december-9-earnings-with-",
+    "d": "2026-12-03",
+    "title": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "body": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Broadcom",
+      "AVGO"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1Q2TzM0RWZ0RzFwRWl2SUpWUEgxY0k4RjVTV3JYZHFEeTFKMmdvNkxQb0hzZkZQRnNhbERial9rQXZPdXNqamExUGdHNFl5MHpCRDdEY3IzSW9GU1Z1TXI2TzdUMmE0eG9YUU1lQ1ctTkUzUmY4clNBYkFnd292NU9iWUUtV3FPR0tPc0dCOE03NGp3NVl5MHRB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Broadcom",
+      "AVGO"
+    ]
+  },
+  {
+    "id": "u-20261203-cambricon-rides-domestic-ai-chip-demand-but-growth",
+    "d": "2026-12-03",
+    "title": "Cambricon Rides Domestic AI Chip Demand, but Growth Eases as Huawei and In-House Chips Gain",
+    "body": "Cambricon Rides Domestic AI Chip Demand, but Growth Eases as Huawei and In-House Chips Gain",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Cambricon"
+    ],
+    "src": {
+      "t": "Morningstar",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZjRyVThqa0RfRHAwN1RFNS1rTWZRWGZDQjVZSTJkU2d5Z2dvb21UOFF6ZTgwVk45VUw3MXI3aHlxWFZiUjBsdFZKanBmZW05bVBTdHphbDV0T25ZNDVXcUROckpOdmNJd1BmcEhGRXFxYlZaUGppUndUMWR4TUxSVjI4RnVrN1J0dkdIY3NhTnpQaktySEZMUlJHWFFtUmFWT3IxenkzaXhkb2tscFY3RjhmYW8yeFdDTVVRR1BsajFFZWwzR18yd19ROU0wMVloY2NXYzFMc21CQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Cambricon"
+    ]
+  },
+  {
+    "id": "u-20261203-bofa-says-chip-demand-shows-no-cracks-as-buybacks-",
+    "d": "2026-12-03",
+    "title": "BofA Says Chip Demand Shows No Cracks as Buybacks Add $290 Billion Cushion",
+    "body": "BofA Says Chip Demand Shows No Cracks as Buybacks Add $290 Billion Cushion",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "BofA"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HMXlmRWpUWTlFb191aEc0bEIwRjg1ZWNvMXV0M2JINV92SDM4LWwtOGN6OVRMTVlRZW9LY0dBeE5SUTVrWEs5VmJTQlpYX0ZjemRfWWRWWGtiQ2hvNWV2MUJOMXlBRWE0VlN3WnBkQm5VRUFZTkE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "BofA"
+    ]
+  },
+  {
+    "id": "u-20261203-nvda-mu-why-bofa-sees-no-slowdown-in-chip-demand",
+    "d": "2026-12-03",
+    "title": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+    "body": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVDA"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQR1VYcXB4M1lreEpITFR3UnF0RDlsdk1IQ19xWlI1UFAyTkt6ak5qWXd4azh3dHM0allVN2ZtVW9jS2JSUEFPMGxFVXRMNTVsZ0djV1E0bXJWS3RaZjZvODFxRVdRMHVmSnNCcXVoaGt4YUVjV3FhWjlYWlNDV2lwd3I0R3FzU0g1anc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "NVDA"
+    ]
+  },
+  {
+    "id": "u-20261203-is-ai-chip-demand-altering-the-investment-case-for",
+    "d": "2026-12-03",
+    "title": "Is AI Chip Demand Altering The Investment Case For MKS (MKSI)?",
+    "body": "Is AI Chip Demand Altering The Investment Case For MKS (MKSI)?",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ2ZETkNFY0xnaTFwdkdCbmdOREs2QzdBV0o1Mkh4VllGa2EwMC1CSm5ZWFZvMFJvcHJrRXFnNHVDZmVKOUp4Slk5eGdYS0hwX0RYc1o4Q1ZFbTdHZFhENlJucGdDWXdicWVzdXhZSy1BeDBRTVA3THNVZUZQc2pfWFdXakJ4SXZJRVE4bHprRndnWTdtejlQdnM0ODZTM0U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261203-mks-instruments-mksi-stock-may-be-fully-priced-des",
+    "d": "2026-12-03",
+    "title": "MKS Instruments (MKSI) Stock May Be Fully Priced Despite Fresh AI Chip Demand",
+    "body": "MKS Instruments (MKSI) Stock May Be Fully Priced Despite Fresh AI Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "MKS Instruments",
+      "MKSI"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNDdRWFpyblBfM0hmbTUxem9nUmJFdmFJUlJvdDRxUlpPclVMcmIzd2N0TkNrXzhIMERwdE95M0lYdmRrcmNIMzVjQm92eXBfMWh1R0hrX3dtYVhzRXRzRmU4QUo2UVFCWGwxd1lRaVFPaHptUFNmWnFEX1p4SzEtSDRfUFJKN29qci01cU5xT1FwT2VRN2xfZElmSQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "MKS Instruments",
+      "MKSI"
+    ]
+  },
+  {
+    "id": "u-20261203-apac-ai-data-center-build-faces-timing-and-lease-t",
+    "d": "2026-12-03",
+    "title": "APAC AI data center build faces timing and lease term mismatch",
+    "body": "APAC AI data center build faces timing and lease term mismatch",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "APAC AI"
+    ],
+    "src": {
+      "t": "ET Datacenters",
+      "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaTd2VW9MX0EydkpubTlrS1VyLUUwRHJGVlpaODdTX21sN3k4bWlqTXRnWUxoQ3lDNUdKUzMwaFpxa0NIWXlLTEJoYjdhRVZiSEUxV3Jmb2pJRnZDYUVONlBfZ0ExWGNFTlF4QzZydldWT2IzWTZrU1ZOWUxLTGRoTFBaRWEyaWNYQWhQVHVBRXNOUk4tWEc1Mk01elZjbjZzVks5eXlIN2NHNm9LYVNDc1czdnM5dlhXQzZIZmFRTFlDQ09Bb0pDRU9fSmxTb095LXN0cHFscHVxNUxlbUJPNWJPeUZ2d9IB6wFBVV95cUxQZHRRTndYTjZRZkN6aVhtWWY5M3ZWclN6SUhiM1ZjTGpfdzZ6TGZtSUZPWm1GQ1NDaUNtaDlWWks3bjdlNFFXTzU1VElVa1p3RUtYSHZNUHBWZVQ0b2wwRzZmUkVkNkJodnhHOXF4TVQzSDNkUi00Y0VJWTRtOThMdXV3b3E3SWpzVnlpS21Qbm1tN2k3Uy1TZjRjNm9oX2g2NnJaN1hOb2VKOGw1WVRaNHF0Vy1BTGs5aGltWjNybG9lUEpKc1FGWVA4U2lmUGFhNmV2ajNKWThCUm9Yc1daenliQXBEcmZRQ0JN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "APAC AI"
+    ]
+  },
+  {
+    "id": "u-20261202-terafab-tells-asml-it-may-need-100-euv-machines-fr",
+    "d": "2026-12-02",
+    "title": "Terafab tells ASML it may need 100 EUV machines from 2027 to 2030",
+    "body": "Terafab tells ASML it may need 100 EUV machines from 2027 to 2030",
+    "why": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML",
+      "Terafab"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02dk9EMGZnTGtCQi1mLTRNM3B1WkI2U3EyYXByTU11WFIxMGo3V0lXYWpUX25QcjY3Q1BaTlBBMWh3azVsVnpkeFd0ZXJUU3RjMENxbGJEQWxGVUJnSWdYMkpySmtXcU9ySkN1M0tPWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Terafab",
+      "ASML"
+    ]
+  },
+  {
+    "id": "u-20261202-aws-expands-custom-silicon-offerings-as-agents-gob",
+    "d": "2026-12-02",
+    "title": "AWS expands custom silicon offerings as agents gobble resources",
+    "body": "AWS expands custom silicon offerings as agents gobble resources",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "AWS"
+    ],
+    "src": {
+      "t": "TechTarget",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcjE2Y1gyYjJLVHpuUUlpVG14bUE3eGd1c0lJaTNwNkNvT3l3a2RKeXFzbnlqb0h5eWlJRVh2YTV6R25pRTVRWW12N1ozSnpjMGoyNi1EZW9OTnZ4V2o0dXBQSi1vbndjSTJkellPb0I0YjBvbVBPZ29fbEZIWmtxczlEdTNEZlk5QXEwYU41MkRhN0J3S3hmSlVnUW9ERUxJNGtDdGJB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "AWS"
+    ]
+  },
+  {
+    "id": "u-20261202-amazon-s-new-custom-silicon-and-ai-model-strengthe",
+    "d": "2026-12-02",
+    "title": "Amazon's new custom silicon and AI model strengthen its position: analysts",
+    "body": "Amazon's new custom silicon and AI model strengthen its position: analysts",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcmxuS1RBOEFYdktjeHJRV2hla2o3N2RVM0xqa2V3V0NpU2RidFdKeC1mNElHdDNuMWozSE84LS1LYTY0MUpzZ05LbzlxS2taZ1FMaHBJbjJuN0NJaHlzejdmTmEzNl9RUEJzNlpxR25GcHpRdDc2ZXl1WTZXclpqcmxHRnU4V3FkbThvVzFUN2ZCQ0U5Q2hGZHI3VVdINWs2QzhsOEtOTHB1am1YZngzUXBxQzJKc0Y0b1JIRjFIN05URXJHSTh2THlsNUhGQW5GdHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Amazon"
+    ]
+  },
+  {
+    "id": "u-20261202-rental-prices-for-nvidia-h100-and-b200-chips-are-s",
+    "d": "2026-12-02",
+    "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+    "body": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-broadcom-ai-chip-revenue-jumps-221-as-custom-silic",
+    "d": "2026-12-02",
+    "title": "Broadcom AI Chip Revenue Jumps 221% as Custom Silicon Challenges Nvidia",
+    "body": "Broadcom AI Chip Revenue Jumps 221% as Custom Silicon Challenges Nvidia",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Broadcom AI"
+    ],
+    "src": {
+      "t": "Channel Insider",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDhXMVJwZFVYVC1NUXBoQWR4RUtpRUVUNVAtdFV5RFpoNHNyYkdOa3FvcGpOSUV1LU5YQW84d0hBeFQ4T3R6ZnJJdkhwcmZuNWZ6VlVNSjFiS0Y4QmRFYTRvclViWmd3elVQcXJQX0RaVFkxQXB1T3RUR2xDZEUzWEp2d3lBQl9Mdlp4YTB6dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Broadcom AI"
+    ]
+  },
+  {
+    "id": "u-20261202-marvell-projects-fourth-quarter-revenue-above-wall",
+    "d": "2026-12-02",
+    "title": "Marvell projects fourth-quarter revenue above Wall Street estimates on AI chip demand",
+    "body": "Marvell projects fourth-quarter revenue above Wall Street estimates on AI chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Marvell"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wQWhMX083S2QzNlZsVXpmSHpUTUl0Mlg3R0JPTmZBb2JhUFZjY0dKbDc0RjV4Smoxek1peEV5ajh1a0JvdWJkWjhqX1Y3MjF1RzloVjcwSGdZMmJGVHd4ajhMM1ZuaVZsMTNtc0pxZmRIbEd2NVE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Marvell"
+    ]
+  },
+  {
+    "id": "u-20261202-intel-custom-silicon-and-data-centre-strategy",
+    "d": "2026-12-02",
+    "title": "Intel Custom Silicon and Data Centre Strategy",
+    "body": "Intel Custom Silicon and Data Centre Strategy",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Intel",
+      "Data"
+    ],
+    "src": {
+      "t": "Kalkine India",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQU3A4UkpLSVdJbVc4TmFxWnc5VU9BY1ZCTkhBbGt0RzVPTFJCM3lhcmlpMG1wOUVMcEtGbENsR3laR1E0Z3J4X09hV25kbkNPUE9TTTFORHJURFhlNDVqekVwVnVZTEtDOW1VQmc1eWNTalJiY3dGcXE0MmRlaVdRN0tLeU84eHhaR2ExNDQyNmFsVVlhVF9XbzlXQjAxbHRqU0VHNFNhZXVJTWh5Q0dtU2VjQ3FfQUNOd2tDQW1B?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Intel",
+      "Data"
+    ]
+  },
+  {
+    "id": "u-20261202-applied-materials-drops-5-as-chip-stocks-retreat-m",
+    "d": "2026-12-02",
+    "title": "Applied Materials Drops 5% as Chip Stocks Retreat; Marvell Declines 4% Despite Raised Outlook, Arm Falls 3%",
+    "body": "Applied Materials Drops 5% as Chip Stocks Retreat; Marvell Declines 4% Despite Raised Outlook, Arm Falls 3%",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Marvell",
+      "Arm"
+    ],
+    "src": {
+      "t": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeFlIWFNxOXB4ZnQ1MFJlZ2k2V3RFNjNYaFVkNXZWNkxXbE1xX2tUSG5tZTRKeDRoakczTFg2ejhiZF9CUEp1Z0h2WkZDYXdGQ3hEWUhTV0NwUjgyc0dYYThIS3VCZWN6UDRaNFhFazhrRHZpQnE4RWJNUGpQZDlqM1BWaV9OVmU4eXBJeWJCWGctM0tPTEpXMUZraHZ5dnpFbWVqSVFrN1pOTF9lZDJBWnMzalRNMmluRG9ndTBhT2VDVVgyUkY3S0Zsck11RUthYkozTjJVN1NxaE5EWjJV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials",
+      "Marvell",
+      "Arm"
+    ]
+  },
+  {
+    "id": "u-20261202-applied-materials-at-ubs-tech-conference-ai-demand",
+    "d": "2026-12-02",
+    "title": "Applied Materials at UBS tech conference: ai demand powers growth By Investing.com",
+    "body": "Applied Materials at UBS tech conference: ai demand powers growth By Investing.com",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "UBS"
+    ],
+    "src": {
+      "t": "Investing.com India",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUdERDNjMkI3cDBvbGw5ZlZLS0RmQnBrcWN0X2ZCQTU0QW9ya05hVXEtX3dGVldUWDZMbnpYMmZxbjJUMzN0OUdpbF9ndS1DLUZBb085bEU2TFVsWFlsS0ZJZFk5aC1kTS0yRU96ZkdFSGpyRWxzcGl3TERCZzVlYlJDaUhWaWx0ZExGV2RyN2ZCdE1sQWZ6QnVKUm43Vmltb01Hd2JrTGxfXzVzWkY4RXpsNTNkNjlFaGVqcDExaVFPOGs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials",
+      "UBS"
+    ]
+  },
+  {
+    "id": "u-20261202-applied-materials-drops-over-3-amid-chip-equipment",
+    "d": "2026-12-02",
+    "title": "Applied Materials Drops Over 3% Amid Chip Equipment Shifts : 기업주식정보 : JKN",
+    "body": "Applied Materials Drops Over 3% Amid Chip Equipment Shifts : 기업주식정보 : JKN",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "재경일보",
+      "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLMG9SUlJnc0tzaTR1YjZNZG9nV2hPb243UTI1ZmJuWFhuZTI3d0oyazFpS1pJRWZ5TE9rZzRBMlFMYU9tU1VfTlM2NTRzcURwWHpQSktnX3RCNzNFVDMwRGtB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-applied-materials-fell-5-as-chip-stocks-retrea",
+    "d": "2026-12-02",
+    "title": "Applied Materials fell 5% as chip stocks retrea...",
+    "body": "Applied Materials fell 5% as chip stocks retrea...",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Pluang",
+      "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeVpCT1NObzc3SUxFWGh0ZVp4eDVfR1AtVVkzY2ZHQkowM25tSnJaOWN5S0o1a3E4NzZIU2VXWmQ4ekhURWs2bEFrWnBPVkNkUnV3Q3Fvbng3aEtUaE1VcmtTMXNGbGZLNUwyZFV0Z3VsUUFpMWhiTlhzZDU0WmVRVjhkejM5RUE1NzVUMkdWOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261202-climate-harm-citizens-action-coalition-warns-of-en",
+    "d": "2026-12-02",
+    "title": "‘CLIMATE HARM’: Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
+    "body": "‘CLIMATE HARM’: Citizens Action Coalition warns of environmental impact from data center build-out in Indiana",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Citizens Action Coalition"
+    ],
+    "src": {
+      "t": "the indiana citizen",
+      "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNckFoRVQ5SkpBVGloaU5kLW54ZmNtTVE2Rll5dHJYdGFCNTEyTXZiRnpfSjFILW02QXEwcFEzNGR2LU9ZSmY1ZEdzdEZTRi1RYjhoeXloSzN0eFNJNmthbnVhb2FvSV9lUHZ6Z1pHSHFMNTJzWDRBdkNJM0xEd1drdFl3NkhYVGdBcDhtYXdTeVlEamltU1pLUmZoWVkzazNkWHpuVkpHNGhxdDdVMzE5RVJWY05NSHYyaGZ2MFdROHhPLUJCempKbW9wbU9DOFk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Citizens Action Coalition"
+    ]
+  },
+  {
+    "id": "u-20261202-data-center-build-out-remains-a-commercial-juggern",
+    "d": "2026-12-02",
+    "title": "Data center build-out remains a commercial juggernaut",
+    "body": "Data center build-out remains a commercial juggernaut",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Scotsman Guide",
+      "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGhQbGUzeW5ncEliOUVoM2pCV2l1ZlFYVU8wZ1dQWFUtdmxBcE0xNV9wWWJ5dV9ZdnYxMjMwa0FyeGNhTDU5NFd1X0M3cUVYaG40eDl2SGJkYUNlb1doblZrUnM4cWtHZjVsWm9sYURRN3I1dWotaXBKdUxDdHl0UWhRTy03WGFMTWJYTzBXLTBQdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-south-korea-s-exports-hit-record-121-6bn-as-ai-chi",
+    "d": "2026-12-02",
+    "title": "South Korea’s Exports Hit Record $121.6bn as AI Chip Demand Pushes Annual Shipments Past $1tn",
+    "body": "South Korea’s Exports Hit Record $121.6bn as AI Chip Demand Pushes Annual Shipments Past $1tn",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Tekedia",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNG5vQlhMSC00S1pwWU5ncTFYMmJyVF9Ta0RGSkRSQ1k5WTZrQ29HWlZmMm95SzZkTHlfN3k5YWZBZDlWNUt2X1piRXNOMWpMYUhZTlNpOG9iZUdweTBfXzU2M2VLV0tYQnh2Z3VHTDBkY3FpS3ViLUh6UlgzSHRDV2NHV2g1SFIwS2RrWUNhVjVSS3ctelpBWWVJMEdWYWQ2ZDJaaGpxVTNwb1VfZWJaQmxVa1FuZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261202-broadcom-avgo-q4-preview-analysts-expect-ai-chip-d",
+    "d": "2026-12-02",
+    "title": "Broadcom (AVGO) Q4 Preview: Analysts Expect AI Chip Demand to Drive Beat",
+    "body": "Broadcom (AVGO) Q4 Preview: Analysts Expect AI Chip Demand to Drive Beat",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Broadcom",
+      "AVGO"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQM0NHYXFwSjAwbGx1U015NXRBcXpEelFGWDJvVWxYQUFuVmRkNk1CbFZWdzMwMlVsQ2x5OEo5NXNUeDk5cllxREdRSzRfLWJoX3A1U1pQWndEMDZLUWQzNF9Qa0wxUzhmeF9lekxUeFkxTk42Qk5PWUQzT2VQR19JT3FYaTZFS3ZzMGJWNmVfZFE2QXBrQkt6eC1fNEJKYTdUNG5qd0F3UGhYS0xE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Broadcom",
+      "AVGO"
+    ]
+  },
+  {
+    "id": "u-20261202-amazon-s-aws-chief-admits-ai-chip-demand-is-outpac",
+    "d": "2026-12-02",
+    "title": "Amazon’s AWS chief admits AI chip demand is outpacing supply",
+    "body": "Amazon’s AWS chief admits AI chip demand is outpacing supply",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon",
+      "AWS"
+    ],
+    "src": {
+      "t": "Rolling Out",
+      "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3BpMFRDX1M0QXNZcVZoQjFCVFZnWGc1VmtUcWpEcllQdXVXTG1BMFV4NzVoRGZGRmdPdDdUWVNzSHFHZk1tXzhzQmFtU1piMjNXVjRGSzFhSy01Ry1tcFZTTU9vdFJPOEVVcEdkZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Amazon",
+      "AWS"
+    ]
+  },
+  {
+    "id": "u-20261201-will-ai-accelerator-launch-change-nxp-semiconducto",
+    "d": "2026-12-01",
+    "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
+    "body": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NXP Semiconductors"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkt3TmloSkxCNE1UZkJLeVdwSHJQczhSWDhWNnNoQzNoX0xnTmE0Ykp3emRIMEp0YUF6aE5oem5obm1lZjUydUd6V3ZTeGpDa2dnT2xUZVRFRTh1LXRLRldqTjV1T091V2NDa1p2RUxqc2RhWWJUa1ZaZmowS0sxTXQ5czJJTU5xTnVhdVJRMmxuUlRmY18tRzR4MFQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-marvell-technology-ai-connectivity-drives-marvell-",
+    "d": "2026-12-01",
+    "title": "Marvell Technology: AI Connectivity Drives Marvell’s Growth as Custom Silicon Expands Its Role in Data Centers",
+    "body": "Marvell Technology: AI Connectivity Drives Marvell’s Growth as Custom Silicon Expands Its Role in Data Centers",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Marvell"
+    ],
+    "src": {
+      "t": "kalkine.com",
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMGRyRi1jWmdFcnlGbWx5R1ZlWnZHT292ZmNyQ0JOMFVPWDMwdTlpQkpWZE9ETEtSR3NHX3F1ZmhDNzd0VWRoTEdMcERRNDFZWnNkM3JEcl9YLXNFSGh3Z2VvSTd0Rkhucll6eDZSWXZjeXNZb1haTEpZSzI4em9BSWVkMm1wa0Z0WHcxN2FkZVl4c0tDb3duR3lqRERzNXhLRmNHX1paLUpvNkV2TDQ2RG5JRlIyRm1qSFJ5NDU1bldWZjhlbFlZZklXRnY3NlFtSkEyamctd0luR2Nn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Marvell"
+    ]
+  },
+  {
+    "id": "u-20261201-marvell-enters-q3-earnings-with-ai-data-center-rev",
+    "d": "2026-12-01",
+    "title": "Marvell enters Q3 earnings with AI data center revenue and custom silicon in focus",
+    "body": "Marvell enters Q3 earnings with AI data center revenue and custom silicon in focus",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Marvell"
+    ],
+    "src": {
+      "t": "FXStreet",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSTdkNTBJOVdVQ0pJNmJ0WTd3M0o2X0V6bkVZSGlRNUZBM0R3VDhUX2hKQ1QydnRwWV8tOERxTmh5OHZUN2duSVlHZFFlTFE2WFVmRG9zbFpXY3NTbUNpS19HOGxFNWs5VWE1WDRESHJnVUZnWWRucjhiVjRWNnVNWkhQeDlsQWFYSGtUbXJObEI1UWtwMWZPRHhkTzlFXzJ4YjAyeERabS1peHdIRUJBYmZVcXljUlkxbWlnbGRMLTRIVFk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Marvell"
+    ]
+  },
+  {
+    "id": "u-20261201-ai-chip-landscape-set-for-shakeup-research-firm-fo",
+    "d": "2026-12-01",
+    "title": "AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027, NVIDIA's Market Share to Fall Below 40%",
+    "body": "AI Chip Landscape Set for Shakeup: Research Firm Forecasts ASIC Shipments to Surpass GPUs for First Time in 2027, NVIDIA's Market Share to Fall Below 40%",
+    "why": "This sector tracks which players are actually winning the arms race for AI dominance.",
+    "sectors": [
+      "competitivelandscape"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qM2htNW0wYmJUQ09KN0ZZVG5WN1pqMGFMRkpMMGFRWlZfdUtieU55UmtsYU1EWHBDUF9IZy0tLXUxRk5wX3dwVzhGTnNVWk5leWZxSzZLQ04xTGMzX2F0cGxnU3NYU0R1VWZaTUx0SDZ0MUdObmc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-applied-materials-is-up-31-in-a-year-its-ceo-sees-",
+    "d": "2026-12-01",
+    "title": "Applied Materials Is Up 31% in a Year. Its CEO Sees 2027 Chip Equipment Demand Up “More Than 30%”",
+    "body": "Applied Materials Is Up 31% in a Year. Its CEO Sees 2027 Chip Equipment Demand Up “More Than 30%”",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbDNlWXdyZFhTY2VfV1ZwaWxFNlk0MVhPZG9nT0tGRXZZTlBNY3Y3XzdIeHlVZTlMVGJFc2NnMk9GTHFZbEdyanZCX1ItSVlLYk5uek04bmVUWkFta3ZvbHpTWTgzbmdiVnh1R1VHUndMU1VTZXJHWkNPMW9jLVRpVl8zaTExbGlqOGEtNy00aVF2bURCTHV3YjNIdzBxSE5jSlFYMElBRU13OVVyWXpyWkZ5NEdENGsweHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261201-applied-materials-stock-and-2-ai-chip-picks-for-th",
+    "d": "2026-12-01",
+    "title": "Applied Materials Stock And 2 AI Chip Picks For The Next Data Center Buildout",
+    "body": "Applied Materials Stock And 2 AI Chip Picks For The Next Data Center Buildout",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Simply Wall St",
+      "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2tYU1BBWGZmdEU2Y2JRem9FQ3RUUm9iT0tQbUNjV2xSUEg5c0R5SjRPVVJxMDI4UkJFbXVneDJmOS1qVUhaM2hxU0hmcnBBbnRZZElCRTBidzlUc3gzNGNIRzVVdWJHMDJjS1lOT1ZQM2tKVi01ZWJfTjRySDdpODB3TDktVWlWM0o3WkFWUDBBYV94VlFBWXJ6WG5UMmNPQ2xDNzFaanNKS05MWENLMXFJcEZVc1FmM2ZoTy1MSlB0YzhsYWc5N05TYzFsVlZWbU83QnF3R3FkUdIB3wFBVV95cUxNbGZUUDlDMy1NWWE5cFNpQ0dUbEtSNjF1M0xOeC1qNGJoMkZmb2NlUVZSU1pKeVlCZlc2bkpFQVBpVW9kb2ZHZU9ncEd2d2pBNy0tQk16dFBGaEljeVFCRVpkUmNuTmpwZ1B4bnNnMEJyUGRLa284ZGtSV2htRWgzTEVGdUNQQS1FQmpSaGpfc1dyVjBtU1pHVjVCb0lLYVQzMlMwd04tRUpjaG4wNE9hYzF5cWhjbmVJck1VSTNxWHktMFBhUFdRR0VrZzdsSzUtaXdtdll5UjJaQTd5cVFN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261201-asml-holding-asml-can-its-euv-monopoly-and-advance",
+    "d": "2026-12-01",
+    "title": "ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?",
+    "body": "ASML Holding (ASML): Can Its EUV Monopoly and Advanced Chip Demand Extend Its Growth Runway?",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUlYQS1Ibzd5b0ttbEhCTld1ZzVSak5jOWhUZzFNNmw5dGJyaFhlN0pRZGFPSkpod3ZfTDdPOXNhYU4zNkxhcVJ0ZHlvLTNoamlMN0tfYndBNGNxY241eFdxU0lxYTBaUzFkbHNyQUxkS3ZMRVlsUXEwMFpwWmFRSGtlRmlPTXptNmxOWFBiaVpBOVRfd2xRUVcxcw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "ASML Holding"
+    ]
+  },
+  {
+    "id": "u-20261201-nvidia-investment-at-2022-low-now-worth-134-000-am",
+    "d": "2026-12-01",
+    "title": "Nvidia investment at 2022 low now worth $134,000 amid AI chip demand surge",
+    "body": "Nvidia investment at 2022 low now worth $134,000 amid AI chip demand surge",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcUxId0p5U3Bpd2FpMHRkSlZsQTRJdlRWTldWdzVYOE9OUW13bVJHbUk5M21HSGEzc2dhR2FYeU5mSVdWWUNlVGFXbi1QU192OGZDbXAyVFFjUnRWVC13bkdhMWZJelZ6bjdtblc2T0xnTEVXM1I5NGZ4VjEwU2xNQlNUdVNyLUtwXzkwb3BKX2tINDMxaHlCOHJaWHVKQVBWVWc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261201-hut-8-signs-7-2-billion-ai-lease-for-first-in-hous",
+    "d": "2026-12-01",
+    "title": "Hut 8 Signs $7.2 Billion AI Lease for First In-House Data Center Build",
+    "body": "Hut 8 Signs $7.2 Billion AI Lease for First In-House Data Center Build",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Center"
+    ],
+    "src": {
+      "t": "TheEnergyMag",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTJ4RmZiXzNmazFEN0RNUjBuZlNRM1YzcGdLQmVRWkxuSWV1SUktNXlWbGItWEd1b0dlWjgyRzM3ZllMMWdveVZkZEYwcXF4TDRTRUFjcUt4MHJPZTZxZHR3eHpkcktWWVBxTjB1NlZCYTBpT185RjhVa3JCWkdobW12YXcxRTRSSzJXZFRBNXQ2STB3dkF5UVhTOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Center"
+    ]
+  },
+  {
+    "id": "u-20261201-asian-stocks-rise-as-chip-demand-lifts-korea-taiwa",
+    "d": "2026-12-01",
+    "title": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+    "body": "Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Investing.com",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnBQb29NZE9SdEFWcV9yTmQzSjl1Zk5hXzBMN2lERU1fU2ppTElRVVJIQTB4QnlpSG1peVJxcFZKLUZYQ3FURzlXLXFUTWRza2x0VTI3eHNQWkwtUjRrRFZIR0VlNUdUWDd6clRHZVkxWWoydVJmbnZUS0RZbWFhTGpqMUVGaFhaOFhTeHVwVVRJLWc0SWkzZ2Z1ZnVraHBxYWd4WllDU05kR0o5T0xmNUZob0FfLUJ3NnQyaHVsMG5QQ1k?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-belgium-halts-google-s-ai-data-center-build-after-",
+    "d": "2026-12-01",
+    "title": "Belgium Halts Google’s AI Data Center Build After Work Continued on a Revoked Water-Cooling Permit",
+    "body": "Belgium Halts Google’s AI Data Center Build After Work Continued on a Revoked Water-Cooling Permit",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Google",
+      "AI Data"
+    ],
+    "src": {
+      "t": "Hardware Busters",
+      "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSExSYk14SG1PLVRFZlVRMVhLNjdFcnA4eWFIOHR5ZzI1Mnk2d01RZzgxM0pjN1ZNVlRMMlVMeEN0SldDNlVwRFdRZ2ZvTHhVOGJHOHVrcFlDZUhRaEZqU2M5ekNyR1czMHR3YS1RbEtZWm5aLWdUQW90QUQ0WUNCN0FmV1BPOGVLWDN2NmtvUHo4S0RxVHlpWjVmdS1ubzVOZGxWTXRxSndpbzB3Q1ZGRm82Rzg4MUpHSkdKVE12b3E4bEE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Google",
+      "AI Data"
+    ]
+  },
+  {
+    "id": "u-20261201-hut-8-signs-15-year-7-billion-lease-and-starts-fir",
+    "d": "2026-12-01",
+    "title": "Hut 8 signs 15-year, $7 billion lease and starts first in-house AI data center build",
+    "body": "Hut 8 signs 15-year, $7 billion lease and starts first in-house AI data center build",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Cryptonews.net",
+      "u": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fN0t5RVRfNjJXZk9UOHp4YTJsUUM4UEhHQkd5VmFYQm5nVE45UU9jMVNYS1dzaDljbXdfeVlVLUVfMjE1M1ZOR2JVQnB0X1NzM05adWE2VQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-hut-8-signs-18-year-7-2-billion-lease-with-a-devel",
+    "d": "2026-12-01",
+    "title": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+    "body": "Hut 8 Signs 18-Year, $7.2 Billion Lease with a Developer of Frontier AI Models and Launches Its First In-House AI Data Center Build-Out",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Frontier AI Models",
+      "Data"
+    ],
+    "src": {
+      "t": "PR Newswire",
+      "u": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNaThUUlJNYWhkWFpFUG4wRE5GWnBjWTZIbW0tTHgyRnhxQXJ1TkNlNEhJR08ydzRQblg4LWJiX3ZwVFF1TWtVaGFnZUtJQzhRX2p1eEk3X09MUGt0OXl1STlRcGlLYzRGcmNWNDhXeWJCd1BKek0xTGRiQjZ6bDJuc1BQd3lGREVLc3Y2YmhlYlB4d3BGc2p2NVRDbWpCR1BwTTFkNUluTEJibmkwVUpWbG1qRlN6WVNGZ1NTaWx0LUlPanpOVzdSTHA1a2ZLclBQZUNVYWpoY2UxSHNUU25kb1dMWGZPVHRhblZWUEtEcDlDa1BuX3docGZDZXJ4THhWeTMtOU4zbWJWd0tfYlNvaGRrODdVLUct?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Frontier AI Models",
+      "Data"
+    ]
+  },
+  {
+    "id": "u-20261201-morgan-stanley-research-report-analysis-north-amer",
+    "d": "2026-12-01",
+    "title": "Morgan Stanley Research Report Analysis: North American AI chip demand remains solid, but infrastructure bottlenecks are emerging; Broadcom has been upgraded to the sector's top pick.",
+    "body": "Morgan Stanley Research Report Analysis: North American AI chip demand remains solid, but infrastructure bottlenecks are emerging; Broadcom has been upgraded to the sector's top pick.",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Morgan Stanley",
+      "Broadcom"
+    ],
+    "src": {
+      "t": "富途牛牛",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWFVEcm5QM2ViXy1GWnJqTnpGS1Q3SWFiSmh3WUNGRnZSTmxWbHV1bTVTZW5UeGk3Z1UwbDZ5bmxiWmNfV1JVZHBHQThodlBMb05Oc2xaNERxSWdPMDJ5RkxHU0hkXzJDYjNVLVRKb05PQ2E4M3NwYzdaNmdRZklmVy1NSUFYOFVHajM2QVB2SzdMeFpmelVBR25Fd3BHbm9UaTFUQm1CU2pGOGVUZTBTZEx3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Morgan Stanley",
+      "Broadcom"
+    ]
+  },
+  {
+    "id": "u-20261201-sndk-stock-price-jumps-22-in-two-trading-sessions-",
+    "d": "2026-12-01",
+    "title": "SNDK Stock Price Jumps 22% in Two Trading Sessions as Sandisk Extends Recovery Amid AI Chip Demand",
+    "body": "SNDK Stock Price Jumps 22% in Two Trading Sessions as Sandisk Extends Recovery Amid AI Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Sandisk"
+    ],
+    "src": {
+      "t": "Kotak Neo",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSmQzZTJIZHZCVXI4OTkwc255WjZyU2U2WURraDZoVXFmclQ3SWh2OEdDVE13MElBcURwelRjajdXWEhFQWZ2RWo5NHU0V3RyYWdYTTJ2cXZ5TU1MVFhaYzRxMW5GTjVMdmdRbHJqaHg3TmFTWDFxbHJCMlBma2FSNlFUVWFTWUJNYjNPQkNJajJ3VkhXT0ZESHpsdDVQQmNhS0M4b2EwRkEwZTNRTmNHVVB3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Sandisk"
+    ]
+  },
+  {
+    "id": "u-20261201-ai-chip-demand-drives-substrate-expansion-by-ibide",
+    "d": "2026-12-01",
+    "title": "AI chip demand drives substrate expansion by Ibiden and Korean rivals",
+    "body": "AI chip demand drives substrate expansion by Ibiden and Korean rivals",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Chosunbiz",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4VElpblhZQ2NOZkVXbjc3YnU0ZWdoaHh3NDFzdGJqNVQ5ZDc0akhQWEZnUEFqczF6eW55VHcxdTl0N2pRY0ZacXNEcXphRUxhNjFkRmgxMDlGUlZUNXFfRlpqem9VRDllUzFsLXNoWlJZWXNIaEZ3MHJR0gGOAUFVX3lxTE1JZ1lTN1lIVGZ0dnRqakZTRW9CQkYwX28zSTl5blJtQzNDR2MybkZFeHlUUHJld1Ixb2NxdC16M09ORUd0Rk1GLTB4N3FsS0cyOG05aTFGWG1GYlpQbFZxUHVBU1NubFh0S2V3a3NvRzFUREV1a3d3cnAzX3dpcnZVUTRjMTgzVVUxVjNodUE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-an-18-year-lease-covers-the-first-in-house-ai-data",
+    "d": "2026-12-01",
+    "title": "An 18-year lease covers the first in-house AI data center build-out for Hut 8 (HUT).",
+    "body": "An 18-year lease covers the first in-house AI data center build-out for Hut 8 (HUT).",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Stock Titan",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeEluajRzUS1YcV83a050UGt0YTZzVksxV1oyV1NBMGxXQ00wVFRoRzRhTUstcWltRnhHWnJmVE5QeGwyM2llSWhKLVpZNS1aZDhscTBONWQ1QUZDQ0dwbS1ONzlqRXN5WGx0RmV0UFg3VmQ3YXFsOXEtcHpyRndFTlJUVG1LcmpsMEJRSUhrTVRuaVdmY3hvbnE3UHN3OUU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-christophe-barraud-nvidia-chip-demand-challenged-b",
+    "d": "2026-12-01",
+    "title": "Christophe Barraud: Nvidia chip demand challenged by unsold servers and falling rental rates",
+    "body": "Christophe Barraud: Nvidia chip demand challenged by unsold servers and falling rental rates",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Traders Union",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORVdoZTVnUzdrNG5CZHZueXNtRlV2Y1RmSUtaZnoyMjg0RmtJZ1MtMmNmcTN3b2RiTUdvV1lTeTBLU3V2bzkxN1JDWkpJbkYxNGlHMDBKZjJaT0VBUHR4ZTdOd00wSU95M1ZFcTJnMUJUQXZQN3JVTkFTYTBaT3VvTmRZY0luMGpEQ2k0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-asian-stocks-rise-as-chip-demand-lifts-korea-and-t",
+    "d": "2026-12-01",
+    "title": "Asian stocks rise as chip demand lifts Korea and Taiwan; China shares lag",
+    "body": "Asian stocks rise as chip demand lifts Korea and Taiwan; China shares lag",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "JournalArta",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb3VGNkI1SXlOdllFWTRsT1dFcm54N1dtb0JsTDBWTmR1TXl4dVRBeDZ4c042VnlnX2hzbkNVM0N4ekw1ZUI2NDFnYnN0WWFTY1B2N3VOUlgtYUNKOXVELUQxR3dtQ2lLQTJwOUNQQ0hoLVpjZFh5ZEFBTE9lRGdkUHBKOEE5TjFpNGFsa0JaWEF2Mm9fcERFaUgyV3lvVmVXOFFKMkdOd1FieXdFMHN3UQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261201-marvell-shares-rebound-as-ai-chip-demand-lifts-inv",
+    "d": "2026-12-01",
+    "title": "Marvell Shares Rebound as AI Chip Demand Lifts Investor Interest",
+    "body": "Marvell Shares Rebound as AI Chip Demand Lifts Investor Interest",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Marvell"
+    ],
+    "src": {
+      "t": "Peradaban.id",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92WUVDRmUyNHRSVmYzSktYMjg1RS1XWFo1TGNkdUhVdTJsMTBFVXhmSExFSl9SakxuSEFwdnFScG1ZUm1RR2sydXBDWWxzNmpZdXZVSGhaa1NEQnBUXzRjQW9ndFo0WGs?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Marvell"
+    ]
+  },
+  {
+    "id": "u-20261130-applied-materials-stocks-climb-3-49-as-chip-equipm",
+    "d": "2026-11-30",
+    "title": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
+    "body": "Applied Materials Stocks Climb 3.49% as Chip-Equipment Makers Rally From Tokyo to Wall Street",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVnUtTTJvOEhKRURnby1nRVlIWW95THJVTE1kX1h3MU1OOWQ0eGt2MGVQeVBHODVJQmZ0T1FJQTFONlp3QW1Rb3VIZ3FqajZ1VFFfYlNCWV9SUEhhaDFWOGVaUkl3S0o0a3BQWkVWYU9INEhEcUVkWkdhMndKakFIX0VBVHRlYzNQNnhJRm53bzNLd0JfTHdVWmJFRmRBY3Y5YXp1TV9rc0YzenJEVWhxY3JadTItTG1TemxDa1hkLUN3MlNYdXp0MFNrZkxmelpnRDVOS0tXQnI2YndqeVR5TXQzeVNpZkk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261130-nvidia-chip-demand-tested-by-unsold-servers-fallin",
+    "d": "2026-11-30",
+    "title": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
+    "body": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "The Information",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWcyY0JYQkQxdmhyaUNKMGhrT0l3Zm5udTAzWHNCWWZTSUk3SUF6dE1kRG5CdUY0T2pDTkNSTUg5UHJVV2lfMGhlckQ5QlV2V3ptOHl5ZnhuR0x5SjhyZy1HUU5KaVg2em56Q0o4VEpRbllxbTZhQjJneGFxelR3cXd2Zllqem91VzNkRndNNURBc1Vhc2xJ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-nvidia-chip-demand-tested-as-server-inventories-bu",
+    "d": "2026-11-30",
+    "title": "Nvidia Chip Demand Tested as Server Inventories Build and Rental Prices Fall",
+    "body": "Nvidia Chip Demand Tested as Server Inventories Build and Rental Prices Fall",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORXBhRVcyMldweUZob1VEMEhwRW45YkpHakFqT0pNWUVCMnRwZzZtbXI1aTBxZUl0LXJxeUhpNU5BT2NZaDJnME83MFlBNDA4aTJRY0VFQWRYa3NvZm1oMnNyaGJTX1l6X2pXbktGYnp2Z2N3bDFGckUtazFBNjFnZGF0UWRyVndDaXpWcEVpcUUyUlJXS3FjYUdqbVpCaWZuTEtfVVRMNUxpVWsxRzVTTXRiQXV0RmhWcHBFZ01aTl9zaWsxMW1IUzZvd3RiUWh4V3NBSmZB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261130-nvidia-s-vera-rubin-chip-demand-and-growth-pote",
+    "d": "2026-11-30",
+    "title": "Nvidia's Vera Rubin chip demand and growth pote...",
+    "body": "Nvidia's Vera Rubin chip demand and growth pote...",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "Pluang",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbjJVZlpSd0VTazNoTzhTZ25wdmFFSXlzXzBlOThlU3pOUzdCcldwYWN4RHI5dDVINkM3MDlVYXJBV3NmXzJacnI5Qmw1b05oRE1UQ2ZSVzlOUFBzNm82bkg0eVE3TVRBQ1pBeVp0d19DY1poS1FGOHhWWUItX19pYUFEOVMtRmRQQ0FQNkZPRHU2V1J0YTRiLUJrVWF5ZlFHSEpmVQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261130-nvidia-s-gpu-shortage-in-china-could-get-worse-as-",
+    "d": "2026-11-30",
+    "title": "Nvidia's GPU shortage in China could get worse as company reportedly orders another 20% to 30% supply cut",
+    "body": "Nvidia's GPU shortage in China could get worse as company reportedly orders another 20% to 30% supply cut",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "Supply Shock",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "primetimer.com",
+      "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX29iYmp1czc0QmYyTVo3Zk5PQ3hOUGtNSm9wZm4zY2l0bm5QMFU4bG1wSVc3dkpaRFlsT1ExSWI4aU8yWHlfSXBYTzk5bENXZjRFSTVUam02cjVlOExGaVcwYzhDNU44dllZX1J4OGNHeUd3R21meUVPbXJzbV9JZU5xMlFwVzNud3htSVdQZHJNQ2dxYzcxY1pDaHBTbThiTm1wWjY5LWpnTmNubHZ0NHYyb1MwY0ZZc2h4X01LUWtJU01oQURFbnVLeGt1SEw3YnJ0Rw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-07T16:22:33.378Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  }
+]

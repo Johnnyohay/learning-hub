@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "i-20261207-foundry-economics",
+    "t": "Foundry Economics",
+    "what": "Advocate for a 'Tool-Led' strategy where clients like Google and Amazon stop squeezing TSMC's margins by directly funding ASML and Lam Research to accelerate EUV and high-NAT tool delivery.",
+    "why": "TSMC CEO C.C. Wei explicitly identified equipment shortages as the root cause of wafer supply bottlenecks, noting that customers are inadvertently delaying their own AI infrastructure by prioritizing foundry capacity over tooling.",
+    "sectors": [
+      "foundryeconomics",
+      "equipmentmaterials"
+    ],
+    "at": "2026-12-07"
+  },
+  {
+    "id": "i-20261207-supply-chain-logistics",
+    "t": "Supply Chain Logistics",
+    "what": "Propose a 'Sanctions-Proof' logistics framework that leverages the 300+ middlemen currently shipping Nvidia parts to Russia to secure non-sanctioned supply lines for critical silicon.",
+    "why": "Recent intelligence reveals a complex web of intermediaries bypassing US/EU controls, suggesting that traditional export restrictions are already being circumvented and that supply chains must be diversified beyond the US-Taiwan axis.",
+    "sectors": [
+      "supplychainlogistics",
+      "geopoliticsexportcontrol"
+    ],
+    "at": "2026-12-07"
+  },
+  {
+    "id": "i-20261207-ai-demand-drivers",
+    "t": "AI Demand Drivers",
+    "what": "Shift capital allocation from pure data center real estate to 'Terafab-style' vertical integration, targeting the $100B+ infrastructure needs of hyperscalers like Amazon and Meta.",
+    "why": "With AWS cutting build times from 30 months to roughly 12 months due to supply constraints, the industry is pivoting toward custom silicon (Trainium, TPU) and on-site manufacturing capabilities to match AI compute velocity.",
+    "sectors": [
+      "aidemanddrivers",
+      "chipdesignnpu"
+    ],
+    "at": "2026-12-07"
+  }
+]

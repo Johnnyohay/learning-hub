@@ -1,1 +1,72 @@
-[]
+[
+  {
+    "id": "c-20270101-huawei-ascend-960dt-980-launch",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Huawei Ascend 960DT & 980 Launch",
+    "why": "First commercial availability of high-bandwidth AI accelerators designed to outpace NVIDIA Rubin.",
+    "sectors": [
+      "chipdesignnpu",
+      "competitivelandscape"
+    ],
+    "ref": "u-20261205-huawei-ai-accelerator-roadmap-highlights-ascend-96"
+  },
+  {
+    "id": "c-20270101-terafab-100-euv-machine-deployment",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Terafab 100 EUV Machine Deployment",
+    "why": "Execution of the massive capital project required to support Tesla's Terafab ambitions.",
+    "sectors": [
+      "advancedlithography",
+      "equipmentmaterials"
+    ],
+    "ref": "u-20261203-tesla-tsla-terafab-reportedly-orders-100-asml-euv-"
+  },
+  {
+    "id": "c-20270101-terafab-100-euv-machine-deployment-alternative",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "Terafab 100 EUV Machine Deployment (Alternative)",
+    "why": "Confirmation of the scale needed for Tesla's proposed chip manufacturing expansion.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "ref": "u-20261203-tesla-tsla-terafab-plans-100-asml-euv-machines-in-"
+  },
+  {
+    "id": "c-20270301-tsmc-100b-us-infrastructure-investment-completion-",
+    "d": "2027-03-01",
+    "approx": true,
+    "title": "TSMC $100B US Infrastructure Investment Completion Phase",
+    "why": "Major milestone in expanding US manufacturing capacity to meet projected AI demand.",
+    "sectors": [
+      "foundryeconomics",
+      "supplychainlogistics"
+    ],
+    "ref": "u-20261205-tsmc-to-invest-100b-more-in-us-chip-infrastructure"
+  },
+  {
+    "id": "c-20270826-marvell-pre-earnings-report",
+    "d": "2027-08-26",
+    "approx": true,
+    "title": "Marvell Pre-Earnings Report",
+    "why": "Critical financial update regarding the $120B Google custom silicon agreement and quarterly revenue guidance.",
+    "sectors": [
+      "aidemanddrivers",
+      "foundryeconomics"
+    ],
+    "ref": "u-20261206-marvell-mrvl-pre-earnings-aug-26-google-custom-sil"
+  },
+  {
+    "id": "c-20270827-marvell-earnings-release",
+    "d": "2027-08-27",
+    "approx": true,
+    "title": "Marvell Earnings Release",
+    "why": "Official disclosure of Q1 and Q2 revenue figures driven by the Google partnership.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "ref": "u-20261206-marvell-mrvl-pre-earnings-aug-26-google-custom-sil"
+  }
+]

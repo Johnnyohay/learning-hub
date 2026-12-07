@@ -13,7 +13,7 @@
     "aliases": [
       "Taiwan Semiconductor Manufacturing Company"
     ],
-    "latest": ""
+    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply"
   },
   {
     "id": "asml",
@@ -28,7 +28,7 @@
     "aliases": [
       "ASML Holding NV"
     ],
-    "latest": ""
+    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply"
   },
   {
     "id": "intel",
@@ -43,7 +43,7 @@
     "aliases": [
       "Intel Corporation"
     ],
-    "latest": ""
+    "latest": "2026-12-03: ASUS Launches Intel Arc Pro B70-Powered AI Accelerator at Around ¥350,000; Four-Card Setup Delivers 128GB VRAM"
   },
   {
     "id": "nvidia",
@@ -58,7 +58,7 @@
     "aliases": [
       "NVIDIA Corporation"
     ],
-    "latest": ""
+    "latest": "2026-12-07: Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List"
   },
   {
     "id": "samsung-electronics",
@@ -148,7 +148,7 @@
     "aliases": [
       "Applied Materials Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply"
   },
   {
     "id": "kla",
@@ -178,7 +178,7 @@
     "aliases": [
       "NXP Semiconductors N.V."
     ],
-    "latest": ""
+    "latest": "2026-12-01: Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative"
   },
   {
     "id": "qualcomm",
@@ -391,7 +391,7 @@
     "aliases": [
       "Advantage Advanced Micro Devices Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-04: AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand"
   },
   {
     "id": "cadence-design-systems",
@@ -422,5 +422,65 @@
       "Synopsys Inc."
     ],
     "latest": ""
+  },
+  {
+    "id": "terafab",
+    "name": "Terafab",
+    "kind": "foundry",
+    "type": "Foundry",
+    "sectors": [
+      "advancedlithography",
+      "supplychainlogistics",
+      "equipmentmaterials"
+    ],
+    "about": "A major semiconductor foundry reportedly planning a massive $40 billion expansion involving the purchase of 100 ASML EUV lithography machines.",
+    "aliases": [],
+    "latest": "2026-12-03: Tesla (TSLA) Terafab Reportedly Orders 100 ASML EUV Machines Worth $40 Billion",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "marvell",
+    "name": "Marvell",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "A leading chip designer and manufacturer focusing on AI connectivity and custom silicon solutions, with significant revenue growth driven by data center demand.",
+    "aliases": [],
+    "latest": "2026-12-02: Marvell projects fourth-quarter revenue above Wall Street estimates on AI chip demand",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "lam-research",
+    "name": "Lam Research",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "advancedlithography",
+      "supplychainlogistics",
+      "competitivelandscape"
+    ],
+    "about": "A top-tier semiconductor equipment manufacturer specializing in lithography tools, facing pressure from TSMC regarding global compute shortages.",
+    "aliases": [],
+    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+    "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers",
+      "competitivelandscape"
+    ],
+    "about": "A prominent semiconductor company seeing AI chip demand drive its Q4 earnings expectations and sector upgrade status.",
+    "aliases": [],
+    "latest": "2026-12-03: Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "addedAt": "2026-12-07T16:38:00.175Z"
   }
 ]

@@ -1,1 +1,54 @@
-[]
+[
+  {
+    "id": "advancedlithography",
+    "heat": 5,
+    "state": "Tesla's Terafab is pushing for 100 ASML EUV machines between 2027 and 2030, a plan valued at roughly $40 billion. ASML has labeled this demand 'too ambitious,' indicating the current supply chain cannot meet such a volume without significant delays or capacity constraints.",
+    "money": "ASML remains the undisputed monopoly on EUV lithography, commanding premium prices that make a 100-machine order worth $40 billion. Tesla is betting on massive scale to drive down unit costs and secure its own manufacturing dominance, while traditional chipmakers struggle to match this capital intensity.",
+    "watch": "The next critical bottleneck is ASML's ability to ramp production from its current pace to support hundreds of new machines within the 2027-2030 window. Any delay in delivering these tools will directly stall Terafab's advanced node expansion and limit global AI hardware scaling.",
+    "briefedAt": "2026-12-07T16:28:29.042Z"
+  },
+  {
+    "id": "chipdesignnpu",
+    "heat": 5,
+    "state": "Custom silicon is rapidly displacing general-purpose chips as AI agents drive a 10x surge in compute demand, forcing AWS to expand its Trainium3SR and Graviton5 portfolio while Google pushes the $120B Marvell custom silicon agreement. Meanwhile, Nvidia faces pressure from rivals like Amazon's open-weight Ergo model and Huawei's Ascend 960DT, which targets 384GB memory capacity by Q1 2027 to outpace the upcoming Rubin architecture.",
+    "money": "Broadcom AI chip revenue jumped 221% as custom silicon erodes Nvidia's market share, while Marvell guides $2.4B-$2.7B quarterly revenue from its Google deal. Conversely, Nvidia rental prices for H100 and B200 chips are spiking this year, and Intel is pivoting to the Arc Pro B70 accelerator to capture enterprise AI hardware at ¥350,000 per card.",
+    "watch": "The next supply bottleneck will be memory bandwidth scaling, as Huawei's Ascend 960DT aims for 38.4TB/s speeds to match Nvidia Rubin, while AWS and Google fight to secure enough custom silicon capacity to support the exploding AI agent infrastructure.",
+    "briefedAt": "2026-12-07T16:27:44.942Z"
+  },
+  {
+    "id": "foundryeconomics",
+    "heat": 4
+  },
+  {
+    "id": "supplychainlogistics",
+    "heat": 1
+  },
+  {
+    "id": "geopoliticsexportcontrol",
+    "heat": 4
+  },
+  {
+    "id": "equipmentmaterials",
+    "heat": 5,
+    "state": "TSMC's leadership is publicly blaming ASML, Lam Research, and Applied Materials for the global compute shortage, arguing that tool shortages are the root cause of maxed-out wafer supply. While chip equipment stocks like Applied Materials have rallied 31% in a year with CEO Stacy Rasgon forecasting demand growth exceeding 30% in 2027, recent market volatility has seen AMAT fluctuate between 3% and 5% daily swings as investors weigh AI demand against broader sector weakness.",
+    "money": "Applied Materials is winning the margin war with Nvidia at 50.4%, significantly trailing Nvidia's 74.8% profit share in the AI hardware race. Conversely, Lam Research has suffered a 7% decline and Applied Materials dropped 6% as OpenAI revenue shortfalls hit broader chip stocks, creating pressure on equipment makers' near-term cash flows.",
+    "watch": "The next supply constraint will be determined by whether ASML can deliver sufficient EUV lithography tools to keep TSMC's wafer output at capacity. If the global compute shortage persists due to these tool bottlenecks, equipment demand could peak in 2027 before normalizing.",
+    "briefedAt": "2026-12-07T16:26:11.957Z"
+  },
+  {
+    "id": "aidemanddrivers",
+    "heat": 5,
+    "state": "AI chip demand is surging globally, driving TSMC's southern Taiwan revenue to a record NT$3.24 trillion in the first ten months and pushing South Korea's export forecast to $1.4 trillion in 2027. Major players like Micron report revenue soaring 379% due to this build-out, while AWS has accelerated its data center construction timeline from 30 months down to roughly 12 months. However, the sector faces headwinds including AMD stock falling 9% amid OpenAI revenue shortfalls and a looming skilled trades shortage that could stall physical expansion.",
+    "money": "TSMC, Micron, and Samsung are winning by capturing record revenue from AI memory and logic chips, with BofA noting buybacks adding a $290 billion cushion to chip demand. Conversely, companies like TeraWulf are losing market confidence as their stock slides on massive $5 billion bond sales to fund Anthropic's data centers, and AMD is struggling as OpenAI fails to meet its revenue targets.",
+    "watch": "The next supply bottleneck will be the skilled trades shortage identified by Mike Rowe, which threatens to delay the accelerated build times AWS has already achieved. Additionally, environmental regulations in states like Indiana and West Virginia may force delays on the rapid data center expansion currently reshaping the industry.",
+    "briefedAt": "2026-12-07T16:24:34.996Z"
+  },
+  {
+    "id": "competitivelandscape",
+    "heat": 5,
+    "state": "Tech stocks are under pressure following Nvidia's ~8% drop and OpenAI's recent earnings. A major shift is occurring as Meta nears a deal to lease 375 MW of Google's Crux AI TPU capacity, signaling intense competition for compute power.",
+    "money": "Nvidia faces a direct threat to its market dominance, with forecasts predicting its share will fall below 40% by 2027 as ASIC shipments surpass GPU sales. While Nvidia remains the primary beneficiary of current demand, competitors like Google and Meta are aggressively securing alternative TPU capacity to capture value.",
+    "watch": "The industry trajectory is set for a structural shakeup in 2027 where custom ASICs will overtake general-purpose GPUs as the preferred compute architecture. Supply constraints will likely tighten further as major players race to secure specialized capacity before this market transition accelerates.",
+    "briefedAt": "2026-12-07T16:29:08.550Z"
+  }
+]

@@ -1,0 +1,541 @@
+{
+ "builtAt": "2026-12-07T16:45:58.467Z",
+ "basis": "3e0007459bd9",
+ "goal": "I'm new to hardware; I want to explain how a fab makes money and what limits supply",
+ "level": "beginner",
+ "intro": "This course moves from first-principles fab physics to the current geopolitical and economic constraints on AI hardware. Each module builds on the previous one to explain how silicon is made, why it costs so much, and what limits supply.",
+ "modules": [
+  {
+   "id": "the-physics-of-silicon",
+   "title": "The Physics of Silicon",
+   "level": "basics",
+   "goal": "Explain why making a chip requires extreme cleanliness and massive capital investment.",
+   "themes": [
+    "equipmentmaterials",
+    "foundryeconomics"
+   ],
+   "terms": [
+    "wafer",
+    "cleanroom",
+    "yield",
+    "capital intensity"
+   ],
+   "searches": [
+    "semiconductor fabrication plant wikipedia",
+    "why fabs cost billions",
+    "cleanroom dust control"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Increasing automation, which becomes increasingly more expensive the more the degree of automation approaches 100%.\n\nHigh-purity materials, such as noble gases, hydrogen, oxygen, aqua regia , ultrapure water , and wafers of ultrapure silicon.\n\nVery high consumption of electricity",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC to invest $100B more in US chip infrastructure",
+     "date": "2026-12-05",
+     "source": "Silicon Angle",
+     "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+     "date": "2026-12-04",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaWtPSTNvMjZCZnhTMUZYc01UTFhJcjB3TlVmWEh4aTlMUXJhdVZWQ2M1d2swOTFLR1RNR21iT2hUMEJZRDZMS3BHamE3MEdodGEzUEZsamhvWnJkWEdNOFV3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+     "date": "2026-12-07",
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+     "date": "2026-12-07",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNmplNnVXZzJGcVE4S3F0WDNVMWMwLUJka3JFbnpSU2tzamVuMlY2ajluOXpVQnp5RlpXcHpYMWg4UUtJYlJHdGJ3QjhWUjBTMktaVDVOX3QyNTdRQWN1V0ZKTkkxc3JFbDFpN0FZQUEwSFFSd1E?oc=5"
+    }
+   ],
+   "lesson": "Making a chip isn't just about code; it's about physics and purity. The entire process happens inside a cleanroom, a room where the air is filtered to remove dust down to the size of a human hair. A single speck of dust can ruin a chip because components are only a few nanometers wide [Semiconductor fabrication plant - Wikipedia]. To build this environment, you need massive capital investment. You aren't just buying machines; you are building a factory within a factory with its own HVAC systems and chemical recycling loops on the ground floor [Semiconductor fabrication plant - Wikipedia]. This makes fabs incredibly capital intensive, meaning they require huge upfront cash to operate.\n\nThe core material is the wafer, a thin slice of silicon grown in a giant crucible. These wafers act as the canvas where billions of transistors are etched using light and chemicals. If you drop one particle on a wafer during this process, that entire chip might fail. This leads to yield, which measures how many good chips you get out of the total number started. Low yield means wasted silicon and lost money.\n\nRecent news shows why this matters. TSMC recently announced another $100 billion investment in US infrastructure to expand capacity [Silicon Angle]. Meanwhile, leaders like Wei from TSMC are pointing fingers at tool makers like ASML and Applied Materials for global shortages [Tom's Hardware]. These companies make the machines that cut and etch the wafers. If they run out of parts or face delays, the fabs cannot produce chips, causing supply bottlenecks regardless of how clean the room is.\n\nThink of it this way: you can't just clone a factory. You need unique land, specialized power grids, and decades of engineering to get the cleanliness right. That's why one company like TSMC dominates; they have mastered the physics of keeping things clean while running expensive equipment at high speeds.",
+   "check": [
+    {
+     "q": "What is the primary reason a single dust particle can ruin a semiconductor chip?",
+     "a": "Because components are only a few nanometers wide, a speck of dust can prevent proper assembly or function."
+    },
+    {
+     "q": "Why is semiconductor manufacturing described as 'capital intensive'?",
+     "a": "It requires massive upfront cash to build specialized infrastructure like cleanrooms and chemical recycling systems."
+    },
+    {
+     "q": "What role does the ground floor play in a typical fab structure?",
+     "a": "It houses electrical equipment, support machinery, and systems for chemical delivery and recycling."
+    },
+    {
+     "q": "Who are the companies cited as potential bottlenecks for chip supply right now?",
+     "a": "ASML, Applied Materials, and Lam Research are being blamed for tool shortages limiting wafer supply."
+    }
+   ],
+   "ask": [
+    "What specific type of light is mentioned in the document regarding alignment tools?",
+    "How does TSMC's recent investment strategy reflect the industry's current priorities?",
+    "If yield drops significantly, what is the direct financial consequence for the fab owner?"
+   ],
+   "writtenAt": "2026-12-07T16:47:39.199Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "how-chips-are-made",
+   "title": "How Chips Are Made",
+   "level": "core",
+   "goal": "Describe the step-by-step process of turning a silicon wafer into an integrated circuit.",
+   "themes": [
+    "equipmentmaterials"
+   ],
+   "terms": [
+    "lithography",
+    "etching",
+    "deposition",
+    "photomask"
+   ],
+   "searches": [
+    "chip manufacturing process steps",
+    "how to make a processor",
+    "semiconductor fabrication flow"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Typically, an advance in chip-making technology requires a completely new fab to be built. In the past, the equipment to outfit a fab was not very expensive and there were a huge number of smaller fabs producing chips in small quantities. However, the cost of the most up-to-date ",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+     "date": "2026-12-07",
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+     "date": "2026-12-07",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNmplNnVXZzJGcVE4S3F0WDNVMWMwLUJka3JFbnpSU2tzamVuMlY2ajluOXpVQnp5RlpXcHpYMWg4UUtJYlJHdGJ3QjhWUjBTMktaVDVOX3QyNTdRQWN1V0ZKTkkxc3JFbDFpN0FZQUEwSFFSd1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials vs Nvidia: 50.4% vs 74.8% Margins",
+     "date": "2026-12-05",
+     "source": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX01wODdDQlRMRFdqRy1SQ1RlemVBMUJBQWhRVktNM1RJM2JybU1wd1UxYkNuREZMWDBMdzU1ZmloUW9nODFGQnZBc045OF81X3BSbE9sTlJ0WEVMQUdZdkdwZGhBQ1FuTVR0aTdnQ214bFpQUWNzMlVTbjYxQzBKdFFONXlBcXpZbFFFMGwyWWJ2RnBybG53Y1d3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+     "date": "2026-12-04",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaWtPSTNvMjZCZnhTMUZYc01UTFhJcjB3TlVmWEh4aTlMUXJhdVZWQ2M1d2swOTFLR1RNR21iT2hUMEJZRDZMS3BHamE3MEdodGEzUEZsamhvWnJkWEdNOFV3?oc=5"
+    }
+   ],
+   "lesson": "Turning silicon into a chip is not assembly; it is atomic sculpting inside a sterile bubble. The process starts with a silicon wafer, a thin disc of pure silicon grown in a furnace [Semiconductor fabrication plant - Wikipedia]. This wafer sits in a cleanroom, a room so clean that even one dust particle can ruin a multi-billion dollar chip. Inside, machines perform four core steps: lithography, etching, deposition, and doping.\n\nLithography is the art of drawing patterns onto the silicon. A photomask, a glass plate with a circuit design burned into it, sits above the wafer. Light shines through the mask, projecting the pattern onto a light-sensitive chemical layer on the silicon surface [Semiconductor fabrication plant - Wikipedia]. This step defines where transistors will live.\n\nNext comes etching. If lithography draws the picture, etching carves it out. An acid or gas blasts away unwanted material, leaving only the desired shapes in the silicon. Without precise etching, the electrical paths would be too wide or too narrow to function correctly.\n\nThen, deposition adds layers back on top. Machines spray atoms of metal or insulator onto the wafer, building up walls and floors for the tiny structures. This layering repeats dozens of times, creating a vertical city of billions of transistors.\n\nFinally, doping changes the electrical behavior of the silicon by adding impurities like boron or phosphorus. This turns pure silicon into conductive material that can switch on and off. The result is an integrated circuit ready for packaging.",
+   "check": [
+    {
+     "q": "What is the primary purpose of a photomask in chip manufacturing?",
+     "a": "To project a circuit design pattern onto a light-sensitive chemical layer via lithography."
+    },
+    {
+     "q": "Why must fabrication take place inside a cleanroom?",
+     "a": "Because even microscopic dust particles can ruin the delicate atomic structures being built."
+    },
+    {
+     "q": "What is the function of etching in the chipmaking process?",
+     "a": "To carve away unwanted material based on the pattern drawn by lithography."
+    },
+    {
+     "q": "How does doping affect the silicon wafer?",
+     "a": "It adds impurities to change the electrical conductivity, allowing the silicon to switch on and off."
+    }
+   ],
+   "ask": [
+    "What specific tool shortage did TSMC's Wei highlight as a root cause for the compute shortage?",
+    "How do lithography and etching work together to define transistor shapes?",
+    "Why are modern semiconductor fabrication plants considered among the most expensive structures built?"
+   ],
+   "writtenAt": "2026-12-07T16:49:12.994Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "the-cost-of-scaling",
+   "title": "The Cost of Scaling",
+   "level": "core",
+   "goal": "Calculate how increasing wafer size and node density changes the economics of production.",
+   "themes": [
+    "foundryeconomics",
+    "equipmentmaterials"
+   ],
+   "terms": [
+    "node size",
+    "wafer size",
+    "retrofitting",
+    "capex"
+   ],
+   "searches": [
+    "fab cost per wafer",
+    "why 450mm wafers are delayed",
+    "semiconductor scaling economics"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Typically, an advance in chip-making technology requires a completely new fab to be built. In the past, the equipment to outfit a fab was not very expensive and there were a huge number of smaller fabs producing chips in small quantities. However, the cost of the most up-to-date ",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+     "date": "2026-12-07",
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC to invest $100B more in US chip infrastructure",
+     "date": "2026-12-05",
+     "source": "Silicon Angle",
+     "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+     "date": "2026-12-04",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaWtPSTNvMjZCZnhTMUZYc01UTFhJcjB3TlVmWEh4aTlMUXJhdVZWQ2M1d2swOTFLR1RNR21iT2hUMEJZRDZMS3BHamE3MEdodGEzUEZsamhvWnJkWEdNOFV3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Is Up 20% in a Year. Stacy Rasgon Says Investors Price In “a Peak Capex Probably in 2027”",
+     "date": "2026-12-05",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNFo4UFo1aUZsMHd6QXVuM05VaFZMZmxSS3pyWmVzMHFvXzU4MUc1Umx0OWVQY3N2UTlNbUlZTW4wTGd4UDVwT21zSXhlM2NIVWZUZjBld1ZUTkFOeFk4bjVzS0QyNVBBMWZHaW1BT2ZKOUg4VGFyd2dkU3pkWXJNNWJvdzBTcENJVEJXS25qLXVqZ01nXzRWMWRpdE43eU1HQ18xRzZFdkNWSlR1R0ZjejRzeTdlcDdaNm9xbUV2U0J2QkxSeDdKNA?oc=5"
+    }
+   ],
+   "lesson": "Scaling up chip production isn't just about bigger machines; it's a fundamental shift in how you spend money. The core metric here is wafer size, the diameter of the silicon disk holding chips. Moving from 200mm to 300mm was a massive leap because one large wafer holds many more chips than several small ones. This spreads the fixed costs of chemicals and machine time across more units, drastically lowering the cost per chip [Semiconductor fabrication plant - Wikipedia]. However, you cannot simply upgrade old equipment to handle larger wafers; the machinery is physically locked into its original design. Retrofitting existing fabs for 450mm or even 300mm production is practically impossible without rebuilding the entire factory floor.\n\nThis leads to a critical decision: do you keep your older, cheaper-to-run lines for simple logic chips, or invest billions in new state-of-the-art lines? The industry has historically pushed for ever-larger nodes and wafers to maximize yield. For decades, the goal was to move from 300mm to 450mm wafers by 2018, but joint research efforts stopped dead in 2016 [Semiconductor fabrication plant - Wikipedia]. Why? Because the economics of building a new fab for larger nodes require insane capital expenditure, or capex. Capex refers to the heavy upfront investment in physical assets like land, buildings, and specialized tools.\n\nRecent headlines show this tension playing out now. TSMC's leader recently put CEOs of tool makers on the spot regarding global compute shortages, highlighting that tool shortages are the root cause of maxed-out wafer supply [Tom's Hardware]. Meanwhile, TSMC is pouring another $100 billion into US infrastructure to keep up with demand [Silicon Angle]. Conversely, Applied Materials stock has declined amid sector weakness, though its CEO notes investors might price in a peak capex cycle around 2027 [TIKR.com]. The lesson is clear: increasing node density and wafer size drives efficiency but demands massive, irreversible capital outlays that can easily bankrupt a company if the market doesn't absorb the new chips.",
+   "check": [
+    {
+     "q": "Why is it impossible to retrofit existing machinery for larger wafer sizes?",
+     "a": "Machinery is physically designed for specific wafer dimensions and cannot be modified to handle significantly larger disks."
+    },
+    {
+     "q": "What does the term 'capex' stand for in this context?",
+     "a": "Capital expenditure, referring to the heavy upfront investment in physical assets like factories and tools."
+    },
+    {
+     "q": "Why did joint research on 450mm wafers stop in 2016?",
+     "a": "The economics of building new fabs for larger nodes were deemed too risky or unviable, halting the project."
+    },
+    {
+     "q": "How does increasing wafer size affect production costs?",
+     "a": "It spreads fixed costs like chemicals and fab time over more chips, lowering the cost per individual chip."
+    }
+   ],
+   "ask": [
+    "Why do older foundries still exist if they use smaller wafers?",
+    "What is the relationship between tool shortages and wafer supply?"
+   ],
+   "writtenAt": "2026-12-07T16:51:02.183Z",
+   "by": "qwen3.5:4b run inside the GitHub job (free)"
+  },
+  {
+   "id": "the-ai-engine",
+   "title": "The AI Engine",
+   "level": "core",
+   "goal": "Identify which chip architectures are specifically designed for artificial intelligence workloads.",
+   "themes": [
+    "chipdesignnpu"
+   ],
+   "terms": [
+    "NPU",
+    "tensor core",
+    "AI accelerator",
+    "memory bandwidth"
+   ],
+   "searches": [
+    "what is an NPU in chips",
+    "AI vs CPU architecture differences",
+    "neural processing unit design"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Typically, an advance in chip-making technology requires a completely new fab to be built. In the past, the equipment to outfit a fab was not very expensive and there were a huge number of smaller fabs producing chips in small quantities. However, the cost of the most up-to-date ",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+     "date": "2026-12-02",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Amazon expands custom silicon portfolio with Trainium3SR and Graviton5 instances",
+     "date": "2026-12-06",
+     "source": "TechGig",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTlRpelJLazRCMGcyN1RFbjItX0p1S3lKRGlVTGRBTEY1cnE3TkU5c0ZBbzFhVVFVeVo5NHdiUWp0Q2pnd2Z6RVNtV3VqYTJOYmQ0VVdhT2c3UEdqeERSSEVCVXlnVm1Bd0YyWlVlQlowTks3WUZ4QmpVemlDdENzQjE1QjVHRGp2Mkxzckg2bzVmZjJUXzJYX2lEbjd2WXNKUkJ1cUlkaXN6YWNPZ0xuRUxQa2U5TnVoTkxNUzJPcUdDMGdDa3NOemZpQkZkOXdxZGfSAdcBQVVfeXFMTXlKZ1owWFM5V29PU0FsMnQwbnVUMEdNWkstcERNczQzT1k0TXFDRmhtNk9QQjZ1bnR6ZkFrR1VDcWJIOXJrNG1SREN1U2w3U1hqaU5WeEtYU1M1NDQ3cGZZcE1rWUx1WWh5bjZPQUVBREcwZnhIODBER1pCTXpyQ0hhcG9JRWQ3OW5QODZYTFZrMWItZzQtMU51Nkk1NXRVY09Rc3NEbXNxRnBsYXRUS3drUjc3UXJtbW1vZlVIWmhtZHdlbzE1c3dLZzFZcFhIVEE2dl82Q2s?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "\"Move Over, Nvidia\": Google TPU vs. Amazon Trainium Takes Shape",
+     "date": "2026-12-06",
+     "source": "Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmpZMG5qbEFzSEdGZ0RtN0FFbmtPUEZNMU1JbHhQeldWR3NHWkJLRVpjVUlMVHFPSjhraDZBeHJVbUZiQmMxTHNQZDJ1d25rMXdBd0NDaG5HYm5uZk5vUGtQdVhwaEVXcTRUMFZfM2JWLVByWnF1TWQwZXpUYnF5QWozSDBSMW1WYzZzXzRQUmE4YnNTTUZoekp4TnBqaDQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Meta Google TPU Deal: 2027 Plan vs Nvidia's Millions",
+     "date": "2026-12-05",
+     "source": "shattered.io",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOENTRWlCeGJ5QWlvaGVTWXZ4MWVjTkVNbExfNE8taWhmWGVtd0JNeVlhaERtZ1JLTjJJdjgwd3VCakFvT0pDRGRTdXpuNVR3TkV1M05TWkZPVWdnblRDa0ZuZmtEcFpfLXduZUlSMUpiVmRXY3BETEdENXNNNHFybUx5VU9GZnNjWC1kWA?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "supply-chain-shock",
+   "title": "Supply Chain Shock",
+   "level": "deeper",
+   "goal": "Analyze how logistics bottlenecks and material shortages create market volatility.",
+   "themes": [
+    "supplychainlogistics",
+    "equipmentmaterials"
+   ],
+   "terms": [
+    "lead time",
+    "semiconductor shortage",
+    "global supply chain",
+    "wafer inventory"
+   ],
+   "searches": [
+    "semiconductor supply chain delays",
+    "why chip shipments are down",
+    "geopolitics export controls"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrof",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
+     "date": "2026-12-07",
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQeGFtVDVoTG56dTJoQjF4b0lPWktGeUtsMlpfSWc2U19KTmdhUzFqSXlwRVRBZjBpYkxoWXRuc1Z2SFkxQ1Y1NkhfdGxmdVlZdWNvaTBPM0ljNUlHWEtFb3RCNS1ZQjJWRFdzMTJTUHFvQUlLaHNBeG5CYi1HS2N2UWtIdDI3c0xOZmo4bGRkV0dTMnl5YkRmeU5OZ3A1RDJNamw1UUR2cWJRbmRDQnNQWkdPY2dZZ2gwRUk0T3BNUllOeEZCcGQzOXdaWDlBVXhnZ3JoTFh3NGxkdjBJb1ROM1dKSEVCUkhBMlp5a0g5elBZVWZyVjlma1g4cVZKOU5xR0FCRWVUbTJiY2htSm9PejlsaDlpS25kVUxGazd0RGxLZlMwMWd6TlphbXRyZzhMaVNaSmx5d1pVRms5anNDLXhvbGZYbE5GZzFSbGdpbW1Lekh0d1gzWkZGdEpEQkNKNnYxRUgtVHVfcm5ybWh0Vlo0ZHNLazJaV0Y1RXU1ZjE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Declines Amid Broader Semiconductor Sector Weakness : 기업주식정보 : JKN",
+     "date": "2026-12-04",
+     "source": "재경일보",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtaWtPSTNvMjZCZnhTMUZYc01UTFhJcjB3TlVmWEh4aTlMUXJhdVZWQ2M1d2swOTFLR1RNR21iT2hUMEJZRDZMS3BHamE3MEdodGEzUEZsamhvWnJkWEdNOFV3?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Applied Materials Sinks 6%, Lam Research Down 7% as OpenAI Revenue Shortfall Hits Chip Stocks",
+     "date": "2026-12-04",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZDQzcEltWHZDdEhLbkprcl80UjRDQWJhVWJQUTc4Qml0cE5Da1JrMkN6UzdBWGhpTE84b2FvLVJUeGluRmJESDhWT1N3dmFMZkpqa1JZRVluckRQaUNpZDBOMFlCVlhOME4taDhhekthQVR0NVUxYmJVM09qQ2h3OVNNNHNLdkdxQU15SEpwNEQ3LXBXeTdQYk5DU25TMUIzcmZNQTEyal9vMzZ4UlpwTzF5OHBmY2s?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC's Wei Tells Customers to Stop Squeezing Him and Go After ASML, Applied Materials, Lam Research",
+     "date": "2026-12-07",
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yNmplNnVXZzJGcVE4S3F0WDNVMWMwLUJka3JFbnpSU2tzamVuMlY2ajluOXpVQnp5RlpXcHpYMWg4UUtJYlJHdGJ3QjhWUjBTMktaVDVOX3QyNTdRQWN1V0ZKTkkxc3JFbDFpN0FZQUEwSFFSd1E?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "the-profit-model",
+   "title": "The Profit Model",
+   "level": "deeper",
+   "goal": "Explain how foundries monetize their assets and where the real profit lies in the industry.",
+   "themes": [
+    "foundryeconomics",
+    "competitivelandscape"
+   ],
+   "terms": [
+    "wafers sold",
+    "capacity utilization",
+    "margin compression",
+    "foundry vs fabless"
+   ],
+   "searches": [
+    "how do foundries make money",
+    "semiconductor margin analysis",
+    "TSMC business model"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrof",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+     "date": "2026-12-04",
+     "source": "Silicon Angle",
+     "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+    },
+    {
+     "kind": "story",
+     "title": "TSMC to invest $100B more in US chip infrastructure",
+     "date": "2026-12-05",
+     "source": "Silicon Angle",
+     "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
+    },
+    {
+     "kind": "story",
+     "title": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition",
+     "date": "2026-12-03",
+     "source": "Kotak Neo",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlc0NHEyS1A1UlBtVUZjTWgyMXJWMWNZX3dXdGZTSkE4TDgyLWRWTFV1V1dOX3IzZFljLXZna0NpZjVaX3A4c0lwbFI4UEFjb21xcC0yRW0zaFd4cTlpUlh1Vjkzell4azctOWpGaDdQR0lfWW5aSDRGd1dBT0luVDNIeUltdHJWNkZUQWl3bjdGNXk0OXIxVlFlNXZtVEtzekU4bTIzQjdCYVF4cTl1V2hlRnQyZw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "the-arms-race",
+   "title": "The Arms Race",
+   "level": "deeper",
+   "goal": "Compare the strategies of major players and identify who is winning the hardware competition.",
+   "themes": [
+    "competitivelandscape",
+    "chipdesignnpu"
+   ],
+   "terms": [
+    "market share",
+    "technology node race",
+    "dominant player",
+    "innovation cycle"
+   ],
+   "searches": [
+    "semiconductor industry leaders 2024",
+    "who makes the best AI chips",
+    "competitive landscape foundries"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Typically, an advance in chip-making technology requires a completely new fab to be built. In the past, the equipment to outfit a fab was not very expensive and there were a huge number of smaller fabs producing chips in small quantities. However, the cost of the most up-to-date ",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Will AI Accelerator Launch Change NXP Semiconductors' (NXPI) Narrative",
+     "date": "2026-12-01",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSkt3TmloSkxCNE1UZkJLeVdwSHJQczhSWDhWNnNoQzNoX0xnTmE0Ykp3emRIMEp0YUF6aE5oem5obm1lZjUydUd6V3ZTeGpDa2dnT2xUZVRFRTh1LXRLRldqTjV1T091V2NDa1p2RUxqc2RhWWJUa1ZaZmowS0sxTXQ5czJJTU5xTnVhdVJRMmxuUlRmY18tRzR4MFQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
+     "date": "2026-12-02",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Amazon expands custom silicon portfolio with Trainium3SR and Graviton5 instances",
+     "date": "2026-12-06",
+     "source": "TechGig",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTlRpelJLazRCMGcyN1RFbjItX0p1S3lKRGlVTGRBTEY1cnE3TkU5c0ZBbzFhVVFVeVo5NHdiUWp0Q2pnd2Z6RVNtV3VqYTJOYmQ0VVdhT2c3UEdqeERSSEVCVXlnVm1Bd0YyWlVlQlowTks3WUZ4QmpVemlDdENzQjE1QjVHRGp2Mkxzckg2bzVmZjJUXzJYX2lEbjd2WXNKUkJ1cUlkaXN6YWNPZ0xuRUxQa2U5TnVoTkxNUzJPcUdDMGdDa3NOemZpQkZkOXdxZGfSAdcBQVVfeXFMTXlKZ1owWFM5V29PU0FsMnQwbnVUMEdNWkstcERNczQzT1k0TXFDRmhtNk9QQjZ1bnR6ZkFrR1VDcWJIOXJrNG1SREN1U2w3U1hqaU5WeEtYU1M1NDQ3cGZZcE1rWUx1WWh5bjZPQUVBREcwZnhIODBER1pCTXpyQ0hhcG9JRWQ3OW5QODZYTFZrMWItZzQtMU51Nkk1NXRVY09Rc3NEbXNxRnBsYXRUS3drUjc3UXJtbW1vZlVIWmhtZHdlbzE1c3dLZzFZcFhIVEE2dl82Q2s?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "\"Move Over, Nvidia\": Google TPU vs. Amazon Trainium Takes Shape",
+     "date": "2026-12-06",
+     "source": "Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTmpZMG5qbEFzSEdGZ0RtN0FFbmtPUEZNMU1JbHhQeldWR3NHWkJLRVpjVUlMVHFPSjhraDZBeHJVbUZiQmMxTHNQZDJ1d25rMXdBd0NDaG5HYm5uZk5vUGtQdVhwaEVXcTRUMFZfM2JWLVByWnF1TWQwZXpUYnF5QWozSDBSMW1WYzZzXzRQUmE4YnNTTUZoekp4TnBqaDQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "demand-vs-capacity",
+   "title": "Demand vs Capacity",
+   "level": "now",
+   "goal": "Connect current AI model adoption rates to the physical limits of global chip production.",
+   "themes": [
+    "aidemanddrivers",
+    "advancedlithography"
+   ],
+   "terms": [
+    "AI demand drivers",
+    "capacity crunch",
+    "physical limit",
+    "production cap"
+   ],
+   "searches": [
+    "AI demand vs chip supply",
+    "what limits AI chip production",
+    "current fab capacity utilization"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrof",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Global Semiconductor Industry Faces New Challenges as AI Chip Demand Reshapes Supply Chains",
+     "date": "2026-12-06",
+     "source": "Bold News",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNU1ZnT0xTZ1FKUnctcG1STXY1V05ObVZpTmhSSFEtU2tlTmFUN3pPY1B3bUJEX0xMb1A3WnhLR2pQMzc3TDBwNW9JdkdPcDdERGQ4aGZPSkZNYWNrS21WZFRJX1R0SjIyamxyclZtSWNaZU0yUWV5SmFUUWdWQ1dsNzlrdHJmVDd1eThwVEN0bWdsa3dXZDBWS3BHTncyS09xN19zN2FLQWJ1amZnZExjaGVONktKTm9EUmcw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Amazon’s AWS chief admits AI chip demand is outpacing supply",
+     "date": "2026-12-02",
+     "source": "Rolling Out",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tb3BpMFRDX1M0QXNZcVZoQjFCVFZnWGc1VmtUcWpEcllQdXVXTG1BMFV4NzVoRGZGRmdPdDdUWVNzSHFHZk1tXzhzQmFtU1piMjNXVjRGSzFhSy01Ry1tcFZTTU9vdFJPOEVVcEdkZw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "MIRAINI's first-half operating profit doubles on memory and car-chip demand, but a ¥6.4bn accounting gain lifts net profit",
+     "date": "2026-12-07",
+     "source": "Tokyo Brief",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWnpCc1Fmcm5uZzNLd19mTm8zYlFxWHZrcUtGb3p5NXAtNlF2d2xva2E1SGxLWVpWaENQTjNrMURIenpxSk55M0h1cmJYNWtxemZmNDJSYkViRVRCQ1czWlFVbVFwdE9GOWRfaE9ZeHhVSUV5bjFxTEk3aXd3eFJPV0pYNlp5RC01SUU2b2xTVQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
+     "date": "2026-12-05",
+     "source": "TIKR.com",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXZsTFI0enI5ckhBYjNBbG9KZEp0c3VQcllVdnFsQThxWnF1anIzOE42ZS1KdDI2LXg1cWJJVVhhdVVKclByWkdZakcwb0JldzZpblpvek9kZnE4Yl9HeHdld3AtOWR0dlRENWxQekVlWXVULVNRQmhwQjZpZGJrelViQW5hOFlWblVacnA4TS1tc0lkenJtNTh3Tk9jb2hkdktzUXgzSjNQR3pqYVNJNTl4RnZ3WldNMDE0TTNadDIxQWxjWVlaZExIUUFfTU1NMFQ4Ng?oc=5"
+    }
+   ]
+  }
+ ]
+}
