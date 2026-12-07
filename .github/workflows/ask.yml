@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
-      - uses: Johnnyohay/the-deployer/.github/actions/setup@v0
+      - uses: Johnnyohay/the-deployer/.github/actions/setup@next
         with:
           groq-key: ${{ secrets.GROQ_API_KEY }}
       - name: Collect the conversation so far
