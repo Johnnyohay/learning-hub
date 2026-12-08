@@ -1,12 +1,22 @@
 [
  {
+  "id": "G1hi8wvhDjk",
+  "title": "Zapheap Episode 1: Power Pullers!",
+  "channel": "Fully Charged Show",
+  "topic": "generation",
+  "d": "2026-12-08T17:00:00+00:00",
+  "short": false,
+  "views": 183096,
+  "desc": "Robert Llewellyn and Colin Furze have officially teamed up to co-host Zapheap, a modern, all-electric reboot of the classic Scrapheap Challenge."
+ },
+ {
   "id": "FGLCC9JdgrU",
   "title": "#Zapheap Trailer! ⚡🔩 🛠️",
   "channel": "Fully Charged Show",
   "topic": "generation",
   "d": "2026-12-07T19:42:18+00:00",
   "short": true,
-  "views": 7024,
+  "views": 8843,
   "desc": "It's ALMOST time! Join us tomorrow at 5pm for the 1st episode of Zapheap! Robert Llewellyn and Colin Furze have officially teamed up to co-host Zapheap, a modern, all-electric reboot of the classic Scrapheap Challenge! Two Teams, 10 Hours! Let's Go! ⚡🔩 🛠️ 👀 #zapheap…"
  },
  {
@@ -16,7 +26,7 @@
   "topic": "generation",
   "d": "2026-12-04T23:30:43+00:00",
   "short": false,
-  "views": 127,
+  "views": 129,
   "desc": "This demonstration showcases Intel's FPGA-based OBMF over USB proof of concept, presented at the 2026 OCP Summit."
  },
  {
@@ -36,7 +46,7 @@
   "topic": "generation",
   "d": "2026-12-04T10:00:18+00:00",
   "short": false,
-  "views": 9076,
+  "views": 9216,
   "desc": "Andrew Sharp and Ben Thompson spend the first hour on the future of e-commerce. They discuss two New York Times stories on online shopping, what Ben has managed to buy with AI agents, Google’s Universal Shopping Cart, and where they part ways with AI skeptics and doomers."
  },
  {
@@ -46,7 +56,7 @@
   "topic": "generation",
   "d": "2026-12-01T17:00:33+00:00",
   "short": false,
-  "views": 560786,
+  "views": 565715,
   "desc": "Robert Llewellyn gets his first look at Colin Furze's underground bunker, tunnel system and work-in-progress garage, and he's seeing it all in person after years of watching it online! Colin and Robert have also made two episodes of Zapheap Challenge, an electric reboot of…"
  },
  {
@@ -56,7 +66,7 @@
   "topic": "generation",
   "d": "2026-11-29T14:15:00+00:00",
   "short": true,
-  "views": 143924,
+  "views": 143951,
   "desc": "Robert and his roving reporter look at the latest exciting news from XPENG at this year's Guangzhou Auto Show @xpeng_global #xpengAIday Check out our sister channel Everything Electric TECH: https://www.youtube.com/@EverythingElectricShow Support our StopBurningStuff campaign:…"
  },
  {
@@ -66,7 +76,7 @@
   "topic": "generation",
   "d": "2026-11-26T17:00:15+00:00",
   "short": false,
-  "views": 97223,
+  "views": 97667,
   "desc": "Robert's been out and about in the new AION UT! It's a compact five-seat electric hatchback with a 60kWh LFP battery, impressive interior space and a surprisingly large boot."
  },
  {
@@ -96,7 +106,7 @@
   "topic": "generation",
   "d": "2026-11-25T22:12:47+00:00",
   "short": false,
-  "views": 1330,
+  "views": 1351,
   "desc": "Watch Intel in collaboration with SambaNova demonstrating how disaggregated inference can optimize latency-sensitive workloads by assigning prefill and decode to complementary compute architectures."
  },
  {
@@ -116,7 +126,7 @@
   "topic": "generation",
   "d": "2026-11-20T10:00:20+00:00",
   "short": false,
-  "views": 14221,
+  "views": 14224,
   "desc": "Ben Thompson and Andrew Sharp discuss why Jensen Huang is unlikely to return to Nvidia, what media coverage got wrong about Nvidia’s dealings in Southeast Asia, the outlook for China’s chip ecosystem, and how Huang’s judgment gave his policy opponents an opening."
  },
  {
@@ -126,7 +136,7 @@
   "topic": "generation",
   "d": "2026-11-18T20:27:34+00:00",
   "short": false,
-  "views": 567,
+  "views": 570,
   "desc": "11.12.2026 - Valerie Taylor, Julie Carrera, Nina Andrejevic, Sean Roget, Shawna Li In this installment of the Argonne OutLoud Public Lecture Series, meet the next generation of scientists helping shape the future of discovery at Argonne National Laboratory."
  },
  {
@@ -136,7 +146,7 @@
   "topic": "generation",
   "d": "2026-11-17T17:00:10+00:00",
   "short": false,
-  "views": 225455,
+  "views": 225635,
   "desc": "In this episode of Everything Electric CARS, Robert drives the brand new, all-electric BMW 3 Series. It’s a proper sport saloon, quick, and beautiful to drive with up to 500 miles of range! Could this be Roberts favourite EV of all time?"
  },
  {
@@ -156,7 +166,7 @@
   "topic": "generation",
   "d": "2026-11-13T02:28:05+00:00",
   "short": false,
-  "views": 23272,
+  "views": 23274,
   "desc": "What would Nvidia—and the AI ecosystem—look like without Jensen Huang? Ben Thompson and Andrew Sharp examine the bets that built Nvidia, Huang’s role in the AI buildout, and what his absence could mean for startups, open models, and the company’s future."
  },
  {
@@ -176,7 +186,7 @@
   "topic": "generation",
   "d": "2026-11-09T16:03:56+00:00",
   "short": false,
-  "views": 284,
+  "views": 286,
   "desc": "Argonne brings together science, technology and creativity to explore some of the world's most complex questions."
  },
  {
@@ -186,7 +196,7 @@
   "topic": "generation",
   "d": "2026-11-06T10:00:21+00:00",
   "short": false,
-  "views": 10802,
+  "views": 10803,
   "desc": "Ben and Andrew begin with reactions to this week’s elections and their implications across tech. First: The resounding rejection of AI data centers in localities across the country, why a pause in Texas is particularly problematic for U.S."
  },
  {
@@ -216,7 +226,7 @@
   "topic": "generation",
   "d": "2026-11-04T00:01:25+00:00",
   "short": false,
-  "views": 242120,
+  "views": 242470,
   "desc": "Robert drives the new Hyundai IONIQ 3! Could this small, light, aerodynamic and surprisingly affordable electric hatchback become Robert's new favourite EV?"
  },
  {
@@ -226,7 +236,7 @@
   "topic": "generation",
   "d": "2026-10-30T09:00:37+00:00",
   "short": false,
-  "views": 15017,
+  "views": 15019,
   "desc": "Anthropic’s IPO filing opens the books on AI economics. Ben Thompson and Andrew Sharp examine its margins, training vs. inference costs, and who will pay for compute—then turn to AI bubble questions and Meta’s continued spending."
  },
  {
@@ -246,7 +256,7 @@
   "topic": "generation",
   "d": "2026-10-29T17:00:28+00:00",
   "short": false,
-  "views": 122430,
+  "views": 122456,
   "desc": "In this is a rather unusual episode of the Everything Electric show, Robert reviews three cars and one of them isn’t electric! First, Robert takes the BYD Seal 6 PHEV on a 300-mile run to Loch Lomond and buys petrol for the first time in 13 years."
  },
  {
@@ -256,7 +266,7 @@
   "topic": "generation",
   "d": "2026-10-23T20:17:45+00:00",
   "short": false,
-  "views": 106,
+  "views": 107,
   "desc": "Private cloud strategies need a clear roadmap—not guesswork. ​ Presidio’s Eric Bursley shows how Presidio's 35-question assessment tool helps users assess seven key areas and identify a VMware Cloud Foundation solution that's best for their organization."
  },
  {
@@ -276,7 +286,7 @@
   "topic": "generation",
   "d": "2026-10-23T19:40:15+00:00",
   "short": false,
-  "views": 131,
+  "views": 132,
   "desc": "Data centers need more performance while managing complexity. ​ Kenneth Lund and Marco Valle from Atea show how Intel QuickAssist Technology (#IntelQAT) can increase application performance and free up general-purpose CPU cores."
  },
  {
@@ -296,7 +306,7 @@
   "topic": "generation",
   "d": "2026-10-23T09:00:17+00:00",
   "short": false,
-  "views": 14583,
+  "views": 14587,
   "desc": "Ben and Andrew discuss Netflix’s growth problems, ominous cybersecurity developments, Meta’s VR glasses, and Anthropic’s approach to alignment."
  },
  {
@@ -306,7 +316,7 @@
   "topic": "generation",
   "d": "2026-10-22T16:00:20+00:00",
   "short": false,
-  "views": 51574,
+  "views": 51581,
   "desc": "We take the new Renault Twingo for a first drive around London with Renault brand CEO Fabrice Cambolive. The Twingo arrives in the UK very early next year. We got behind the wheel of a left-hand drive car ahead of the right-hand drive models."
  },
  {
@@ -336,7 +346,7 @@
   "topic": "generation",
   "d": "2026-10-19T13:56:10+00:00",
   "short": false,
-  "views": 226,
+  "views": 227,
   "desc": "Most enterprises already have AI PCs in their environment. The real challenge is turning that investment into measurable business outcomes."
  },
  {
@@ -346,7 +356,7 @@
   "topic": "generation",
   "d": "2026-10-13T12:39:37+00:00",
   "short": false,
-  "views": 149295,
+  "views": 149362,
   "desc": "The Citroën 2CV is BACK, and it's electric! 🇫🇷⚡ We're at the Paris Motor Show for a first look at Citroën's reborn 2CV."
  },
  {
