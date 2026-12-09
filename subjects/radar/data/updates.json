@@ -1,5 +1,109 @@
 [
   {
+    "id": "u-20261209-drug-shortage-extends-another-six-months",
+    "d": "2026-12-09",
+    "title": "Drug shortage extends another six months",
+    "body": "Drug shortage extends another six months",
+    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+    "sectors": [
+      "shortages"
+    ],
+    "type": "Shortage",
+    "companies": [],
+    "src": {
+      "t": "Pharma in Focus",
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iTEVTSXk2c1pKWlRCVm1KMkFRMWdCVUZPcmpSM3BhdUlzdzkzM2M4Nl9UdjhLTFVIQ0JFWDdtUHV3OFpVWUF3OWFwY21mNzNsdk1rSW1sZW1SWkRsalpHVXkySQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-wsu-doctoral-student-earns-global-award-for-antimi",
+    "d": "2026-12-09",
+    "title": "WSU doctoral student earns global award for antimicrobial resistance funding study",
+    "body": "WSU doctoral student earns global award for antimicrobial resistance funding study",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "WSU"
+    ],
+    "src": {
+      "t": "WSU Insider",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYldFRUxTdi11aXgwYThKZ0ZSNnFzQVpjT2hJYnVBNHp4eml4bC0yd2tDM3hZRUt6UDlJNXJLZEdHQVpHY3FwaUgzQkcwbGV3LTZkekk5T2o2V3lVaERqUVAzN0RuZzNXczZlT3UxTGRPU2t0UlF0M2tQOEhfU0hFYzNhWDYtSUZoeDB4SlBlQnE3SmNlX1h0RFRzNHJTVWZURVduTzNtR0pRbmtCR0F4b2djWElkV25YbS1pdQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": [
+      "WSU"
+    ]
+  },
+  {
+    "id": "u-20261209-survivors-demand-person-centred-actions-against-an",
+    "d": "2026-12-09",
+    "title": "Survivors demand person-centred actions against antimicrobial resistance",
+    "body": "Survivors demand person-centred actions against antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Modern Ghana",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHdDNGxuS29ESW9tanZMTVZ1SC0wVlVWUk4tZ21wMUxEMUo4dU1GUlZXenY0OUZSeldhYkJaV2stSTg0WS1BOXEtb1VIeVFKaXh5WDRibjBVS252enlxRlRpa0luMm9Za18yS25IWWxQSlhFalVEbVZhVnhTVDZlbE1rS0U1VjEyNVhNVUYwVU1WZHlhWTNTdtIBlwFBVV95cUxQSE90d0ZZM3ZkOHJMTFRXc01oeFViMXhoYi1NckNkRlRITjNJc3VxVEtFM2dFcUpBZmJiWnBWMkYyaUctVXozZV9IWG9MV0R6NTZjUDV6LVh0WGFRVGJreXAzZWk3eTE4SlZVdGR3UjB5c3l3bWhzdzBCQmNxaTR2S0Nzdkg1dEY1eEtWR0taZWJzRmNiUzZz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-uk-launches-3m-project-to-tackle-antimicrobial-res",
+    "d": "2026-12-09",
+    "title": "UK Launches £3m Project to Tackle Antimicrobial Resistance In Nigeria, Worldwide",
+    "body": "UK Launches £3m Project to Tackle Antimicrobial Resistance In Nigeria, Worldwide",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "TVC News",
+      "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmMwR0w3X0pXbkdUdGdSV2F0bTRwcDl3a2xpNWVxTFNWang3OEZuU04yTHZ2LWpGU3ZJOG0yYUpjcTVEQUNKVXM3VDNQRG1Ib3BaMEtpenFNZ0I5VFdoVUtFOEdrRGg3OHlLNHFBWFVvWWVScy1xbTJvUUlYczVYdDZqNVRaSF9sT2VVMURXZmpyWHVwMkJCUTlvVXJ0eXdjOEh2NQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-a-ram-democrats-and-vinces-address-in-a-day-the-go",
+    "d": "2026-12-09",
+    "title": "A-RAM, Democrats and Vinces address in a day the good practices against antimicrobial resistance and the roadmap for the next legislature",
+    "body": "A-RAM, Democrats and Vinces address in a day the good practices against antimicrobial resistance and the roadmap for the next legislature",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Demócrata",
+      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcE5jcHlJMEhqU1l2TnpHdzlJdER6WEtiTVRXVEY0WUNyR0xaSmFYZzZsTHQ2SzgydFRHMDZxeThQel9Rd2dBbUFuX0NJdmIzb3FJSHJEaGZMQUU2dnkzX3RkN0xESEY0NlEzaWRPTk10d25tV2xWX3Jrc3R1bnRXTjhicVVWMURudHVOSnM2aEw3Rnd3MXFPSVNuQ3NEWG8yQ3FubDU3QUNlQlZyb3lYRjhEOVRXU3l1eTNWc29SXzRYTUpub3dnc1JIdUFYMktrWG9DZC1lWXNLTENpOHZGczBKa2d0VGdURFpVWVM3ejRkcHlqUm5UblhDUGVrd1lhYUHSAYcCQVVfeXFMT2ZXUHFucnNjMDdtcGFvZnFhaHlxRVlYdks5eWQtS1lZSk9LUm5Qb24tbGdhRTBfcHhsOHJ4SmZ3UnZiTTFnY0tUd3M1WGVJM2t6b3BVdjNBUXlfcDVUejQ4dG1PTGNkWlVMVTN6WjJ5WEl5Q3Ixc2hjaEtTN2pXTk83VFFRdnRIMVR3STVzZElCTEFNOVJBbjRjMTNvOThBX0kwZUhGd3JZVGN1T1pNeVZyVkJ3SVBoa2R4eW5nMFREVmFuLVFqRUFYdkNCbUN1TElsOHZFZFpJUkJ6MktERnRwZncxRG5nZkg3MXowTXprWDM2OWY5LXRvV3k0Z1Z6RWlLcTlkbFU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261208-stat-the-u-k-struck-a-drug-pricing-deal-with-the-u",
     "d": "2026-12-08",
     "title": "STAT+: The U.K. struck a drug pricing deal with the U.S. One European country thinks it was a lousy one",
@@ -880,6 +984,30 @@
     "auto": true,
     "orgs": [
       "WHO"
+    ]
+  },
+  {
+    "id": "u-20261203-gsk-starts-phase-3-trial-of-shingrix-vaccine-for-h",
+    "d": "2026-12-03",
+    "title": "GSK Starts Phase 3 Trial of Shingrix Vaccine for Heart Attack, Stroke Prevention",
+    "body": "GSK Starts Phase 3 Trial of Shingrix Vaccine for Heart Attack, Stroke Prevention",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "News",
+    "companies": [
+      "GSK"
+    ],
+    "src": {
+      "t": "Moomoo",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQajBUc1JOMC1mSGs1dVN6LU9Hc1E5QzFEX0dPSnZFYUR1N3o0amYwdDdYUVRaZDVQQTI4amRza0hjeVlSNE5lVE52aDlDSUVKNEJzUWUzRW56TnBUQXlVakFqLXJ4SWMza0Q0UDNZaERzemZpM0gxTmZHYmstOEdteUNUd1dQb2NtMGRtcjZHbDkxZUhJTkdCRnk4VjBCLUk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-09T17:49:18.724Z",
+    "auto": true,
+    "orgs": [
+      "GSK"
     ]
   },
   {

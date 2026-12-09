@@ -1,11 +1,11 @@
 {
- "checkedAt": "2026-12-09T00:24:36.862Z",
+ "checkedAt": "2026-12-09T17:49:18.724Z",
  "feeds": [
   {
    "name": "Fierce Pharma",
    "url": "https://www.fiercepharma.com/rss.xml",
    "items": 10,
-   "recent": 6
+   "recent": 8
   },
   {
    "name": "STAT News - Pharma",
@@ -20,28 +20,64 @@
    "recent": 10
   },
   {
+   "name": "medRxiv - Infectious Diseases (preprints)",
+   "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Infectious_Diseases",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "medRxiv - Pharmacology and Therapeutics (preprints)",
+   "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Pharmacology_and_Therapeutics",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "The Lancet Infectious Diseases",
+   "url": "https://www.thelancet.com/rssfeed/laninf_current.xml",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "Nature Reviews Drug Discovery",
+   "url": "https://www.nature.com/nrd.rss",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "Antibiotics (MDPI, open access)",
+   "url": "https://www.mdpi.com/rss/journal/antibiotics",
+   "items": 0,
+   "recent": 0
+  },
+  {
+   "name": "Pharmaceutics (MDPI, open access)",
+   "url": "https://www.mdpi.com/rss/journal/pharmaceutics",
+   "items": 0,
+   "recent": 0
+  },
+  {
    "name": "FDA - Drugs@FDA",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 95
+   "recent": 99
   },
   {
    "name": "FDA - Drug Shortages",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 93
+   "recent": 99
   },
   {
    "name": "FDA - Drug Safety Communications",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 93
+   "recent": 99
   },
   {
    "name": "ASHP - Drug Shortages",
    "url": "https://news.google.com/rss/search?q=site%3Aashp.org%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 3,
-   "recent": 2
+   "items": 6,
+   "recent": 3
   },
   {
    "name": "Google News: Approvals",
@@ -52,8 +88,8 @@
   {
    "name": "Google News: Shortages",
    "url": "https://news.google.com/rss/search?q=%22drug%20shortage%22%20OR%20%22shortage%20alert%22%20OR%20%22supply%20shortage%22%20OR%20%22manufacturing%20shortage%22%20OR%20%22NDC%20shortage%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 36,
-   "recent": 36
+   "items": 41,
+   "recent": 41
   },
   {
    "name": "Google News: Safety & Recalls",
