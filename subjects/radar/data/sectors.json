@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "approvals",
+    "heat": 1
+  },
+  {
+    "id": "shortages",
+    "heat": 5,
+    "state": "Diazepam injection and aspirin suppositories are both experiencing shortages, as reported by ASHP. Patients are rationing pain relief amid the diazepam shortage, while pharmacists are seeking alternatives. In Edo State, a malaria drug shortage is affecting rural areas.",
+    "money": "No monetary figures were reported in the stories. The reports did not disclose specific cost or pricing data.",
+    "watch": "Monitor updates from ASHP and local health authorities for resolution of the diazepam and aspirin shortages. Watch for supply chain interventions and new supply announcements in Edo State regarding the malaria drug shortage.",
+    "briefedAt": "2026-12-09T00:25:15.008Z"
+  },
+  {
+    "id": "safetyrecalls",
+    "heat": 4
+  },
+  {
+    "id": "pricingpolicy",
+    "heat": 1
+  },
+  {
+    "id": "clinicalevidence",
+    "heat": 5,
+    "state": "A recent study published on 2026-12-07 found that the COVID‑19 vaccine is safe for adults with hereditary angioedema (HAE). GSK announced on 2026-12-04 that it is launching a phase‑3 trial of the Shingrix vaccine to assess its impact on cardiovascular events. NovaBiotics reported on 2026-12-02 that its phase‑3 trial of NM002 (Nylexa®) in critically ill patients with severe pneumonia yielded positive results.",
+    "money": "No financial figures were disclosed in these reports. The studies did not provide cost or reimbursement data.",
+    "watch": "Watch for regulatory review of the HAE safety data and potential labeling changes, GSK’s enrollment progress and interim results from the Shingrix cardiovascular trial, and NovaBiotics’ submission for approval and possible market launch.",
+    "briefedAt": "2026-12-09T00:25:15.486Z"
+  },
+  {
+    "id": "companyactivity",
+    "heat": 5,
+    "state": "The U.K. struck a drug pricing deal with the U.S. on 2026-12-08, a move that Sweden has criticized as potentially backfiring. On 2026-12-04, a webinar titled \"2027 DTP Marketing Trends: From Launch to Measurable Impact\" was held, featuring speakers Kristin Sykes and Aaron Uydes.",
+    "money": "Key numbers: No monetary figures were disclosed in the reports.",
+    "watch": "Watch for Sweden’s formal response and any adjustments to the U.K.-U.S. pricing agreement, as well as the next iteration of the 2027 DTP marketing trends webinar.",
+    "briefedAt": "2026-12-09T00:25:14.947Z"
+  },
+  {
+    "id": "antimicrobialresistance",
+    "heat": 5,
+    "state": "Antimicrobial resistance remains a global threat with over 1 million deaths annually. In Africa, only 1.4% of laboratories in 14 countries can test for resistance, highlighting diagnostic gaps. Several governments, including Nigeria and Egypt, are calling for stronger global action and have ordered annual reporting on national responses. New WOAH guidelines and a national survey by Nigeria and WHO aim to improve surveillance and management.",
+    "money": "Key numbers: over 1 million deaths per year from antimicrobial resistance; only 1.4% of laboratories in 14 African countries can test for resistance; 14 African countries are part of the diagnostic capacity assessment.",
+    "watch": "Watch for the results of Nigeria’s national survey and the implementation of the new WOAH aquaculture guidelines, which could influence policy and funding priorities.",
+    "briefedAt": "2026-12-09T00:25:15.555Z"
+  },
+  {
+    "id": "markettrends",
+    "heat": 4
+  }
+]
