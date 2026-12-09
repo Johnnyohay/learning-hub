@@ -12,6 +12,25 @@ feeds:
   - name: BioPharma Dive
     url: https://www.biopharmadive.com/feeds/news/
     tier: news
+  # Academic articles and publications (added Dec 9): preprints and journals, tier research
+  - name: medRxiv - Infectious Diseases (preprints)
+    url: https://connect.medrxiv.org/medrxiv_xml.php?subject=Infectious_Diseases
+    tier: research
+  - name: medRxiv - Pharmacology and Therapeutics (preprints)
+    url: https://connect.medrxiv.org/medrxiv_xml.php?subject=Pharmacology_and_Therapeutics
+    tier: research
+  - name: The Lancet Infectious Diseases
+    url: https://www.thelancet.com/rssfeed/laninf_current.xml
+    tier: research
+  - name: Nature Reviews Drug Discovery
+    url: https://www.nature.com/nrd.rss
+    tier: research
+  - name: Antibiotics (MDPI, open access)
+    url: https://www.mdpi.com/rss/journal/antibiotics
+    tier: research
+  - name: Pharmaceutics (MDPI, open access)
+    url: https://www.mdpi.com/rss/journal/pharmaceutics
+    tier: research
   - name: FDA - Drugs@FDA
     googleNews: site:fda.gov ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
     tier: primary
