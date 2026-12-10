@@ -28,7 +28,7 @@
     "aliases": [
       "ASML Holding NV"
     ],
-    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply"
+    "latest": "2026-12-09: ASML and NDAA China Restrictions: What's Proposed"
   },
   {
     "id": "intel",
@@ -43,7 +43,7 @@
     "aliases": [
       "Intel Corporation"
     ],
-    "latest": "2026-12-03: ASUS Launches Intel Arc Pro B70-Powered AI Accelerator at Around ¥350,000; Four-Card Setup Delivers 128GB VRAM"
+    "latest": "2026-12-09: Intel's Custom Silicon Business Grows to a $5 Billion Revenue Run Rate, Pitzer Says"
   },
   {
     "id": "nvidia",
@@ -58,7 +58,7 @@
     "aliases": [
       "NVIDIA Corporation"
     ],
-    "latest": "2026-12-07: Yle Finds 300-Plus Middlemen Shipped Nvidia Parts to Russia; Most Sit on No US or EU Sanctions List"
+    "latest": "2026-12-09: [Deep Dive] Beyond NVIDIA: Inside the Custom Silicon and Domestic Sourcing Strategies of China’s Four Cloud Giants"
   },
   {
     "id": "samsung-electronics",
@@ -118,7 +118,7 @@
     "aliases": [
       "Micron Technology Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-09: Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?"
   },
   {
     "id": "smic",
@@ -148,7 +148,7 @@
     "aliases": [
       "Applied Materials Inc."
     ],
-    "latest": "2026-12-07: 'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply"
+    "latest": "2026-12-09: Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter"
   },
   {
     "id": "kla",
@@ -163,7 +163,7 @@
     "aliases": [
       "KLA Corporation"
     ],
-    "latest": ""
+    "latest": "2026-12-09: Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space"
   },
   {
     "id": "nxp-semiconductors",
@@ -391,7 +391,7 @@
     "aliases": [
       "Advantage Advanced Micro Devices Inc."
     ],
-    "latest": "2026-12-04: AMD stock falls 9% as OpenAI revenue shortfall threatens AI chip demand"
+    "latest": "2026-12-10: AMD bets on chiplet flexibility as AI customers seek custom silicon"
   },
   {
     "id": "cadence-design-systems",
@@ -421,7 +421,7 @@
     "aliases": [
       "Synopsys Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-09: Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing"
   },
   {
     "id": "terafab",
@@ -450,7 +450,7 @@
     ],
     "about": "A leading chip designer and manufacturer focusing on AI connectivity and custom silicon solutions, with significant revenue growth driven by data center demand.",
     "aliases": [],
-    "latest": "2026-12-02: Marvell projects fourth-quarter revenue above Wall Street estimates on AI chip demand",
+    "latest": "2026-12-07: Top 5 AI Accelerator and Custom-Silicon Leaders: Nvidia (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO), AMD (NASDAQ:AMD), Marvell Technology (NASDAQ:MRVL), Astera Labs (NASDAQ:ALAB), Which Stands Out for Canadian Investors?",
     "addedAt": "2026-12-07T16:38:00.175Z"
   },
   {
@@ -480,7 +480,49 @@
     ],
     "about": "A prominent semiconductor company seeing AI chip demand drive its Q4 earnings expectations and sector upgrade status.",
     "aliases": [],
-    "latest": "2026-12-03: Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "latest": "2026-12-09: Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?",
     "addedAt": "2026-12-07T16:38:00.175Z"
+  },
+  {
+    "id": "tokyo-electron",
+    "name": "Tokyo Electron",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [
+      "advancedlithography",
+      "equipmentmaterials"
+    ],
+    "about": "Japanese semiconductor equipment manufacturer specializing in lithography, deposition, and etching tools used in advanced chip fabrication.",
+    "aliases": [],
+    "latest": "2026-12-09: Why Did Tokyo Electron Fall About 8% While Asian Chip Shares Took Their Cue From Weakness in US Chipmakers?",
+    "addedAt": "2026-12-10T01:19:13.404Z"
+  },
+  {
+    "id": "google",
+    "name": "Google",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers"
+    ],
+    "about": "Technology conglomerate that designs and licenses custom silicon for AI and cloud infrastructure, including TPU and other accelerators.",
+    "aliases": [],
+    "latest": "2026-12-07: Google exploring potential data center build in Delaware County",
+    "addedAt": "2026-12-10T01:19:13.404Z"
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "aidemanddrivers"
+    ],
+    "about": "Amazon Web Services develops custom silicon such as Trainium and Graviton for cloud and AI workloads, expanding its custom silicon portfolio.",
+    "aliases": [],
+    "latest": "2026-12-09: Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing",
+    "addedAt": "2026-12-10T01:19:13.404Z"
   }
 ]
