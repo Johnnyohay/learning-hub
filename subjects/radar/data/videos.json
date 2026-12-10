@@ -1,23 +1,63 @@
 [
  {
+  "id": "36ZpxqyuYyU",
+  "title": "MASH MASTERS: A View to the Future in MASH Treatment",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-09T18:18:47+00:00",
+  "short": false,
+  "views": 149,
+  "desc": "Drs Naim Alkhouri and Jörn M. Schattenberg discuss what’s coming next in the management of metabolic dysfunction-associated steatohepatitis (MASH), with a focus on emerging therapies with novel mechanisms of action that are poised to further advance the field of MASH treatment."
+ },
+ {
+  "id": "E1R0UPulswg",
+  "title": "Actionable Approaches to AL Amyloidosis Care Diagnosing Earlier, Treating Smarter, Managing Together",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-09T17:43:35+00:00",
+  "short": false,
+  "views": 0,
+  "desc": "Overview: In this 90-minute symposium, some of the foremost experts in light-chain (AL) amyloidosis research and care will share actionable strategies for navigating complex challenges in this rare disease."
+ },
+ {
+  "id": "6eX_OSEXSfA",
+  "title": "Breaking News: Launching Bispecific Antibodies for Multiple Myeloma in Community Practice",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-09T16:23:12+00:00",
+  "short": false,
+  "views": 0,
+  "desc": "Overview: Elevate your clinical practice in the rapidly evolving multiple myeloma (MM) landscape by joining our interactive, 90-minute symposium."
+ },
+ {
+  "id": "lQJf6ajuLrQ",
+  "title": "Are We Biopsying the Right Skin Lesions?",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-09T16:11:29+00:00",
+  "short": true,
+  "views": 143,
+  "desc": "Biopsying too many lesions creates unnecessary scars, costs, and stress, but biopsying too few risks missing melanoma. The answer isn’t more or less — it’s better lesion selection."
+ },
+ {
+  "id": "Katkwzh0_Xw",
+  "title": "Connecting the Cardio-Kidney-Metabolic Dots: Optimizing nsMRA Therapy Across the Hospital-to-Home C",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-09T12:13:49+00:00",
+  "short": false,
+  "views": 508,
+  "desc": "Cardiovascular-kidney-metabolic (CKM) syndrome creates a growing clinical burden as interconnected conditions accelerate disease progression, hospitalization, and premature death."
+ },
+ {
   "id": "I0lry_ZaU6Q",
   "title": "Myth Busting: No, Red Wine Isn’t Good for Your Heart",
   "channel": "Medscape",
   "topic": "approvals",
   "d": "2026-12-08T23:24:36+00:00",
   "short": true,
-  "views": 6,
+  "views": 59,
   "desc": "Here’s what the evidence really says about the effects of that nightly glass of red wine on your heart."
- },
- {
-  "id": "Katkwzh0_Xw",
-  "title": "\"Connecting the Cardio-Kidney-Metabolic Dots: Optimizing nsMRA Therapy Across the Hospital-to-Home C",
-  "channel": "Medscape",
-  "topic": "approvals",
-  "d": "2026-12-08T22:55:21+00:00",
-  "short": false,
-  "views": 25,
-  "desc": "Cardiovascular-kidney-metabolic (CKM) syndrome creates a growing clinical burden as interconnected conditions accelerate disease progression, hospitalization, and premature death."
  },
  {
   "id": "Gi3a7qKwytg",
@@ -26,7 +66,7 @@
   "topic": "approvals",
   "d": "2026-12-08T11:30:32+00:00",
   "short": false,
-  "views": 456,
+  "views": 551,
   "desc": "Coral Sagasti, MD, a thoracic and head and neck medical oncologist at the University of Miami, and Carolina Bernabe, MD, a gastrointestinal oncologist at Montefiore Einstein Cancer Center, examine the alarming rise in early-onset cancer and the urgent clinical need for proactive…"
  },
  {
@@ -36,7 +76,7 @@
   "topic": "approvals",
   "d": "2026-12-07T19:00:45+00:00",
   "short": true,
-  "views": 3303,
+  "views": 5819,
   "desc": "Dr. Anne Peters discusses recent data on retatrutide vs semaglutide for people with type 2 diabetes."
  },
  {
@@ -56,7 +96,7 @@
   "topic": "approvals",
   "d": "2026-12-07T16:13:09+00:00",
   "short": false,
-  "views": 478,
+  "views": 494,
   "desc": "Overview: Current care for Dravet syndrome focuses primarily on seizures, but nonseizure symptoms often have an equal, if not greater impact on patients’ and families’ quality of life."
  },
  {
@@ -66,7 +106,7 @@
   "topic": "approvals",
   "d": "2026-12-07T16:10:40+00:00",
   "short": false,
-  "views": 409,
+  "views": 460,
   "desc": "Explore the rationale for earlier seizure termination, the REST paradigm, and the role of multidisciplinary care teams in identifying appropriate candidates and educating patients and caregivers on timely intervention."
  },
  {
@@ -86,7 +126,7 @@
   "topic": "approvals",
   "d": "2026-12-06T21:40:40+00:00",
   "short": true,
-  "views": 261,
+  "views": 289,
   "desc": "Maximizing your STEP-dedicated study period starts with a solid plan! During those 2 to 4 weeks set aside strictly for studying, having total control over your schedule can feel overwhelming without structured classes or lectures."
  },
  {
@@ -96,7 +136,7 @@
   "topic": "approvals",
   "d": "2026-12-05T19:40:31+00:00",
   "short": true,
-  "views": 342,
+  "views": 348,
   "desc": "Navigating job offers after medical residency can feel overwhelming! Here's how you can handle your first job lie a pro. #medscape #residency #residencyinterviews #residencylife #residencyprogram #joboffers #jobofferaccepted #joboffer"
  },
  {
@@ -106,7 +146,7 @@
   "topic": "approvals",
   "d": "2026-12-05T15:32:33+00:00",
   "short": false,
-  "views": 604,
+  "views": 615,
   "desc": "A wide array of antiseizure medications (ASMs) is available to help with seizure control in adults with focal epilepsy."
  },
  {
@@ -156,7 +196,7 @@
   "topic": "approvals",
   "d": "2026-11-20T19:40:18+00:00",
   "short": false,
-  "views": 967,
+  "views": 982,
   "desc": "At a panel discussion on a STAT stage at HLTH, a health technology conference in Las Vegas, Epic’s executives for the first time responded directly to a STAT investigation that found the company is undercutting competition by selectively withholding data access needed by rival…"
  },
  {
@@ -166,7 +206,7 @@
   "topic": "approvals",
   "d": "2026-11-19T01:47:28+00:00",
   "short": true,
-  "views": 304,
+  "views": 316,
   "desc": "App developers allege that Epic, the dominant electronic health record company, makes it harder than it should be to integrate their tools for patients and hospitals."
  },
  {
@@ -276,7 +316,7 @@
   "topic": "approvals",
   "d": "2026-10-23T20:00:14+00:00",
   "short": true,
-  "views": 115131,
+  "views": 115942,
   "desc": "STAT health reporters discuss Nathan Fielder's interview style in his new Elizabeth Holmes documentary."
  },
  {
@@ -296,7 +336,7 @@
   "topic": "approvals",
   "d": "2026-10-23T08:15:24+00:00",
   "short": false,
-  "views": 22070,
+  "views": 22170,
   "desc": "Everywhere you look this week, it seems everyone has a hot take on the new Elizabeth Holmes documentary – You Can See Everything. Earlier this week, a STAT colleague asked in our company slack chat if anyone had seen the movie."
  }
 ]
