@@ -1,0 +1,421 @@
+{
+ "builtAt": "2026-12-10T01:18:25.755Z",
+ "basis": "0b4ae6dfef01",
+ "goal": "I'm new to hardware; I want to explain how a fab makes money and what limits supply",
+ "level": "beginner",
+ "intro": "This path walks you from the physics of electricity through grid economics to the profit model of a semiconductor fab, each step building on the last. The eight modules move from basic grid concepts to today’s supply‑chain and policy landscape that directly limit fab output.",
+ "modules": [
+  {
+   "id": "fundamentals-of-power-generation-and-grid-load",
+   "title": "Fundamentals of Power Generation and Grid Load",
+   "level": "basics",
+   "goal": "Explain how generation mix and load profiles shape the electricity cost a fab faces.",
+   "themes": [
+    "generation",
+    "transmission"
+   ],
+   "terms": [
+    "generation mix",
+    "load profile",
+    "capacity factor",
+    "levelized cost of energy",
+    "baseload"
+   ],
+   "searches": [
+    "electricity generation mix impact on fab power cost",
+    "grid load profile semiconductor fab"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "↑ 2011 Report Archived 2012-07-10 at the Wayback Machine - International Technology Roadmap for Semiconductors\n\n↑ \"Intel says 450 mm will deploy later in decade\" . 2014-03-18. Archived from the original on 2014-05-13 . Retrieved 2014-05-31 .\n\n↑ McGrath, Dylan (17 October 2017). \"",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "NEWS: Radiant Receives DOE Authorization for Startup, Advancing Kaleidos to Become the Only Microreactor Cleared for a Historic Full-Power Test",
+     "date": "2026-12-07",
+     "source": "Energy Central",
+     "url": "https://www.energycentral.com/nuclear-ke7q9aco/post/news-radiant-receives-doe-authorization-for-startup-advancing-kaleidos-QbT6bUoSBMTgKSO"
+    },
+    {
+     "kind": "story",
+     "title": "OX2 to couple Finnish wind farms with 1.1 GWh of battery storage",
+     "date": "2026-12-03",
+     "source": "Renewables Now",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVBzNVg0YnA0R1FZN0lsbXV3U3BsQkNfTkh5OEhJQ21HY0RsNDE2SDRiV0VMRF9ZazF2dExURlZ5QVhPcjBkdVZ1S1RjT0NNeDg5d0tvQTQ0V2hLdmkxaGFVTUY5dmlVU1BObUhhM0FHN1ZCSmpKa1ZjMG9nU1VCVEY2VXhhUmZ4ZF9uM0NnZElXbGNQbjU0TUpXaFBJWlRDblZUekNxUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "ISA Energia Brasil stock: BRL 84 million transmission upgrade",
+     "date": "2026-12-08",
+     "source": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2szZEp1Mlc1Y3F3R2k3WVVQS0ZjZFVucmlEUkQ3SlhULVY2QWNLUHQwWWNUd29tdkRLU1VWdHlSTmNTak1JeEI3ZGdIZXdKdWlfTHA4MlZSTTJMSklITC1NT2pQSHZHRnlKcWFBQVJsR2xCazV3RWEwWFNJR0lHWG55VERBUEM2VklkUlc1c280Z1ctUVJCWDlLcjEwVktia1ZRWW5NXzhXNldCbGZua00tUm41NFpRSEhn?oc=5"
+    }
+   ],
+   "lesson": "Generation mix is the set of power sources that feed the grid, such as coal, natural gas, wind, and solar. Each source has a different capacity factor, which measures how much electricity it actually produces compared to its maximum possible output if it ran at full power all the time. For example, a wind farm may have a capacity factor of 35 % because the wind does not blow constantly.\n\nLoad profile is the pattern of electricity demand over time for a specific customer. A semiconductor fab typically runs 24 hours a day, 365 days a year, so its load profile is flat and high. This creates a need for baseload power, which is the continuous, reliable generation that can meet constant demand.\n\nLevelized cost of energy (LCOE) is the average cost per megawatt‑hour of electricity over a plant’s lifetime, including capital, fuel, and operation costs. LCOE lets planners compare cheap baseload coal (low LCOE but high emissions) with more expensive wind (higher LCOE but intermittent).\n\nThe mix of generation and the fab’s load profile together set the electricity price the fab pays. If the grid relies heavily on low‑LCOE baseload plants, the fab sees stable, low rates. If the grid adds intermittent renewables, the fab may face higher rates or need on‑site storage, such as the 1.1 GWh battery project OX2 announced to pair with Finnish wind farms [2026-12-03 OX2 to couple Finnish wind farms with 1.1 GWh of battery storage].\n\nBecause a fab’s power demand is a major part of its operating cost, understanding these grid concepts helps managers evaluate the financial impact of new process nodes, which can cost €5–20 billion per plant [Semiconductor fabrication plant - Wikipedia].",
+   "check": [
+    {
+     "q": "What is capacity factor and why does it differ between coal and wind plants?",
+     "a": "Capacity factor is the ratio of actual electricity produced to the maximum possible output if the plant ran at full capacity all the time. Coal plants can run near full capacity, giving a high factor (around 80 %), while wind output depends on wind speed, so its factor is lower (30‑40 %)."
+    },
+    {
+     "q": "How does a fab’s load profile influence the electricity cost it faces?",
+     "a": "A fab has a flat, continuous load, requiring reliable baseload power. When the grid’s generation mix includes cheap baseload sources, the fab pays stable, low rates. If the mix relies on intermittent renewables, the fab may see higher or more variable rates and may need storage or demand‑response measures."
+    }
+   ],
+   "ask": [
+    "How could a fab reduce its exposure to variable electricity prices using on‑site storage or demand‑response strategies?",
+    "What trade‑offs arise when a region replaces baseload coal with more wind and solar for a fab’s power supply?"
+   ],
+   "writtenAt": "2026-12-10T01:18:42.173Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "transmission-congestion-and-siting-of-energy-int",
+   "title": "Transmission, Congestion, and Siting of Energy‑Intensive Facilities",
+   "level": "basics",
+   "goal": "Assess how transmission constraints influence where a fab can be built cost‑effectively.",
+   "themes": [
+    "transmission",
+    "gridmodernization"
+   ],
+   "terms": [
+    "transmission congestion",
+    "line loss",
+    "grid topology",
+    "N-1 reliability",
+    "interconnection queue"
+   ],
+   "searches": [
+    "transmission congestion fab location",
+    "grid congestion impact semiconductor fab"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "From Wikipedia, the free encyclopedia\n\nFactory where integrated circuits are manufactured\n\nParts of this article (those related to the current state of the art) need to be updated . Please help update this article to reflect recent events or newly available information. ( Septemb",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "ISA Energia Brasil stock: BRL 84 million transmission upgrade",
+     "date": "2026-12-08",
+     "source": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2szZEp1Mlc1Y3F3R2k3WVVQS0ZjZFVucmlEUkQ3SlhULVY2QWNLUHQwWWNUd29tdkRLU1VWdHlSTmNTak1JeEI3ZGdIZXdKdWlfTHA4MlZSTTJMSklITC1NT2pQSHZHRnlKcWFBQVJsR2xCazV3RWEwWFNJR0lHWG55VERBUEM2VklkUlc1c280Z1ctUVJCWDlLcjEwVktia1ZRWW5NXzhXNldCbGZua00tUm41NFpRSEhn?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
+     "date": "2026-12-09",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXFCMktoOTNsQWtib1RPc1ZtbVBtTEMxNlpFVGJUaDhjcVQ2TFY5bnFpVFBkdGNlN2ZweGtGVWp6dTFYelR3dHNfR2JwVENsNW5yTm1tMlpuVWRtWklpaEs1M1FWUGFpZUs3V1I4UHFGUXltdGxwMTA3NkREZHhzRlROQ0hib0NDTWJKU2x0UV84LWRDN3hQR0VhREs?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Saudi Arabia Smart Grid 2026 (SASG26)",
+     "date": "2026-12-09",
+     "source": "Hitachi Energy",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2NUYVhwSV91aWhPemxTWVBVZnhzanBWQzZmM3ZOcDlmNmlVbkVBSDdvcExvOUFmX0pyQlc0M3hXbDZObUhGbG1lNDRid0RQZDJMb1JwTU1yeTZ1dGdPbk1CaHNlMDBnbTlyNzhvMjQ5clJOVG15eXV6clc5Vm0wR2JnWldaS2szWEZ0UDNQU0VGUjZfVnNBdnlFYnRQMDN2a1VsQ3NvRkVsX3l5RmdoNUdFUWRuQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Smart Grid Cybersecurity Market to Reach US$41.18 Billion",
+     "date": "2026-12-09",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0RKTG5kRERTenBzV0RBV05IcjhEX0hTODlFYzEyX1JNS1dIUGdDXzd5RFRIbjVuYmFmaVNhckZKblA3ejJzZktuU01UekZHWGZpNTdmZ0RQQVVUV1lLQlJUaXNiQS1aN1pMa0RaUjhtVkF6bm4ySkxZX3ZidkJtblg1M0hfczdYa3I3bXZjOUJ6Skhwb3RLaw?oc=5"
+    }
+   ],
+   "lesson": "Transmission congestion means the wires that move electricity cannot carry more power because they are at their limit. When this happens, the price of electricity rises and some power may be cut back. The definition comes from the learner’s site [Transmission Congestion: When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.].\n\nLine loss is the energy that disappears as heat while electricity travels along a wire. The longer the distance, the more loss, and the higher the cost for a factory that draws power far from the source.\n\nGrid topology describes how generators, transmission lines, and substations are arranged. A simple “hub‑spoke” layout can create bottlenecks if many users connect to the same hub.\n\nN-1 reliability is a rule that the grid must stay stable even if any single component (a line or a transformer) fails. Planners keep extra capacity so that losing one element does not cause outages.\n\nThe interconnection queue is the line‑up of projects waiting to tie into the transmission system. A fab must wait its turn, and the waiting time adds uncertainty to cost planning.\n\nExample: A chip maker looks at a site near a major substation in Brazil. The region recently announced a BRL 84 million transmission upgrade to relieve congestion [ISA Energia Brasil stock: BRL 84 million transmission upgrade]. The fab would face high line loss if it built far from the upgrade, and it would have to join the interconnection queue. The company must check that the grid can meet N-1 reliability after the upgrade before committing to the location.",
+   "check": [
+    {
+     "q": "What is transmission congestion and why does it matter for a fab’s electricity cost?",
+     "a": "Transmission congestion is when transmission lines reach their capacity, causing price spikes and possible curtailments. A fab then pays higher electricity rates or may face supply limits, raising operating costs."
+    },
+    {
+     "q": "How do line loss and grid topology together affect the choice of fab location?",
+     "a": "Line loss grows with distance, so a layout that forces power to travel far (grid topology) increases energy waste and cost. A site close to strong transmission paths reduces loss and improves reliability."
+    }
+   ],
+   "ask": [
+    "How would you evaluate the length of time a fab might wait in the interconnection queue for a given region?",
+    "What data would you need to confirm N-1 reliability after a planned transmission upgrade?",
+    "How could a fab mitigate the financial impact of line loss in a congested grid?"
+   ],
+   "writtenAt": "2026-12-10T01:19:05.009Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "industrial-energy-storage-and-demand-response-st",
+   "title": "Industrial Energy Storage and Demand‑Response Strategies",
+   "level": "core",
+   "goal": "Design a storage or demand‑response scheme that reduces a fab’s electricity bill and improves reliability.",
+   "themes": [
+    "storage",
+    "regulationpolicy"
+   ],
+   "terms": [
+    "grid‑scale battery storage",
+    "demand response",
+    "firm capacity",
+    "ancillary services",
+    "dispatch"
+   ],
+   "searches": [
+    "grid‑scale battery storage for semiconductor fab",
+    "demand response program fab energy"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Increasing automation, which becomes increasingly more expensive the more the degree of automation approaches 100%.\n\nHigh-purity materials, such as noble gases, hydrogen, oxygen, aqua regia , ultrapure water , and wafers of ultrapure silicon.\n\nVery high consumption of electricity",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Why grid‑scale battery storage locations explode and burn",
+     "date": "2026-12-02",
+     "source": "Fast Company",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSWR6bDFYVXFrTmlpSFNodk90UzZpTUk1ekVXLTVkeXQ3cmc2U0UteF9SQU9zX0ZFSzhFYTFPX2lOVUY3RW9pRFdNUmVSNGw4WVZ5SFBYUGgzMkNxWExYZWFSblAwTmVHQmh5ekd0QW9EdFh5enByWUVUbmMyYnBIRw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+     "date": "2026-12-04",
+     "source": "pv magazine Global",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVVaaDZwWHgzWG1lWGdUVWtjY3hOSGprM21OenQyMG85dWdDYmtjd2lYVEhZYTU1NC1VOWpPaUh6SGdXWjJYaVlxNDJEeE5ybkxYOUlNbWIwZ2RIZUNZcXlBeG9sNFVINVdvVWdFMlRCY19Pdy1lT2F0OFpmcC1vaVFNWThJa2lzOVlMOEkyQzYxZjFtMmhWN0RfRkU2QkVTTjNORXJzVzRlUk0tX0hqRm9TUVFacmEyQlE?oc=5"
+    }
+   ],
+   "lesson": "Grid‑scale battery storage means a large battery system, often megawatts in size, that can charge from the grid or from on‑site renewables and discharge later. It is called \"grid‑scale\" because it interacts with the transmission network, not just a single building. Demand response is a program where the fab agrees to cut or shift electricity use when the grid signals a peak period, usually for a payment.\n\nFirm capacity is the amount of power a resource guarantees it can deliver at any time, even during emergencies. Ancillary services are extra functions the grid needs to stay stable, such as frequency regulation or spinning reserve. Dispatch is the act of telling a resource when to charge or discharge, or when to reduce load, based on market or reliability signals.\n\nExample: A semiconductor fab installs a 100 MW / 400 MWh vanadium flow battery, like the plant China connected in 2024 [China connects 100 MW/400 MWh grid‑forming vanadium flow battery storage plant - pv magazine Global]. The battery charges during low‑price off‑peak hours. When the grid reaches a peak, the fab’s demand‑response contract asks it to lower consumption. The fab can either run the battery to supply 100 MW, or temporarily dim non‑critical equipment. This reduces the bill because the fab avoids high peak rates and earns demand‑response payments. The battery also provides firm capacity and ancillary services, earning extra revenue while improving reliability. However, fast‑charging large batteries can overheat and, as reported, may explode or burn if not managed properly [Why grid‑scale battery storage locations explode and burn - Fast Company]. Proper thermal management and safety controls are essential.",
+   "check": [
+    {
+     "q": "What is the difference between grid‑scale battery storage and demand response?",
+     "a": "Grid‑scale battery storage is a physical system that stores and releases electricity; demand response is a program that changes the fab’s load on request."
+    },
+    {
+     "q": "How can a 100 MW / 400 MWh battery help a fab lower its electricity bill?",
+     "a": "It charges when electricity is cheap, then discharges during peak price periods or when the fab is asked to reduce load, avoiding high rates and earning demand‑response payments."
+    }
+   ],
+   "ask": [
+    "How would you size a battery system for a fab that consumes 150 MW on average?",
+    "What safety measures are needed to prevent thermal runaway in large battery installations?"
+   ],
+   "writtenAt": "2026-12-10T01:19:21.621Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
+  },
+  {
+   "id": "power-purchase-agreements-and-energy-financing-f",
+   "title": "Power Purchase Agreements and Energy Financing for Fabs",
+   "level": "core",
+   "goal": "Structure a PPA or financing package that locks in energy costs for a new fab.",
+   "themes": [
+    "financingmarket",
+    "regulationpolicy"
+   ],
+   "terms": [
+    "power purchase agreement",
+    "clean energy credits",
+    "capacity market",
+    "hedging",
+    "renewable PPA"
+   ],
+   "searches": [
+    "fab PPA renewable energy financing",
+    "clean energy credits semiconductor fab"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Additionally, there is a large push to completely automate the production of semiconductor chips from beginning to end. This is often referred to as the \" lights-out fab \" concept.\n\nCost [ edit ]\n\nFab prices rise with each generation of chip technology, from costs of around €1.5 ",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    }
+   ]
+  },
+  {
+   "id": "fab-operations-energy-intensity-yield-and-cost-d",
+   "title": "Fab Operations: Energy Intensity, Yield, and Cost Drivers",
+   "level": "deeper",
+   "goal": "Quantify how power, cooling, and water use translate into fab profitability.",
+   "themes": [
+    "faboperations",
+    "chipsupplychain"
+   ],
+   "terms": [
+    "fab yield",
+    "wafer throughput",
+    "power intensity per wafer",
+    "cooling load",
+    "uptime"
+   ],
+   "searches": [
+    "semiconductor fab power consumption per wafer",
+    "fab energy cost profitability"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrof",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    }
+   ]
+  },
+  {
+   "id": "grid-modernization-technologies-for-continuous-r",
+   "title": "Grid Modernization Technologies for Continuous‑Run Manufacturing",
+   "level": "deeper",
+   "goal": "Explain how smart‑grid, microgrid, and resilience tools protect fab uptime.",
+   "themes": [
+    "gridmodernization",
+    "energyitconvergence"
+   ],
+   "terms": [
+    "smart grid",
+    "microgrid",
+    "synchrophasor",
+    "automated restoration",
+    "islanding"
+   ],
+   "searches": [
+    "microgrid for semiconductor fab reliability",
+    "grid modernization impact fab uptime"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Increasing automation, which becomes increasingly more expensive the more the degree of automation approaches 100%.\n\nHigh-purity materials, such as noble gases, hydrogen, oxygen, aqua regia , ultrapure water , and wafers of ultrapure silicon.\n\nVery high consumption of electricity",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "Should You Invest in the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID)?",
+     "date": "2026-12-09",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXFCMktoOTNsQWtib1RPc1ZtbVBtTEMxNlpFVGJUaDhjcVQ2TFY5bnFpVFBkdGNlN2ZweGtGVWp6dTFYelR3dHNfR2JwVENsNW5yTm1tMlpuVWRtWklpaEs1M1FWUGFpZUs3V1I4UHFGUXltdGxwMTA3NkREZHhzRlROQ0hib0NDTWJKU2x0UV84LWRDN3hQR0VhREs?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Saudi Arabia Smart Grid 2026 (SASG26)",
+     "date": "2026-12-09",
+     "source": "Hitachi Energy",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN2NUYVhwSV91aWhPemxTWVBVZnhzanBWQzZmM3ZOcDlmNmlVbkVBSDdvcExvOUFmX0pyQlc0M3hXbDZObUhGbG1lNDRid0RQZDJMb1JwTU1yeTZ1dGdPbk1CaHNlMDBnbTlyNzhvMjQ5clJOVG15eXV6clc5Vm0wR2JnWldaS2szWEZ0UDNQU0VGUjZfVnNBdnlFYnRQMDN2a1VsQ3NvRkVsX3l5RmdoNUdFUWRuQQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Smart Grid Cybersecurity Market to Reach US$41.18 Billion",
+     "date": "2026-12-09",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0RKTG5kRERTenBzV0RBV05IcjhEX0hTODlFYzEyX1JNS1dIUGdDXzd5RFRIbjVuYmFmaVNhckZKblA3ejJzZktuU01UekZHWGZpNTdmZ0RQQVVUV1lLQlJUaXNiQS1aN1pMa0RaUjhtVkF6bm4ySkxZX3ZidkJtblg1M0hfczdYa3I3bXZjOUJ6Skhwb3RLaw?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
+     "date": "2026-12-07",
+     "source": "Yahoo Finance UK",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "current-policy-regulation-and-market-signals-202",
+   "title": "Current Policy, Regulation, and Market Signals (2024‑2026)",
+   "level": "now",
+   "goal": "Interpret today’s carbon pricing, ESG, and incentive regimes that affect fab energy economics.",
+   "themes": [
+    "regulationpolicy",
+    "financingmarket"
+   ],
+   "terms": [
+    "carbon pricing",
+    "renewable portfolio standard",
+    "tax incentive",
+    "ESG reporting",
+    "subsidy"
+   ],
+   "searches": [
+    "2024 US carbon policy semiconductor fab",
+    "ESG reporting energy use fab"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "Increasing automation, which becomes increasingly more expensive the more the degree of automation approaches 100%.\n\nHigh-purity materials, such as noble gases, hydrogen, oxygen, aqua regia , ultrapure water , and wafers of ultrapure silicon.\n\nVery high consumption of electricity",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    }
+   ]
+  },
+  {
+   "id": "real-time-landscape-power-supply-constraints-vs-",
+   "title": "Real‑Time Landscape: Power Supply Constraints vs. Fab Capacity (Dec 2026)",
+   "level": "now",
+   "goal": "Assess how transmission backlogs, storage deployment, and renewable build‑outs limit the global fab pipeline.",
+   "themes": [
+    "generation",
+    "transmission",
+    "storage"
+   ],
+   "terms": [
+    "gigawatt capacity",
+    "transmission backlog",
+    "battery storage deployment",
+    "fab capacity pipeline",
+    "supply‑chain risk"
+   ],
+   "searches": [
+    "2026 global fab capacity vs power grid constraints",
+    "transmission backlog impact new fab sites 2026"
+   ],
+   "readings": [
+    {
+     "kind": "doc",
+     "title": "Semiconductor fabrication plant - Wikipedia",
+     "cite": "[Semiconductor fabrication plant - Wikipedia]",
+     "quote": "↑ 2011 Report Archived 2012-07-10 at the Wayback Machine - International Technology Roadmap for Semiconductors\n\n↑ \"Intel says 450 mm will deploy later in decade\" . 2014-03-18. Archived from the original on 2014-05-13 . Retrieved 2014-05-31 .\n\n↑ McGrath, Dylan (17 October 2017). \"",
+     "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
+    },
+    {
+     "kind": "story",
+     "title": "NEWS: Radiant Receives DOE Authorization for Startup, Advancing Kaleidos to Become the Only Microreactor Cleared for a Historic Full-Power Test",
+     "date": "2026-12-07",
+     "source": "Energy Central",
+     "url": "https://www.energycentral.com/nuclear-ke7q9aco/post/news-radiant-receives-doe-authorization-for-startup-advancing-kaleidos-QbT6bUoSBMTgKSO"
+    },
+    {
+     "kind": "story",
+     "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
+     "date": "2026-12-04",
+     "source": "pv magazine Global",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVVaaDZwWHgzWG1lWGdUVWtjY3hOSGprM21OenQyMG85dWdDYmtjd2lYVEhZYTU1NC1VOWpPaUh6SGdXWjJYaVlxNDJEeE5ybkxYOUlNbWIwZ2RIZUNZcXlBeG9sNFVINVdvVWdFMlRCY19Pdy1lT2F0OFpmcC1vaVFNWThJa2lzOVlMOEkyQzYxZjFtMmhWN0RfRkU2QkVTTjNORXJzVzRlUk0tX0hqRm9TUVFacmEyQlE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "OX2 to couple Finnish wind farms with 1.1 GWh of battery storage",
+     "date": "2026-12-03",
+     "source": "Renewables Now",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVBzNVg0YnA0R1FZN0lsbXV3U3BsQkNfTkh5OEhJQ21HY0RsNDE2SDRiV0VMRF9ZazF2dExURlZ5QVhPcjBkdVZ1S1RjT0NNeDg5d0tvQTQ0V2hLdmkxaGFVTUY5dmlVU1BObUhhM0FHN1ZCSmpKa1ZjMG9nU1VCVEY2VXhhUmZ4ZF9uM0NnZElXbGNQbjU0TUpXaFBJWlRDblZUekNxUQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "ISA Energia Brasil stock: BRL 84 million transmission upgrade",
+     "date": "2026-12-08",
+     "source": "ad-hoc-news.de",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2szZEp1Mlc1Y3F3R2k3WVVQS0ZjZFVucmlEUkQ3SlhULVY2QWNLUHQwWWNUd29tdkRLU1VWdHlSTmNTak1JeEI3ZGdIZXdKdWlfTHA4MlZSTTJMSklITC1NT2pQSHZHRnlKcWFBQVJsR2xCazV3RWEwWFNJR0lHWG55VERBUEM2VklkUlc1c280Z1ctUVJCWDlLcjEwVktia1ZRWW5NXzhXNldCbGZua00tUm41NFpRSEhn?oc=5"
+    }
+   ]
+  }
+ ]
+}

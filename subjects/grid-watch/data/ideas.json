@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "i-20261210-secure-chip-ip-for-smart-grid-cybersecurity",
+    "t": "Secure Chip IP for Smart‑Grid Cybersecurity",
+    "what": "Position our next‑generation ASICs as the de‑facto security layer for emerging smart‑grid control networks. By integrating hardware‑rooted encryption and intrusion‑detection directly into power‑electronics chips, we create a differentiated moat for utilities upgrading their cyber defenses.",
+    "why": "The Smart Grid Cybersecurity market is projected to hit US$41.18 B (2026‑12‑09 openPR story), signalling a rapid spend surge as utilities harden digital substations. Coupling this with the heightened investor focus on GRID ETFs (2026‑12‑09 Yahoo Finance) makes security‑first silicon a timely revenue driver.",
+    "sectors": [
+      "energyitconvergence",
+      "chipsupplychain",
+      "regulationpolicy",
+      "faboperations"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-align-fab-capacity-with-grid-scale-storage-expansi",
+    "t": "Align Fab Capacity with Grid‑Scale Storage Expansion",
+    "what": "Scale fab output to meet the growing demand for high‑power, low‑latency chips that manage grid‑forming batteries and renewable‑integration inverters. Targeting the 100 MW/400 MWh vanadium flow battery in China (2026‑12‑04 PV Magazine) and OX2’s 1.1 GWh Finnish wind‑plus‑storage project (2026‑12‑03 Renewables Now) ensures a pipeline of volume orders.",
+    "why": "These projects illustrate a wave of multi‑gigawatt storage deployments that require advanced SiC and GaN power devices, while Brazil’s BRL 84 M transmission upgrade (2026‑12‑08 ad‑hoc‑news) underscores global grid reinforcement spending. Early fab reservation positions us ahead of the capacity crunch as utilities scramble for reliable power‑electronics.",
+    "sectors": [
+      "storage",
+      "transmission",
+      "faboperations",
+      "chipsupplychain"
+    ],
+    "at": "2026-12-10"
+  },
+  {
+    "id": "i-20261210-leverage-smart-grid-esg-funds-to-finance-fab-expan",
+    "t": "Leverage Smart‑Grid ESG Funds to Finance Fab Expansion",
+    "what": "Tie upcoming fab investments to ESG‑linked financing by highlighting our role in enabling clean‑grid technologies. Use the strong trading volume of the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID) (2026‑12‑09 MarketBeat, 2026‑12‑08 Business Insider) as a market validation point for investors.",
+    "why": "The surge in GRID ETF activity reflects capital flowing into smart‑grid infrastructure, while Saudi Arabia’s 2026 Smart Grid rollout (2026‑12‑09 Hitachi Energy) signals policy support in a high‑growth region. Aligning fab funding with these ESG narratives unlocks lower‑cost capital and strategic partnerships.",
+    "sectors": [
+      "financingmarket",
+      "regulationpolicy",
+      "energyitconvergence"
+    ],
+    "at": "2026-12-10"
+  }
+]

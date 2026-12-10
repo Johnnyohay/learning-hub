@@ -1,0 +1,113 @@
+[
+  {
+    "term": "Capacity Factor",
+    "aliases": [
+      "CF"
+    ],
+    "topic": "main",
+    "short": "The ratio of actual electricity produced to the maximum possible output if the plant ran at full capacity all the time.",
+    "long": "Capacity factor measures the actual electricity a plant generates over a period divided by its maximum possible output if it ran at full nameplate capacity continuously. A solar farm in a sunny region may have a capacity factor of 25 %, while a combined‑cycle gas plant can exceed 60 %. Understanding this metric helps compare the effective productivity of different generation assets, informs grid planning, and influences the economics of power purchase agreements. For a chip maker, higher capacity factor assets provide more predictable, lower‑cost renewable electricity, reducing exposure to volatile spot prices and supporting sustainability targets.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Levelized Cost of Energy (LCOE)",
+    "aliases": [
+      "LCOE",
+      "Energy Cost per MWh"
+    ],
+    "topic": "main",
+    "short": "The average cost per megawatt‑hour of building and operating a power source over its lifetime, expressed in constant dollars.",
+    "long": "Levelized Cost of Energy (LCOE) aggregates all capital, fuel, operations and maintenance expenses of a generation asset, spreads them over the total electricity it is expected to produce, and discounts future costs to present value. The resulting figure, usually quoted in dollars per megawatt‑hour, enables apples‑to‑apples comparison across technologies such as wind, solar, nuclear, or natural‑gas combined cycle. For semiconductor manufacturers, LCOE informs site selection for new fab locations, guides negotiations of long‑term power purchase agreements, and helps quantify the financial impact of meeting corporate renewable‑energy commitments.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Transmission Congestion",
+    "aliases": [
+      "Congestion Pricing"
+    ],
+    "topic": "main",
+    "short": "When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.",
+    "long": "Transmission congestion occurs when the physical capacity of high‑voltage lines is insufficient to carry the scheduled power flows, often due to high renewable output in remote areas or unexpected demand surges. System operators must re‑dispatch generators or curtail production, leading to locational marginal price differences and potential congestion charges for market participants. For a chip fab, congestion can raise the cost of otherwise cheap renewable electricity, making it essential to assess grid constraints when planning new facilities or negotiating PPAs, and to consider on‑site generation or storage as mitigation strategies.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Grid‑Scale Battery Storage",
+    "aliases": [
+      "Utility‑Scale Batteries",
+      "Stationary Storage"
+    ],
+    "topic": "main",
+    "short": "Large battery systems that store electricity from the grid or renewable sources and release it during peak demand or outages.",
+    "long": "Grid‑scale battery storage comprises megawatt‑ to gigawatt‑class installations using lithium‑ion, flow, or emerging chemistries to absorb excess generation and discharge when the grid needs support. These assets provide frequency regulation, peak shaving, and renewable firming, reducing reliance on fossil‑fuel peaker plants. For semiconductor fabs, co‑locating battery storage can lock in low‑cost renewable power, smooth intermittent supply, and offer backup during grid disturbances, thereby enhancing operational resilience and lowering overall energy procurement costs.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Power Purchase Agreement (PPA)",
+    "aliases": [
+      "Offtake Agreement"
+    ],
+    "topic": "main",
+    "short": "A long‑term contract where a buyer agrees to purchase electricity at a predetermined price from a specific generator.",
+    "long": "A Power Purchase Agreement (PPA) is a legally binding contract between an electricity generator and a buyer, typically spanning 10‑25 years, that fixes the price, quantity, and delivery point of power. PPAs are a primary mechanism for corporations to secure renewable energy without owning assets, providing price certainty and supporting project financing. For a chip manufacturer, PPAs can lock in low, predictable rates for clean electricity, align with sustainability goals, and hedge against volatile spot‑market prices, while also influencing the siting of new fabs near renewable resources.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Fab Yield",
+    "aliases": [
+      "Wafer Yield",
+      "Process Yield"
+    ],
+    "topic": "main",
+    "short": "The proportion of chips on a processed wafer that meet all functional specifications and can be sold.",
+    "long": "Fab yield quantifies the percentage of dies on a silicon wafer that pass electrical testing and meet quality standards after a manufacturing cycle. Yield is affected by equipment performance, process variability, contamination, and design complexity. Higher yields directly reduce per‑chip cost, improve capacity utilization, and shorten time‑to‑market. Understanding yield drivers is crucial for strategic planning, as it determines the economic feasibility of scaling production, influences capital investment decisions, and impacts the overall supply chain reliability for downstream customers.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Wafer Throughput",
+    "aliases": [
+      "Lot Throughput"
+    ],
+    "topic": "main",
+    "short": "The number of wafers a fab can complete per unit time, reflecting equipment speed and process efficiency.",
+    "long": "Wafer throughput measures how many wafers a semiconductor fab can process through a given set of manufacturing steps within a defined period, typically expressed in wafers per hour or per shift. Throughput depends on tool cycle times, automation, and yield; higher throughput reduces unit cost and improves capacity flexibility. For chip makers, optimizing throughput is essential to meet demand spikes, amortize capital expenditures, and maintain competitive pricing, especially when paired with tight supply constraints in advanced nodes.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Clean Energy Credits (CECs)",
+    "aliases": [
+      "Renewable Energy Certificates"
+    ],
+    "topic": "main",
+    "short": "Tradable certificates that represent the environmental attributes of one megawatt‑hour of renewable electricity generation.",
+    "long": "Clean Energy Credits, also known as Renewable Energy Certificates (RECs), are market‑based instruments that verify the generation of one megawatt‑hour of electricity from an eligible renewable source. They can be bought, sold, or retired to demonstrate compliance with renewable portfolio standards or corporate sustainability pledges. For semiconductor firms, acquiring CECs allows them to claim renewable electricity usage without physically locating generation, facilitating ESG reporting, meeting investor expectations, and potentially accessing tax incentives tied to clean‑energy procurement.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Demand Response",
+    "aliases": [
+      "DR"
+    ],
+    "topic": "main",
+    "short": "Programs that incentivize electricity consumers to reduce or shift usage during peak grid periods.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  },
+  {
+    "term": "Capital Expenditure (CapEx)",
+    "aliases": [
+      "CapEx"
+    ],
+    "topic": "main",
+    "short": "Funds spent by a company to acquire, upgrade, or maintain physical assets such as plants, equipment, or infrastructure.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-10"
+  }
+]

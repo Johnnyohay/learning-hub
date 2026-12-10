@@ -1,1 +1,50 @@
-[]
+[
+  {
+    "id": "generation",
+    "heat": 4,
+    "state": "Radiant has received DOE authorization to advance its Kaleidos microreactor, the only microreactor cleared for a historic full‑power test. The startup aims to replace diesel generators with portable, plug‑in nuclear reactors.",
+    "money": "Key Financials: DOE authorization paves the way for potential funding, but specific amounts have not been disclosed.",
+    "watch": "Watch for the upcoming full‑power test schedule and any regulatory approvals that will determine commercial viability.",
+    "briefedAt": "2026-12-10T01:17:53.867Z"
+  },
+  {
+    "id": "transmission",
+    "heat": 4
+  },
+  {
+    "id": "storage",
+    "heat": 4,
+    "state": "China has recently connected a 100 MW/400 MWh grid‑forming vanadium flow battery storage plant, marking a significant deployment of flow battery technology in the country. The plant is designed to provide grid‑forming capabilities, enhancing stability and resilience of the local grid. Meanwhile, Fast Company reports a surge in incidents where grid‑scale battery storage sites have exploded or burned, highlighting growing safety concerns around large‑scale battery installations.",
+    "money": "Key Financials: The 100 MW/400 MWh vanadium flow battery plant represents a substantial capital investment, though specific cost figures are not disclosed in the article. The rising number of battery storage incidents could increase insurance premiums and regulatory compliance costs for operators, potentially raising the overall cost of deploying grid‑scale battery projects.",
+    "watch": "What to Watch: Monitor regulatory responses to battery storage safety incidents and any new safety standards or inspection regimes that may be introduced. Track how these developments affect the cost and feasibility of future grid‑scale battery deployments.",
+    "briefedAt": "2026-12-10T01:17:54.196Z"
+  },
+  {
+    "id": "gridmodernization",
+    "heat": 5,
+    "state": "The First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID) trades at $160.62 and has seen a 30% jump in weekly volume, with assets around $1.2 billion. Hitachi Energy’s Saudi Arabia Smart Grid 2026 plan targets a $10 billion rollout to integrate roughly 30 GW of renewable capacity. The global smart‑grid cybersecurity market is projected to reach US$41.18 billion, while AI‑driven grid management in Australia is being piloted to cut losses by about 5%.",
+    "money": "Key Financials: GRID’s expense ratio is 0.45% and its AUM sits near $1.2 billion; the Xtrackers Electrification Technologies & Smart Grid UCITS ETF (WIRE.ST) holds about $800 million in assets with a 0.45% expense ratio. The Saudi smart‑grid project is budgeted at $10 billion, and the cybersecurity market forecast adds a potential US$41.18 billion revenue stream.",
+    "watch": "What to Watch: Investor flow into GRID and WIRE.ST as smart‑grid adoption accelerates, and the execution timeline of Saudi Arabia’s $10 billion grid upgrade.",
+    "briefedAt": "2026-12-10T01:17:58.078Z"
+  },
+  {
+    "id": "regulationpolicy",
+    "heat": 1
+  },
+  {
+    "id": "financingmarket",
+    "heat": 1
+  },
+  {
+    "id": "faboperations",
+    "heat": 1
+  },
+  {
+    "id": "chipsupplychain",
+    "heat": 1
+  },
+  {
+    "id": "energyitconvergence",
+    "heat": 1
+  }
+]

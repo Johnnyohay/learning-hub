@@ -47,6 +47,15 @@
     "id": "doc-semiconductor-fabrication-plant-wikipedi-34ca13#9",
     "text": "Further reading [ edit ]\n\n\"Chip Makers Watch Their Waste\", The Wall Street Journal , July 19, 2007, p.B3\n\nRetrieved from \" https://en.wikipedia.org/w/index.php?title=Semiconductor_fabrication_plant&oldid=1388692447 \"\n\nCategories : Semiconductor device fabrication Manufacturing plants\n\nHidden categories: Articles with short description Short description is different from Wikidata Wikipedia articles in need of updating from September 2020 All Wikipedia articles in need of updating Articles needing additional references from January 2026 All articles needing additional references All articles with unsourced statements Articles with unsourced statements from January 2026 Webarchive template wayback links CS1 German-language sources (de)"
    }
+  ],
+  "summary": "This Wikipedia article explains what a semiconductor fabrication plant (fab) is and how it operates. It describes the cleanroom environment, equipment, and the extreme cost drivers that make fabs tens of billions of dollars. The article covers historical trends such as wafer size increases, the shift to a foundry model, and recent investment milestones. It also lists factors that keep fab costs rising, including equipment, automation, materials, and energy consumption.",
+  "points": [
+   "Fabs cost tens of billions because of high technical, redundancy, and infrastructure requirements.",
+   "Cleanrooms eliminate dust, vibration, and control temperature/humidity to allow nanometer‑scale photolithography.",
+   "Wafer sizes have grown to 300 mm, with 450 mm plans abandoned after 2016 joint research stops.",
+   "The industry split into IDMs that own fabs, fabless companies that outsource, and pure‑play foundries that only manufacture.",
+   "Key cost drivers are expensive equipment (up to $340 M per EUV scanner), automation, high‑purity gases, and massive power, water, and cooling consumption.",
+   "TSMC invested over $45 B in 2025 for a new 2 nm fab, illustrating the continuing rise in fab capital costs."
   ]
  }
 ]

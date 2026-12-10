@@ -1,5 +1,48 @@
 {
   "createdAt": "2026-12-08T16:54:10.184Z",
   "request": "### What do you want to follow and learn about?\n\nHow the the power grid is changing: storage, transmission and who pays\n\n### Who is it for, and what do you want from it?\n\nI'm interviewing for strategy roles at chip companies and need to talk about it like an insider\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to hardware; I want to explain how a fab makes money and what limits supply\n\n### A name for this subject\n\nGrid Watch\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\nAsianometry",
-  "collectedAt": "2026-12-10T01:17:03.758Z"
+  "collectedAt": "2026-12-10T01:17:03.758Z",
+  "headline": "Global smart‑grid rollout accelerates, driven by massive storage deployments, soaring investment vehicles, and new micro‑reactor power options",
+  "forces": [
+    {
+      "t": "Capital rush into smart‑grid ETFs",
+      "b": "Trading volume for the First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID) spiked in early December, while Xtrackers’ Electrification Technologies & Smart Grid UCITS fund posted strong gains. Saudi Arabia’s Smart Grid 2026 roadmap also attracted institutional capital, underscoring a financing surge for grid‑modernization projects.",
+      "s": [
+        "financingmarket",
+        "gridmodernization",
+        "energyitconvergence"
+      ]
+    },
+    {
+      "t": "Grid‑forming battery storage scales up",
+      "b": "China connected a 100 MW/400 MWh vanadium‑flow battery plant, the world’s largest grid‑forming storage unit, and OX2 announced a 1.1 GWh battery pairing with Finnish wind farms. A Fast Company investigation highlighted explosion risks at some battery sites, prompting tighter safety scrutiny as storage capacity expands.",
+      "s": [
+        "storage",
+        "generation",
+        "gridmodernization"
+      ]
+    },
+    {
+      "t": "Micro‑reactor breakthrough clears DOE hurdle",
+      "b": "Radiant received DOE authorization to conduct a full‑power test of its portable Kaleidos microreactor, positioning it as a potential diesel‑generator replacement for remote or backup power. The move could offer chip fabs a low‑carbon, on‑site power source, easing grid‑reliability constraints on high‑density manufacturing sites.",
+      "s": [
+        "generation",
+        "regulationpolicy",
+        "faboperations"
+      ]
+    },
+    {
+      "t": "Cybersecurity market explodes as grids digitalize",
+      "b": "OpenPR projects the smart‑grid cybersecurity market to reach US$41.18 billion, driven by rising digital control layers and regulatory mandates. Saudi Arabia’s Smart Grid 2026 plan explicitly calls for hardened cyber defenses, signaling growing demand for secure chips and IT‑convergent solutions.",
+      "s": [
+        "gridmodernization",
+        "energyitconvergence",
+        "regulationpolicy"
+      ]
+    }
+  ],
+  "pictureAt": "2026-12-10T01:17:55.626Z",
+  "ideasAt": "2026-12-10T01:17:56.917Z",
+  "glossaryAt": "2026-12-10T01:18:00.694Z",
+  "curatedAt": "2026-12-10T01:19:21.622Z"
 }
