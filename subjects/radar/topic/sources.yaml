@@ -43,10 +43,6 @@ feeds:
     googleNews: site:fda.gov ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
     tier: primary
     lang: en-US
-  - name: ASHP - Drug Shortages
-    googleNews: site:ashp.org ("FDA approval" OR "drug shortage" OR recall OR "price hike" OR "clinical trial results" OR acquisition)
-    tier: news
-    lang: en-US
   - name: "Google News: Approvals"
     googleNews: '"FDA approval" OR "new drug approval" OR "generic approval" OR "NDA approved" OR "ANDA approved"'
     tier: news
