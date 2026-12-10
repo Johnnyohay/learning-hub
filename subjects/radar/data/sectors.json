@@ -1,7 +1,7 @@
 [
   {
     "id": "approvals",
-    "heat": 1
+    "heat": 4
   },
   {
     "id": "shortages",
@@ -21,7 +21,7 @@
   },
   {
     "id": "clinicalevidence",
-    "heat": 5,
+    "heat": 4,
     "state": "A recent study published on 2026-12-07 found that the COVID‑19 vaccine is safe for adults with hereditary angioedema (HAE). GSK announced on 2026-12-04 that it is launching a phase‑3 trial of the Shingrix vaccine to assess its impact on cardiovascular events. NovaBiotics reported on 2026-12-02 that its phase‑3 trial of NM002 (Nylexa®) in critically ill patients with severe pneumonia yielded positive results.",
     "money": "No financial figures were disclosed in these reports. The studies did not provide cost or reimbursement data.",
     "watch": "Watch for regulatory review of the HAE safety data and potential labeling changes, GSK’s enrollment progress and interim results from the Shingrix cardiovascular trial, and NovaBiotics’ submission for approval and possible market launch.",
@@ -38,10 +38,10 @@
   {
     "id": "antimicrobialresistance",
     "heat": 5,
-    "state": "Antimicrobial resistance remains a global threat with over 1 million deaths annually. In Africa, only 1.4% of laboratories in 14 countries can test for resistance, highlighting diagnostic gaps. Several governments, including Nigeria and Egypt, are calling for stronger global action and have ordered annual reporting on national responses. New WOAH guidelines and a national survey by Nigeria and WHO aim to improve surveillance and management.",
-    "money": "Key numbers: over 1 million deaths per year from antimicrobial resistance; only 1.4% of laboratories in 14 African countries can test for resistance; 14 African countries are part of the diagnostic capacity assessment.",
-    "watch": "Watch for the results of Nigeria’s national survey and the implementation of the new WOAH aquaculture guidelines, which could influence policy and funding priorities.",
-    "briefedAt": "2026-12-09T00:25:15.555Z"
+    "state": "Antimicrobial resistance remains a global threat, with over 1 million deaths annually and only 1.4 % of laboratories in 14 African countries able to test for resistance. In 2026, 76 countries adopted the Abuja Compact to coordinate national action plans. The UK launched a £3 million project to tackle AMR in Nigeria and worldwide, while Gothenburg University committed SEK 36 million to AMR research. Nigeria and WHO are conducting a national survey on AMR, and new WOAH guidelines target aquaculture practices.",
+    "money": "Key numbers: over 1 million deaths per year from AMR; 1.4 % laboratory testing capacity in 14 African countries; 76 countries have adopted the Abuja Compact; UK £3 million project; Gothenburg SEK 36 million research investment.",
+    "watch": "Watch for the results of Nigeria’s national AMR survey, the rollout of the new WOAH aquaculture guidelines, and early outcomes of the UK £3 million project and Gothenburg research funding.",
+    "briefedAt": "2026-12-10T01:18:37.283Z"
   },
   {
     "id": "markettrends",

@@ -7,5 +7,16 @@
     "why": "Provides insights into DTP marketing strategies for upcoming product launches.",
     "sectors": [],
     "ref": "u-20261204-2027-dtp-marketing-trends-from-launch-to-measurabl"
+  },
+  {
+    "id": "c-20270609-drug-shortage-extends-another-six-months",
+    "d": "2027-06-09",
+    "approx": false,
+    "title": "Drug shortage extends another six months",
+    "why": "The shortage will continue until mid‑2027, impacting patient access to essential medication.",
+    "sectors": [
+      "shortages"
+    ],
+    "ref": "u-20261209-drug-shortage-extends-another-six-months"
   }
 ]

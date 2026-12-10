@@ -28,6 +28,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
+     "date": "2026-12-09",
+     "source": "Independent Institute",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "COVID-19 vaccine safe for adults with HAE, study shows",
      "date": "2026-12-07",
      "source": "Angioedema News",
@@ -39,13 +46,6 @@
      "date": "2026-12-04",
      "source": "MedWatch",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "NovaBiotics announces positive phase 3 clinical trial results for NM002 (Nylexa®) in critically ill patients with severe pneumonia",
-     "date": "2026-12-02",
-     "source": "News-Medical",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVjlnSUdBVjNQS1NXNXI2S01FdGg4bDNSUlBtMkR3T28weDFMOVliNnNrN3BFS0lDTk9QN0xfWERQSVZmV3hXRzlYN2lRbl9ld0VYbXdwbVFuakdDVWM2VDRNaHNOZ3RWNVlLMXViNFd3dXdFd1A2a2pEWm1KRlFUZm15SndzRnhMZGZnUDVmMjNPdGtDVGhIZko4b3pDeTNvRGNjWDNqUGhua3hKMEQ4M2JxRTdCS1dKZ0pPcEtRYlFsalJyWlhHbTd5NGRvNExzZ1RoN3VQLUtPTW1RVWVGSXpWRjJIMmg0YVBubXF0VUJxSTBJbXhPVi10MTh3Ri1pZi1kM183ZnBrRUtidVE?oc=5"
     }
    ],
    "lesson": "The FDA uses specific terms to track a drug from lab to pharmacy. An Investigational New Drug (IND) is the first permission a sponsor needs to test a new molecule in people. For example, GSK filed an IND before starting a phase 3 trial of its Shingrix vaccine to see if it reduces heart events [MedWatch]. After successful trials, the sponsor submits a New Drug Application (NDA). The NDA is a formal request for the FDA to approve the drug for marketing. If the FDA finds the data convincing, the drug receives a marketing authorization and a label.\n\nWhen a drug is already approved, another company can seek an Abbreviated New Drug Application (ANDA). An ANDA does not repeat full safety studies; it shows the generic product is bio‑equivalent to the brand name. Once the ANDA is approved, the generic receives a National Drug Code (NDC). The NDC is a unique 10‑digit identifier that tells pharmacies exactly which product, strength, and package they are dispensing.\n\nAll approved drugs, both brand and generic, are listed in the FDA’s Orange Book. The Orange Book shows which patents protect a drug and which ANDAs are allowed to market generics. Knowing these terms helps analysts track when a new drug may face competition, when shortages might arise, and how pricing can change after generic entry.",
@@ -156,6 +156,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
+     "date": "2026-12-09",
+     "source": "Independent Institute",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
      "date": "2026-12-08",
      "source": "U.S. Food and Drug Administration (.gov)",
@@ -204,6 +211,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Drug shortage extends another six months",
+     "date": "2026-12-09",
+     "source": "Pharma in Focus",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iTEVTSXk2c1pKWlRCVm1KMkFRMWdCVUZPcmpSM3BhdUlzdzkzM2M4Nl9UdjhLTFVIQ0JFWDdtUHV3OFpVWUF3OWFwY21mNzNsdk1rSW1sZW1SWkRsalpHVXkySQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Ask Your Pharmacist: Finding alternatives when there's a drug shortage",
      "date": "2026-12-08",
      "source": "Telegraph-Journal",
@@ -218,19 +232,29 @@
     },
     {
      "kind": "story",
-     "title": "Drug Shortage Detail: Diazepam Injection",
-     "date": "2026-12-04",
-     "source": "ASHP",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNQX3Zyd2t1bGNDMFpncVFJSnNQeEtDMXZ1clB2RVNzSUJNanYwTU1vLWZZUkQ1OENBenBVRTFQM01zbk9YbGg5MzluaExFNUpqcEZjT0tmRU5uem1ZZ0FSSmljdmpCQUZHODNsQl9lUkNNZ1I0VHFSVFdLa2NuQlRxVkdhaEVpa21yS0ViWG0?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
      "date": "2026-12-08",
      "source": "U.S. Food and Drug Administration (.gov)",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVkN2MWtnWkV2U2E2UkF5alMwcWVSdUVFWEhROXhZYVZGVkJpTEVEQUV3RXNSSEpSWTZqYWUxSjJjZGRuTW1vdS1UaDVjSXNobHhhQ0dOUldodEJ0NS1EUWlBak5ldjdZNUNOb0hvamd1Wl9fVVd6bVRmXzZBczMtRllFbzdGWVhGWjkycGhTWEpHWWlCVmlSM2RGS0dnbXdFbG4xamN5blkwNXBvUkFVMmRSQ25HTFhwb0FyT296OW5LOFBKSGxHajNXcFpLcUxTMEZKdlZrQ05vaU9qNVo5WlZQa3FvNklqek5yZmdyNHRsbTRkNkhz?oc=5"
     }
-   ]
+   ],
+   "lesson": "A drug shortage happens when the amount of a medication cannot meet patient demand. The FDA (U.S. Food and Drug Administration) tracks shortages through a public shortage notification system where manufacturers, distributors or the agency itself report a problem. A common trigger is a production halt, which means a factory stops making the drug. Production can stop because a key raw material is scarce or because a quality issue is found, such as contamination or a defect in the final product. For example, Gland Pharma recalled a phytonadione injectable because the ampuls broke and shattered when opened, a clear quality issue that forced a halt in supply [U.S. Food and Drug Administration (.gov)].\n\nRaw material scarcity occurs when a component needed to make the drug cannot be sourced, often due to geopolitical events or supplier failures. Quality issues may be discovered during routine testing or after a batch reaches the market, prompting a voluntary recall or a forced stop. Both scenarios lead to a shortage notification to the FDA, which then adds the drug to its shortage database and alerts health‑care providers.\n\nRecent news shows the impact: a shortage extended six more months, leaving patients to ration pain relief and forcing pharmacists to search for alternatives [Pharma in Focus][Telegraph-Journal][Herald Sun]. Understanding these root causes helps analysts anticipate market gaps and support mitigation strategies.",
+   "check": [
+    {
+     "q": "What are the main reasons a production halt can cause an injectable drug shortage?",
+     "a": "A halt can result from raw material scarcity, where essential ingredients cannot be obtained, or from a quality issue, such as contamination or a defect that forces a recall."
+    },
+    {
+     "q": "How does the FDA learn about a drug shortage and share it with the public?",
+     "a": "Manufacturers, distributors or the FDA itself submit a shortage notification, which is entered into the FDA’s public shortage database and communicated to health‑care providers."
+    }
+   ],
+   "ask": [
+    "What steps can a manufacturer take to secure raw material supplies and avoid shortages?",
+    "How might health‑care systems prepare for shortages caused by quality‑related recalls?"
+   ],
+   "writtenAt": "2026-12-10T01:20:47.006Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "pricing-reimbursement-and-policy-for-injectables",
@@ -260,7 +284,25 @@
      "source": "BioPharma Dive",
      "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/"
     }
-   ]
+   ],
+   "lesson": "Average Wholesale Price (AWP) is a benchmark that lists the average price a wholesaler charges pharmacies for a drug. It is not the price paid by most buyers, but it is used as a reference point in contracts. For example, the AWP for a generic epinephrine 1 mg/mL vial might be listed at $15 per vial.\n\nMedicaid rebate is a mandatory discount that drug manufacturers must give to state Medicaid programs. The rebate is calculated as a percentage of the drug’s AWP or as a flat amount, whichever is larger. If the AWP for the epinephrine vial is $15 and the Medicaid rebate rate is 23.1%, the state would receive a $3.47 rebate per vial.\n\nThe 340B program allows certain hospitals and clinics that serve low‑income patients to purchase drugs at steep discounts, often well below AWP. A 340B‑eligible hospital might buy the same epinephrine vial for $5, saving $10 off the AWP. These savings can be used to expand services for vulnerable patients.\n\nReference pricing is a policy where insurers set a maximum reimbursement amount for a drug class, based on the price of the cheapest or most cost‑effective product. If an insurer sets a reference price of $8 for injectable epinephrine, any brand or generic priced above $8 will be reimbursed only up to $8, and the patient may pay the difference.\n\nPricing negotiations are direct talks between manufacturers, payers, and sometimes pharmacy benefit managers (PBMs) to agree on a price that will be covered under a health plan. In 2026, Johnson & Johnson warned investors to think long‑term as it navigated pricing pressures across its portfolio, highlighting how negotiations can affect revenue expectations [BioPharma Dive]. These negotiations can lower the final price paid for generic injectables, but they also influence rebate levels and hospital discount eligibility.\n\nUnderstanding how AWP, Medicaid rebates, 340B discounts, reference pricing, and negotiations interact helps analysts predict the net cost of generic injectables and anticipate market shifts.",
+   "check": [
+    {
+     "q": "What is the purpose of the Medicaid rebate and how is it calculated?",
+     "a": "The Medicaid rebate lowers the cost to state Medicaid programs. It is calculated as a set percentage of the drug’s AWP or a flat amount, whichever yields a larger discount."
+    },
+    {
+     "q": "How does the 340B program affect the price a hospital pays for a generic injectable?",
+     "a": "The 340B program lets eligible hospitals buy drugs at prices far below AWP, often providing a substantial discount that can be used to fund other patient services."
+    }
+   ],
+   "ask": [
+    "How do reference pricing policies differ between private insurers and government programs?",
+    "What factors influence the size of a Medicaid rebate for a specific generic injectable?",
+    "Can you give an example of how pricing negotiations might change the final reimbursement for a drug?"
+   ],
+   "writtenAt": "2026-12-10T01:20:47.454Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "clinical-evidence-bio-equivalence-and-therapeuti",
@@ -292,6 +334,13 @@
     },
     {
      "kind": "story",
+     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
+     "date": "2026-12-09",
+     "source": "Independent Institute",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "NovaBiotics announces positive phase 3 clinical trial results for NM002 (Nylexa®) in critically ill patients with severe pneumonia",
      "date": "2026-12-02",
      "source": "News-Medical",
@@ -304,7 +353,24 @@
      "source": "MedWatch",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQZkRpT01TZDNpMm5QQkx6M2lrdGRFdGI5aG9ZdHEzRk1laHhReEVjdG5QbXlMWklBSzd2bFduRU1sc2NTWTY5ZmlxWU44Y2x1bzBibWVlQklyaWExSjlDWnE2b1JZcFZvbWRULUs0Yw?oc=5"
     }
-   ]
+   ],
+   "lesson": "Bioequivalence (BE) is a comparison of how quickly and how much of a drug reaches the bloodstream from a generic product versus the brand product. The study measures pharmacokinetics (PK) – the absorption, distribution, metabolism and excretion – using parameters like Cmax (peak concentration) and AUC (total exposure). If the generic’s values fall within 80‑125 % of the brand, regulators consider it BE.\n\nTherapeutic equivalence (TE) adds a clinical judgment. A product that is BE and has the same dosage form, strength, route and labeling is deemed therapeutically equivalent. This means doctors can expect the same safety and efficacy when they switch patients.\n\nClinical trials are research studies that test a drug in people. They generate the data for BE, TE and for new indications. For example, NovaBiotics reported positive phase 3 results for NM002 in severe pneumonia, showing how a trial can prove efficacy and safety [News-Medical].\n\nPharmacokinetics is the science of drug movement in the body. Immunogenicity is the potential of a biologic or vaccine to trigger an immune response that may reduce effectiveness or cause adverse events. The recent COVID‑19 vaccine safety study in adults with hereditary angioedema demonstrated low immunogenicity, reassuring clinicians [Angioedema News].\n\nWhen a generic injectable passes BE and TE, hospitals can adopt it confidently, reducing cost without compromising care.",
+   "check": [
+    {
+     "q": "What two pharmacokinetic parameters are most commonly used to judge bioequivalence?",
+     "a": "The peak blood concentration (Cmax) and the total drug exposure over time (AUC) are the standard metrics."
+    },
+    {
+     "q": "In what way does therapeutic equivalence go beyond bioequivalence?",
+     "a": "Therapeutic equivalence requires that the generic not only be bioequivalent but also have the same dosage form, strength, route and labeling, ensuring identical safety and efficacy in practice."
+    }
+   ],
+   "ask": [
+    "How might immunogenicity concerns influence the decision to adopt a biosimilar injectable?",
+    "What steps should a hospital take to verify therapeutic equivalence before adding a new generic injectable to its formulary?"
+   ],
+   "writtenAt": "2026-12-10T01:20:53.525Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "antimicrobial-resistance-and-injectable-demand",
@@ -329,24 +395,31 @@
    "readings": [
     {
      "kind": "story",
-     "title": "UAC researchers awarded grants for antimicrobial resistance research and collaboration",
-     "date": "2026-12-08",
-     "source": "Uppsala universitet",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPMGJjSllrSERtX2NBWHVPTmpxbDJSeXQyc1RsamNIcW84aHVqMkRRa2xjajVIRVZVMHJfTHVQWk5NQ0RJckpVelZITV9Lb3RqVXB0dHl6YmhndXlLZmtXSExlYkNUbmFMTG5wUkJOTGxJRHJVSjZzM2ZWTkRpc1ZOU2FQWVU4VnF5UFlPTENtNGJmZnBJTm52b1FwM1FBWmU0a1FsdnIyUjRVYmpvckxuZGpLZTYzZUl0dE03SmFFaWkxbDBPa0YzejZyR1piT09WZVI2bU05RzFJMXQ2X1N1dnBSR2x3NGthTTdTUEtiSERaOWJzaWJB?oc=5"
+     "title": "WSU doctoral student earns global award for antimicrobial resistance funding study",
+     "date": "2026-12-09",
+     "source": "WSU Insider",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYldFRUxTdi11aXgwYThKZ0ZSNnFzQVpjT2hJYnVBNHp4eml4bC0yd2tDM3hZRUt6UDlJNXJLZEdHQVpHY3FwaUgzQkcwbGV3LTZkekk5T2o2V3lVaERqUVAzN0RuZzNXczZlT3UxTGRPU2t0UlF0M2tQOEhfU0hFYzNhWDYtSUZoeDB4SlBlQnE3SmNlX1h0RFRzNHJTVWZURVduTzNtR0pRbmtCR0F4b2djWElkV25YbS1pdQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "Tinubu urges stronger global action on antimicrobial resistance",
-     "date": "2026-12-08",
-     "source": "Egyptian Gazette",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdEg1M3QyQlB3ZGE0TEhzVXZxSjBBV3FvZmsyY3l5TjFiamV3TzNaVGM0ZjZRMUZWNzNSVEpkMDExWHFUaFdsc2FSaE5lekNjX1NTMHUzVGEyWDZTNlk2enNsRXM4RkJlMGhvWW9fc0xTenlmamlFeXlJT0FaTjRkdzdiWUJUdVZVeEJsRF95R1MwQzM4TXh6dldtekxDUVg1?oc=5"
+     "title": "Survivors demand person-centred actions against antimicrobial resistance",
+     "date": "2026-12-09",
+     "source": "Modern Ghana",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeHdDNGxuS29ESW9tanZMTVZ1SC0wVlVWUk4tZ21wMUxEMUo4dU1GUlZXenY0OUZSeldhYkJaV2stSTg0WS1BOXEtb1VIeVFKaXh5WDRibjBVS252enlxRlRpa0luMm9Za18yS25IWWxQSlhFalVEbVZhVnhTVDZlbE1rS0U1VjEyNVhNVUYwVU1WZHlhWTNTdtIBlwFBVV95cUxQSE90d0ZZM3ZkOHJMTFRXc01oeFViMXhoYi1NckNkRlRITjNJc3VxVEtFM2dFcUpBZmJiWnBWMkYyaUctVXozZV9IWG9MV0R6NTZjUDV6LVh0WGFRVGJreXAzZWk3eTE4SlZVdGR3UjB5c3l3bWhzdzBCQmNxaTR2S0Nzdkg1dEY1eEtWR0taZWJzRmNiUzZz?oc=5"
     },
     {
      "kind": "story",
-     "title": "Nigeria, WHO to Conduct National Survey on Antimicrobial Resistance",
-     "date": "2026-12-08",
-     "source": "THISDAYLIVE",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVXZsOVYyWFcyTmpJQm1IN2dxVkhySlh4YmFHVW5VN0xyYTIxVmc0akMtTXBVb2JKTFBJb2VBSXkzQXFCU2NzbmxPS2NheWd3cllXNElFR2Q5bFgwelZ2WUFQTG9CU21CVkU5b3FyODJidkFBZjZiblpfd1JCQ3hVRTZPZTBSY0ZlVUJLNzlzY2g2VGlwSnBZalI2VWthaWpSTlRmTjktUV9pZw?oc=5"
+     "title": "UK Launches £3m Project to Tackle Antimicrobial Resistance In Nigeria, Worldwide",
+     "date": "2026-12-09",
+     "source": "TVC News",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQmMwR0w3X0pXbkdUdGdSV2F0bTRwcDl3a2xpNWVxTFNWang3OEZuU04yTHZ2LWpGU3ZJOG0yYUpjcTVEQUNKVXM3VDNQRG1Ib3BaMEtpenFNZ0I5VFdoVUtFOEdrRGg3OHlLNHFBWFVvWWVScy1xbTJvUUlYczVYdDZqNVRaSF9sT2VVMURXZmpyWHVwMkJCUTlvVXJ0eXdjOEh2NQ?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Antibiotics, Vol. 15, Pages 1249: Empirical Antibiotic Therapy in Pediatric Febrile Urinary Tract Infections: A Retrospective Cohort Study Addressing Antimicrobial Stewardship and Resistance Patterns",
+     "date": "2026-12-09",
+     "source": "Antibiotics (MDPI, open access)",
+     "url": "https://www.mdpi.com/2079-6382/15/12/1249"
     }
    ]
   },
@@ -374,6 +447,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Drug shortage extends another six months",
+     "date": "2026-12-09",
+     "source": "Pharma in Focus",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iTEVTSXk2c1pKWlRCVm1KMkFRMWdCVUZPcmpSM3BhdUlzdzkzM2M4Nl9UdjhLTFVIQ0JFWDdtUHV3OFpVWUF3OWFwY21mNzNsdk1rSW1sZW1SWkRsalpHVXkySQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Ask Your Pharmacist: Finding alternatives when there's a drug shortage",
      "date": "2026-12-08",
      "source": "Telegraph-Journal",
@@ -388,10 +468,10 @@
     },
     {
      "kind": "story",
-     "title": "Drug Shortage Detail: Diazepam Injection",
-     "date": "2026-12-04",
-     "source": "ASHP",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNQX3Zyd2t1bGNDMFpncVFJSnNQeEtDMXZ1clB2RVNzSUJNanYwTU1vLWZZUkQ1OENBenBVRTFQM01zbk9YbGg5MzluaExFNUpqcEZjT0tmRU5uem1ZZ0FSSmljdmpCQUZHODNsQl9lUkNNZ1I0VHFSVFdLa2NuQlRxVkdhaEVpa21yS0ViWG0?oc=5"
+     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
+     "date": "2026-12-09",
+     "source": "Independent Institute",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
     }
    ]
   }
