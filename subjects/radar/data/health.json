@@ -74,12 +74,6 @@
    "recent": 65
   },
   {
-   "name": "ASHP - Drug Shortages",
-   "url": "https://news.google.com/rss/search?q=site%3Aashp.org%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 6,
-   "recent": 1
-  },
-  {
    "name": "Google News: Approvals",
    "url": "https://news.google.com/rss/search?q=%22FDA%20approval%22%20OR%20%22new%20drug%20approval%22%20OR%20%22generic%20approval%22%20OR%20%22NDA%20approved%22%20OR%20%22ANDA%20approved%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,

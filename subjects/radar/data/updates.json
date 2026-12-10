@@ -1193,46 +1193,6 @@
     ]
   },
   {
-    "id": "u-20261204-drug-shortage-detail-diazepam-injection",
-    "d": "2026-12-04",
-    "title": "Drug Shortage Detail: Diazepam Injection",
-    "body": "Drug Shortage Detail: Diazepam Injection",
-    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
-    "sectors": [
-      "shortages"
-    ],
-    "type": "Shortage",
-    "companies": [],
-    "src": {
-      "t": "ASHP",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOGNQX3Zyd2t1bGNDMFpncVFJSnNQeEtDMXZ1clB2RVNzSUJNanYwTU1vLWZZUkQ1OENBenBVRTFQM01zbk9YbGg5MzluaExFNUpqcEZjT0tmRU5uem1ZZ0FSSmljdmpCQUZHODNsQl9lUkNNZ1I0VHFSVFdLa2NuQlRxVkdhaEVpa21yS0ViWG0?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-09T00:24:36.862Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
-    "id": "u-20261204-drug-shortage-detail-aspirin-suppositories",
-    "d": "2026-12-04",
-    "title": "Drug Shortage Detail: Aspirin Suppositories",
-    "body": "Drug Shortage Detail: Aspirin Suppositories",
-    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
-    "sectors": [
-      "shortages"
-    ],
-    "type": "Shortage",
-    "companies": [],
-    "src": {
-      "t": "ASHP",
-      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGVZcEtKUDRTOW1PZEVfenRsWUtqTzZhN2JCbXNTczdna1NQUUMwNTFRQ2RKY3ZwVk9mcUloR0JxcTBUVURzTW1WX0ZnVmFCX1V0MGJ2SXFxMVlBRkI3TnkxbUdmZHZnXzJLNkRiOEgtN3ZEc1dqRExRMlZOV2VSTjdXSk1IVkxlQ2N5NGtpWnI?oc=5",
-      "q": "news"
-    },
-    "addedAt": "2026-12-09T00:24:36.862Z",
-    "auto": true,
-    "orgs": []
-  },
-  {
     "id": "u-20261204-malaria-drug-shortage-hits-rural-areas-in-edo-stat",
     "d": "2026-12-04",
     "title": "Malaria Drug Shortage Hits Rural Areas In Edo State",
