@@ -1,5 +1,301 @@
 [
   {
+    "id": "u-20261210-amd-bets-on-chiplet-flexibility-as-ai-customers-se",
+    "d": "2026-12-10",
+    "title": "AMD bets on chiplet flexibility as AI customers seek custom silicon",
+    "body": "AMD bets on chiplet flexibility as AI customers seek custom silicon",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "AMD"
+    ],
+    "src": {
+      "t": "digitimes",
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWjg3X2t5c3o0TjctWFlnLTZZNFNKRGlucVJzdV9ITE5uTG9oaWhiZWNqVHB6aXJmeUtXc0VNVTh2OUt2Ni12RWRkU2FLLVp1WEdHeVI4aElDalRlU0o3WUVDaHlmM2tkUEc5RFFyVkRjWVNval9STm1oUEcweVVoTzRjMFo1bFFxOTRhSTFSX1g?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "AMD"
+    ]
+  },
+  {
+    "id": "u-20261209-amazon-s-1-billion-plus-chip-deal-anchors-synopsys",
+    "d": "2026-12-09",
+    "title": "Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing",
+    "body": "Amazon’s $1 billion-plus chip deal anchors Synopsys’ push into custom silicon IP licensing",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Synopsys",
+      "Amazon"
+    ],
+    "src": {
+      "t": "IAM Patent",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRl9vQlVSbXNmQTdLLU9EQlJ6LUhoalNFeFN3cGtwUWdaVXpCLWpjMU5zWE1mRFpuRVVXNmowam54VEk5LWlDLVFma19hSW56ekF0VXM4c19pWks3OG1zWldoV1djTzNCV0tQRHpSSzRtaTVlWDFhVi13X1p6ZlpBY1J2OG5VakY4c0Jkd0ZNc0tYUXZnc0dwNDZVRENwNUJTSldFQnB0eGtuaE5id0w5Z1J4dkcxMzg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Amazon",
+      "Synopsys"
+    ]
+  },
+  {
+    "id": "u-20261209-deep-dive-beyond-nvidia-inside-the-custom-silicon-",
+    "d": "2026-12-09",
+    "title": "[Deep Dive] Beyond NVIDIA: Inside the Custom Silicon and Domestic Sourcing Strategies of China’s Four Cloud Giants",
+    "body": "[Deep Dive] Beyond NVIDIA: Inside the Custom Silicon and Domestic Sourcing Strategies of China’s Four Cloud Giants",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "TrendForce",
+      "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPS09NWWFXZGJlNHJZeWppZjVWdFMxYWNkRWFNb3NJeVllWTdWZHNUTmc3LXQ5OFJVQXZhOHBHT3lLVnBlWVVJWDF5bGdUSnNYUDZ5SGNFYTNZSWlwSHE0TDEySm1tT01CSmt0ZW9uS0lMTkt2T0RsX2M3Sk9BRUllMmJqQkk1U2RMVldSLUUzaGxkVHZ6YU4xNldFWVBjY183TElOY2NRX2N5UlF5aldodFEtanB3MWg1Qmk0WVJHRkItb1pGVE9ZdXJIdDJ4TEhGbkpYUW9YbjdBQnZlVFZDQTVxTS1rYVdBQ2c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-synopsys-q4-record-14-billion-backlog-strengthens-",
+    "d": "2026-12-09",
+    "title": "Synopsys Q4: Record $14 Billion Backlog Strengthens The Custom Silicon Thesis (SNPS)",
+    "body": "Synopsys Q4: Record $14 Billion Backlog Strengthens The Custom Silicon Thesis (SNPS)",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Synopsys"
+    ],
+    "src": {
+      "t": "Seeking Alpha",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeWo4MjcwOEtpMnVMVTR6QlczUmFselZvdnRvZUJTNlk0RXRoQkJkWF9DWkZ2NkpiTHQ4UFdpcnJoQVg3bGhDN2Z6UVBlVnUxeDkyNjlidDluRFdMNXBoWFlEa2k3d3hCRDVuSUhVazRRVjhkLXpKTTNGZThuVVdjWnZrdy1zcDNaM056M1M1a0lrUzJQSUtkX19TQ1kxb09NUmJEZWJ1RkFZb0Fra2g1bm9MaGVndDQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-intel-s-custom-silicon-business-grows-to-a-5-billi",
+    "d": "2026-12-09",
+    "title": "Intel's Custom Silicon Business Grows to a $5 Billion Revenue Run Rate, Pitzer Says",
+    "body": "Intel's Custom Silicon Business Grows to a $5 Billion Revenue Run Rate, Pitzer Says",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Intel"
+    ],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWNkaWgxazIxdkNyV3NGSTRibVRSQXVVZ19oRXVuR18wNXdRRURxc2gzSTZiZjQzQ2tHajlMLWFnSTJMakpvZ1VLQXhCUWFuYVFWTEllRDVRRnluODVod2xKSnIydUhXbHZIZmQ3THdwMEpKRFdUZWJUYVQ5QnhjWWwzQnJyZDNaZTE3V0VRaUplcERm?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Intel"
+    ]
+  },
+  {
+    "id": "u-20261209-asml-and-ndaa-china-restrictions-what-s-proposed",
+    "d": "2026-12-09",
+    "title": "ASML and NDAA China Restrictions: What's Proposed",
+    "body": "ASML and NDAA China Restrictions: What's Proposed",
+    "why": "This sector explains how political borders dictate who can access the world's best chips.",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML",
+      "NDAA"
+    ],
+    "src": {
+      "t": "NeoTeo",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVHM0aVhicDZWSU1sT1lPeHFfb2FqTk92Ylk5N2w0RTBZbFdmbTY3NlQzX3Vra0txVG1mM2hpMktfcHhUZTZfMHpKZEloNXVFZlo1bk9rVV9DUDM2SnJTLWs4dElqOVR4MHBaWG5JQU5Qdm1xY3ozMkZWNkNzREpidFNVZFBpLVdEcVZTNUs0Mi1FVWhEYkpfVzJOajJhNk1UdHhN?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "ASML",
+      "NDAA"
+    ]
+  },
+  {
+    "id": "u-20261209-here-is-how-kla-corp-klac-is-adding-value-within-t",
+    "d": "2026-12-09",
+    "title": "Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space",
+    "body": "Here is How KLA Corp. (KLAC) is Adding Value Within the Semiconductor Space",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "KLA",
+      "KLAC",
+      "Semiconductor"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU2ZzWWhVcThwTWcyNmlrcVAyZnhfN3hjcDNTUmFqS1NHaEp5Wmw4UXJiQ1c0RkdweFhVcG1vRjBnZW5FS3M2TUlUem16YkdINWFQYXNOX0RUcTNxNUVVMVRRV3dKVUFZa1p3Uk1TNVY1ajZ1NW5IYkp2dGNTVGRtUElLem00ZUVDd3lNRnNiUGo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "KLA Corp",
+      "KLAC",
+      "Semiconductor"
+    ]
+  },
+  {
+    "id": "u-20261209-applied-materials-sees-chip-equipment-demand-throu",
+    "d": "2026-12-09",
+    "title": "Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter",
+    "body": "Applied Materials Sees Chip Equipment Demand Through 2027, Hires 1,000 Workers a Quarter",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd0FPQlljSUo5RF9EWXZjOG5pNkVHbUtvbElaOGxmUlhuNU9zclgtNFNXNGdrWXUyUXBRNHgwYUpmUEdWcm9hQXZYTHloQzlDWHB1R3RYb1RzNlgyYUN6WEJMc3N6RnFlYjBBS1Y0Sm5keTIzWDB1djNoQjl5RVpyeFRDRWowazg2LXBXZnlJT1luaEM4VkttS1hxT0lmWXM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261209-tokyo-electron-stocks-slide-8-03-as-nvidia-filing-",
+    "d": "2026-12-09",
+    "title": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+    "body": "Tokyo Electron Stocks Slide 8.03% as Nvidia Filing Doubts Hit Asian Chip Equipment Names",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Tokyo Electron Stocks"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNd2FGbDV3OFBmQ1gxYUF0S0VodDBhWUJ6Qkd1MGVKRVd0MXFfRFBUbEFleVRKbHFDbFVDVmRpMWpSZmlMeGMtMWlucWN3eXNhSDBteXA1VG9MVUVyNlVoa0Vrd002eEZMaG1VQ0cyemhucU83Vml5cVJaM1dmNkFLQnUxTHN5cS00QkE4N1hLUnNSM1NrU0Nlb053SWNmaUF5cTFJOUllSG5pU0Z0c3lVSnM3c3FSYndtcFVNc1BFR0p6eU12dUdUMVpoajh4M3J0MEFOSHQtYl9wWE5TOGp4eQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Tokyo Electron Stocks"
+    ]
+  },
+  {
+    "id": "u-20261209-applied-materials-stock-and-2-chip-equipment-share",
+    "d": "2026-12-09",
+    "title": "Applied Materials Stock And 2 Chip Equipment Shares For New Export Rules",
+    "body": "Applied Materials Stock And 2 Chip Equipment Shares For New Export Rules",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "Simply Wall St",
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWIzTVB6THlzV1hxa2o1SGFpaVgycjlTcG9xRVRRRG52ZjBrT2VIOTRfVi1BYnRsMkowbURvcDJ6SnNodFZNc2k4WnBMQkh6VkVjajVydHpvTGVVRDBqOUd3dlNXOWZud096T0RoQUJxS3BZdDIwTWE5VEJpMUNDTVcyMmZ0bENHTkRESVhMRUtkX0ZLenhvOEhBSGY4aHZhX0xSUUh3TERkS3lqRENmcGVlWTBuV1prZnhqbTNudFBZRlgyb3pwWjdqdVZ1N0ZUQnVlS3Y3XzfSAd4BQVVfeXFMT1JkZ0V0dVpxc1ZxQi1PUEFrQzJTcUZZTjdZdVZMcHh5ekNGYVNaZGNOT3J3MnhYcHdCYkFUTUNhb3BiSFREdkEyaVVucm0xZmMwNVdaQlVwS1h0VmUwdG5hZVgwbXdHRmpMemJ5ZXFuc2lKZFE1UVhfRnJXZmlrSF8wVzVlRkhZNFJ3VW5EcUpGOUlRdnQwSTRyT2x4Vl9LUnFDU1p3YXJsYmE0NEZITnFUYVJleS1MRjJmZ1RrRjlaWkFOandWY0hPeXFNMG9DcldKUEN6azhTTFIyS1FR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261209-why-did-tokyo-electron-fall-about-8-while-asian-ch",
+    "d": "2026-12-09",
+    "title": "Why Did Tokyo Electron Fall About 8% While Asian Chip Shares Took Their Cue From Weakness in US Chipmakers?",
+    "body": "Why Did Tokyo Electron Fall About 8% While Asian Chip Shares Took Their Cue From Weakness in US Chipmakers?",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Tokyo Electron"
+    ],
+    "src": {
+      "t": "Kalkine",
+      "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzFycWFMZlBQN2lNYzZwOVdvbEV6bHptUXo2WDlCTUo1U3AtOHpHZS1wMUJ4eUhyalg0STdoblcwcVZaemFYeTF6bkxnNldBTGZtOURvVXVGUU10cHBGSktVLThyaXJCSGEtS0I1dkczNmRQc2JDOUwwdjJWVV9lMndQZmE5Mk9UU1JZTW5zU1Y2Y2dlYUg1b0Q5RVpBRlIwQTg0Q2FFdkdmdVg0SVFxeHJUNDVOaUNWUnVvSkxYSkFBbElCd19GOVZCNmRtakgyb1paVWNCUkNDaVNy?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Tokyo Electron"
+    ]
+  },
+  {
+    "id": "u-20261209-top-4-chip-stocks-reviewed-broadcom-nasdaq-avgo-nv",
+    "d": "2026-12-09",
+    "title": "Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?",
+    "body": "Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Broadcom",
+      "Micron Technology",
+      "Tokyo Electron"
+    ],
+    "src": {
+      "t": "Kalkine",
+      "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRng4dGVZZElnUVlibnhYS1hpeEhuVTZnNkt3VTRvalFoaDIwc3o0b3VaV0dMektGM1dmZTBnbTg0TUJId3d1a1o4ZjBQYUE2Y3RnVHEwNmtkclBkVFlNdF95eFlnelFUYjVtdkpoLXlpUU1GQVlSTFFIemdWeV91dHgxY2NveGtkbjBqTHI5dmhEOU1nU1lQYjNGRnp4OG4yVk1UVngtLXZtaDlzZkN2YzMxeTZ5aXU1ZnIyZHpySEtsaHZCMXlRUjkxVjJlVTRTallUYUNEYnY4dkhRSXNlYXphVlBYNVhPRmZtYXh2NlluSnRaWlE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-10T01:17:04.887Z",
+    "auto": true,
+    "orgs": [
+      "Broadcom",
+      "Micron",
+      "Tokyo Electron"
+    ]
+  },
+  {
     "id": "u-20261208-chronoscale-to-provide-together-ai-cloud-services-",
     "d": "2026-12-08",
     "title": "ChronoScale to Provide Together AI Cloud Services on 3,072 NVIDIA H100 GPUs",
