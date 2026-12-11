@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-10T01:17:20.620Z",
+ "checkedAt": "2026-12-11T04:07:48.334Z",
  "feeds": [
   {
    "name": "Fierce Pharma",
@@ -29,7 +29,7 @@
    "name": "medRxiv - Pharmacology and Therapeutics (preprints)",
    "url": "https://connect.medrxiv.org/medrxiv_xml.php?subject=Pharmacology_and_Therapeutics",
    "items": 30,
-   "recent": 12
+   "recent": 11
   },
   {
    "name": "The Lancet Infectious Diseases",
@@ -59,67 +59,67 @@
    "name": "FDA - Drugs@FDA",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 65
+   "recent": 57
   },
   {
    "name": "FDA - Drug Shortages",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 65
+   "recent": 57
   },
   {
    "name": "FDA - Drug Safety Communications",
    "url": "https://news.google.com/rss/search?q=site%3Afda.gov%20(%22FDA%20approval%22%20OR%20%22drug%20shortage%22%20OR%20recall%20OR%20%22price%20hike%22%20OR%20%22clinical%20trial%20results%22%20OR%20acquisition)%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 65
+   "recent": 57
   },
   {
    "name": "Google News: Approvals",
    "url": "https://news.google.com/rss/search?q=%22FDA%20approval%22%20OR%20%22new%20drug%20approval%22%20OR%20%22generic%20approval%22%20OR%20%22NDA%20approved%22%20OR%20%22ANDA%20approved%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 36
+   "recent": 33
   },
   {
    "name": "Google News: Shortages",
    "url": "https://news.google.com/rss/search?q=%22drug%20shortage%22%20OR%20%22shortage%20alert%22%20OR%20%22supply%20shortage%22%20OR%20%22manufacturing%20shortage%22%20OR%20%22NDC%20shortage%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
-   "items": 42,
-   "recent": 23
+   "items": 41,
+   "recent": 22
   },
   {
    "name": "Google News: Safety & Recalls",
    "url": "https://news.google.com/rss/search?q=recall%20OR%20%22safety%20communication%22%20OR%20%22FDA%20safety%20alert%22%20OR%20%22drug%20recall%22%20OR%20%22withdrawn%20from%20market%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 61
+   "recent": 53
   },
   {
    "name": "Google News: Pricing & Policy",
    "url": "https://news.google.com/rss/search?q=%22price%20hike%22%20OR%20%22price%20increase%22%20OR%20%22pricing%20policy%22%20OR%20%22reimbursement%20change%22%20OR%20%22CMS%20payment%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 55
+   "recent": 52
   },
   {
    "name": "Google News: Clinical Evidence",
    "url": "https://news.google.com/rss/search?q=%22clinical%20trial%20results%22%20OR%20%22study%20shows%22%20OR%20%22phase%203%20trial%22%20OR%20%22real-world%20evidence%22%20OR%20%22efficacy%20data%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 67
+   "recent": 65
   },
   {
    "name": "Google News: Company Activity",
    "url": "https://news.google.com/rss/search?q=acquisition%20OR%20merger%20OR%20partnership%20OR%20deal%20OR%20%22license%20agreement%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 77
+   "recent": 62
   },
   {
    "name": "Google News: Antimicrobial Resistance",
    "url": "https://news.google.com/rss/search?q=%22antibiotic%20resistance%22%20OR%20%22antimicrobial%20resistance%22%20OR%20%22antimicrobial%20stewardship%22%20OR%20%22resistance%20trend%22%20OR%20superbug%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 67
+   "recent": 49
   },
   {
    "name": "Google News: Market Trends",
    "url": "https://news.google.com/rss/search?q=%22sales%20growth%22%20OR%20%22market%20share%22%20OR%20forecast%20OR%20%22demand%20outlook%22%20OR%20%22volume%20increase%22%20when%3A7d&hl=en-US&gl=US&ceid=US:en",
    "items": 100,
-   "recent": 90
+   "recent": 95
   }
  ]
 }

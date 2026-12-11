@@ -1,5 +1,65 @@
 [
   {
+    "id": "u-20261210-antibiotics-vol-15-pages-1259-differences-in-antib",
+    "d": "2026-12-10",
+    "title": "Antibiotics, Vol. 15, Pages 1259: Differences in Antibiotic Use Practices Among Children with Diarrhea in Urban and Rural Bangladesh",
+    "body": "Background: Misuse and overuse of antibiotics in childhood diarrhea pose a high risk of antimicrobial resistance (AMR), which is a public health threat globally, and Bangladesh is no exception.",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1259",
+      "q": "research"
+    },
+    "addedAt": "2026-12-11T04:07:48.334Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-how-pharmacists-can-strengthen-drug-shortage-prepa",
+    "d": "2026-12-10",
+    "title": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
+    "body": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
+    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+    "sectors": [
+      "shortages"
+    ],
+    "type": "Shortage",
+    "companies": [],
+    "src": {
+      "t": "Pharmacy Times",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDF0TXBjSWFVRGhSQ1BaZlNycEQ4Z0Y0cVRJbGtzTVBBU01TTWhCMWVvMnE1cXpxMGgzRFlDVXdUd2hacFBsX3lFeVRxQTFBXy0zS1hDZ3JMS1JVWlQ1NVh4VjNaNUNUSlFzMUtZdkpKSFlTeHIxSUFyeFkwYmhuZlFiYjhGQ0lnV1NXUVNXMGdHUlBmaHVr?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:07:48.334Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-uk-launches-3m-project-to-tackle-antimicrobial-res",
+    "d": "2026-12-10",
+    "title": "UK Launches £3m Project to Tackle Antimicrobial Resistance in Nigeria",
+    "body": "UK Launches £3m Project to Tackle Antimicrobial Resistance in Nigeria",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Business Post Nigeria",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTGY2cFAweTR5TjdrQU9zdXpiMEdfYzFUS3E4bWRIaWxXSXo5aWI4d1I4ZDFGOEpLNDhOb1NWWHgxWXU2Qkd0bE5IOVV5VjFZWkxCdFJVV3VoQXp1YWlyNUVtZlE5LTJYSWp2Q0xqX1RQd083NnNZenozZVYwUmMwa3FyUTB1TW1IeG8xS2RwOGlhWGg3YVBqeE1TaC1hc0VUX3c?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:07:48.334Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261209-drug-shortage-extends-another-six-months",
     "d": "2026-12-09",
     "title": "Drug shortage extends another six months",
@@ -645,6 +705,30 @@
     "auto": true,
     "orgs": [
       "Tinubu"
+    ]
+  },
+  {
+    "id": "u-20261208-japan-ldp-group-seeks-8-5-drug-price-hike-mfn-pric",
+    "d": "2026-12-08",
+    "title": "Japan LDP Group Seeks 8.5% Drug Price Hike, MFN Pricing Overhaul in FY2027 Pharma Proposals",
+    "body": "Japan LDP Group Seeks 8.5% Drug Price Hike, MFN Pricing Overhaul in FY2027 Pharma Proposals",
+    "why": "Affects cost of therapy and payer strategies, influencing market dynamics.",
+    "sectors": [
+      "pricingpolicy"
+    ],
+    "type": "Pricing",
+    "companies": [
+      "LDP Group"
+    ],
+    "src": {
+      "t": "NAVLIN DAILY",
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUkZKelk2R25vZmZEcnR5eEVLejVWcmpSaHRvOThDMWtsaDhHc3BuNXoxN2FaUTVzOV9QSGVHVGp2SVFleXc4c3Nub1djNTZ0VlJVNUhKZHlPeDJHeHJmRHJwZjRnRUJ0RG9fQzAwR3lPdjlHNDFzM3JPTmRoRlVxQ211YUpJOUFMdnFoT3RLZWZmQnE3c1JiS2lrTWVEUGt3Z3U4aGp1SkxWR2tqQ3hSeXZUQ256MlB0elROU29Zd0Z5MGU3dTJFTmpkcw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-11T04:07:48.334Z",
+    "auto": true,
+    "orgs": [
+      "LDP Group"
     ]
   },
   {

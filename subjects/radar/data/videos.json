@@ -1,12 +1,32 @@
 [
  {
+  "id": "HenphJ7yMSY",
+  "title": "Wellness in 2 Minutes: Micro Habits for Busy Docs",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-10T22:00:42+00:00",
+  "short": true,
+  "views": 67,
+  "desc": "What’s your favorite small habit that makes a big difference in your day? Share it in the comments!"
+ },
+ {
+  "id": "Xw3j_CQGphs",
+  "title": "Is Breast Really Best? Operation Stork Speed and the Return of the Milk War",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-10T11:30:12+00:00",
+  "short": false,
+  "views": 180,
+  "desc": "Christopher Labos, MD evaluates the clinical evidence behind breastfeeding vs formula feeding to help healthcare professionals navigate modern infant nutrition debates."
+ },
+ {
   "id": "36ZpxqyuYyU",
   "title": "MASH MASTERS: A View to the Future in MASH Treatment",
   "channel": "Medscape",
   "topic": "approvals",
   "d": "2026-12-09T18:18:47+00:00",
   "short": false,
-  "views": 149,
+  "views": 270,
   "desc": "Drs Naim Alkhouri and Jörn M. Schattenberg discuss what’s coming next in the management of metabolic dysfunction-associated steatohepatitis (MASH), with a focus on emerging therapies with novel mechanisms of action that are poised to further advance the field of MASH treatment."
  },
  {
@@ -36,7 +56,7 @@
   "topic": "approvals",
   "d": "2026-12-09T16:11:29+00:00",
   "short": true,
-  "views": 143,
+  "views": 278,
   "desc": "Biopsying too many lesions creates unnecessary scars, costs, and stress, but biopsying too few risks missing melanoma. The answer isn’t more or less — it’s better lesion selection."
  },
  {
@@ -46,7 +66,7 @@
   "topic": "approvals",
   "d": "2026-12-09T12:13:49+00:00",
   "short": false,
-  "views": 508,
+  "views": 558,
   "desc": "Cardiovascular-kidney-metabolic (CKM) syndrome creates a growing clinical burden as interconnected conditions accelerate disease progression, hospitalization, and premature death."
  },
  {
@@ -56,7 +76,7 @@
   "topic": "approvals",
   "d": "2026-12-08T23:24:36+00:00",
   "short": true,
-  "views": 59,
+  "views": 73,
   "desc": "Here’s what the evidence really says about the effects of that nightly glass of red wine on your heart."
  },
  {
@@ -66,7 +86,7 @@
   "topic": "approvals",
   "d": "2026-12-08T11:30:32+00:00",
   "short": false,
-  "views": 551,
+  "views": 601,
   "desc": "Coral Sagasti, MD, a thoracic and head and neck medical oncologist at the University of Miami, and Carolina Bernabe, MD, a gastrointestinal oncologist at Montefiore Einstein Cancer Center, examine the alarming rise in early-onset cancer and the urgent clinical need for proactive…"
  },
  {
@@ -76,7 +96,7 @@
   "topic": "approvals",
   "d": "2026-12-07T19:00:45+00:00",
   "short": true,
-  "views": 5819,
+  "views": 7157,
   "desc": "Dr. Anne Peters discusses recent data on retatrutide vs semaglutide for people with type 2 diabetes."
  },
  {
@@ -96,7 +116,7 @@
   "topic": "approvals",
   "d": "2026-12-07T16:13:09+00:00",
   "short": false,
-  "views": 494,
+  "views": 501,
   "desc": "Overview: Current care for Dravet syndrome focuses primarily on seizures, but nonseizure symptoms often have an equal, if not greater impact on patients’ and families’ quality of life."
  },
  {
@@ -106,7 +126,7 @@
   "topic": "approvals",
   "d": "2026-12-07T16:10:40+00:00",
   "short": false,
-  "views": 460,
+  "views": 471,
   "desc": "Explore the rationale for earlier seizure termination, the REST paradigm, and the role of multidisciplinary care teams in identifying appropriate candidates and educating patients and caregivers on timely intervention."
  },
  {
@@ -196,8 +216,18 @@
   "topic": "approvals",
   "d": "2026-11-20T19:40:18+00:00",
   "short": false,
-  "views": 982,
+  "views": 986,
   "desc": "At a panel discussion on a STAT stage at HLTH, a health technology conference in Las Vegas, Epic’s executives for the first time responded directly to a STAT investigation that found the company is undercutting competition by selectively withholding data access needed by rival…"
+ },
+ {
+  "id": "-LP-tu6ATvU",
+  "title": "Are Patients With T2D Ready for AID?",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-11-20T02:01:31+00:00",
+  "short": false,
+  "views": 185,
+  "desc": "This activity explores key patient barriers to adopting automated insulin delivery (AID) systems in clinical practice."
  },
  {
   "id": "AqFe_D_l8X4",
@@ -206,7 +236,7 @@
   "topic": "approvals",
   "d": "2026-11-19T01:47:28+00:00",
   "short": true,
-  "views": 316,
+  "views": 321,
   "desc": "App developers allege that Epic, the dominant electronic health record company, makes it harder than it should be to integrate their tools for patients and hospitals."
  },
  {
@@ -226,7 +256,7 @@
   "topic": "approvals",
   "d": "2026-11-02T23:00:01+00:00",
   "short": true,
-  "views": 122,
+  "views": 123,
   "desc": "STAT's Isabella Cueto on what could happen to MAHA if the balance of power changes in Congress."
  },
  {
@@ -236,7 +266,7 @@
   "topic": "approvals",
   "d": "2026-11-02T22:30:20+00:00",
   "short": true,
-  "views": 219,
+  "views": 220,
   "desc": "STAT's Margaret Manto on whether Democrats will be able court the Make America Healthy Again vote."
  },
  {
@@ -246,7 +276,7 @@
   "topic": "approvals",
   "d": "2026-11-02T22:00:29+00:00",
   "short": true,
-  "views": 2897,
+  "views": 2899,
   "desc": "The governor races to pay attention to on election night, according to STAT's Chelsea Cirruzzo. #midterms2026"
  },
  {
@@ -276,7 +306,7 @@
   "topic": "approvals",
   "d": "2026-10-30T08:15:10+00:00",
   "short": false,
-  "views": 891,
+  "views": 892,
   "desc": "For this week’s STATus report, I report from arguably the birthplace of American democracy, and my hometown, Boston. What better place is there to be ahead of next week’s midterm elections?"
  },
  {
@@ -316,7 +346,7 @@
   "topic": "approvals",
   "d": "2026-10-23T20:00:14+00:00",
   "short": true,
-  "views": 115942,
+  "views": 116604,
   "desc": "STAT health reporters discuss Nathan Fielder's interview style in his new Elizabeth Holmes documentary."
  },
  {
@@ -336,7 +366,7 @@
   "topic": "approvals",
   "d": "2026-10-23T08:15:24+00:00",
   "short": false,
-  "views": 22170,
+  "views": 22247,
   "desc": "Everywhere you look this week, it seems everyone has a hot take on the new Elizabeth Holmes documentary – You Can See Everything. Earlier this week, a STAT colleague asked in our company slack chat if anyone had seen the movie."
  }
 ]
