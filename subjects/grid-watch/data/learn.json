@@ -186,6 +186,13 @@
     },
     {
      "kind": "story",
+     "title": "German firm offers support for battery storage projects in LESCO, MEPCO to tackle surplus solar power, grid constraints",
+     "date": "2026-12-10",
+     "source": "Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2NrdVBoaWNNZDVZUjJKbS12dnh0SndDblFCQ2MyNXBUNUdFY01EcTJKUERoYV94c0JBdnoxZEk2MUlFZ1lPaHJKTVZaOWlnUmtDcnZEaF83N2JITDRrZEJ3UjZsYkdOcENTaFFTa1dPTkg2QXJodkpWSEdRaFN2Y0prRzBqRWNxRnNSQVpxRlJIVDlpYnZiWVhCWW5VM3J6NldlT2xKUGhsMG9XQnJ2M2RCRGlrYXYtV0N1QUlVTVJqelFleW95c3dzTnFDVHM4NWg1N2NMZlVmTG1jQm54MVV6aGJSWHI1S1RDVDVXRzBFSHp5YU5r?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant",
      "date": "2026-12-04",
      "source": "pv magazine Global",
@@ -238,7 +245,28 @@
      "quote": "Additionally, there is a large push to completely automate the production of semiconductor chips from beginning to end. This is often referred to as the \" lights-out fab \" concept.\n\nCost [ edit ]\n\nFab prices rise with each generation of chip technology, from costs of around €1.5 ",
      "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
     }
-   ]
+   ],
+   "lesson": "Power Purchase Agreement (PPA) is a contract where a buyer locks in electricity price from a generator for a set period. The buyer can be a semiconductor fab that needs steady, cheap power [Semiconductor fabrication plant - Wikipedia]. The generator can be a wind farm or solar plant. The PPA fixes the per‑kilowatt‑hour rate, protecting the fab from market spikes.\n\nClean energy credits are tradable certificates that prove one megawatt‑hour of renewable electricity was produced. A fab can buy these credits to claim renewable use without changing its physical supply. This helps meet corporate sustainability goals.\n\nCapacity market is a mechanism where utilities pay generators for being ready to supply power at peak times, even if they are not running continuously. A fab can participate by offering demand‑response or storage, earning payments that offset its energy bill.\n\nHedging means taking a financial position that reduces exposure to price volatility. In a PPA, the fixed price itself is a hedge, but the fab can also use futures contracts to cover any remaining market risk.\n\nRenewable PPA is a specific type of PPA where the electricity comes from a renewable source. For example, a new 5‑nm fab in Texas signs a 10‑year renewable PPA for 100 MW of solar power at $0.04/kWh. The contract locks the cost, provides clean‑energy credits, and qualifies the fab for tax incentives.",
+   "check": [
+    {
+     "q": "What financial advantage does a fixed‑price PPA give a semiconductor fab?",
+     "a": "It locks in the electricity cost for the contract term, shielding the fab from market price spikes and making budgeting predictable."
+    },
+    {
+     "q": "Why would a fab purchase clean energy credits instead of changing its physical power source?",
+     "a": "Credits let the fab claim renewable electricity use for sustainability reporting without needing to physically connect to a renewable generator."
+    },
+    {
+     "q": "How does participation in a capacity market differ from signing a renewable PPA?",
+     "a": "Capacity market payments reward readiness to supply power at peak times, while a renewable PPA is a purchase agreement for a set amount of green electricity at a fixed price."
+    }
+   ],
+   "ask": [
+    "What metrics would you use to compare a long‑term renewable PPA against on‑site solar plus storage for a new fab?",
+    "How can a fab structure a hedging strategy that combines PPAs, futures, and demand‑response to minimize overall energy cost volatility?"
+   ],
+   "writtenAt": "2026-12-11T04:08:52.183Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "fab-operations-energy-intensity-yield-and-cost-d",
@@ -268,7 +296,24 @@
      "quote": "There has been a trend to produce ever larger wafers ; each process step is being performed on more and more chips at once. The goal is to spread production costs (chemicals, fab time) over a larger number of sale-able chips. It is impossible (or at least impracticable) to retrof",
      "url": "https://en.wikipedia.org/wiki/Semiconductor_fabrication_plant"
     }
-   ]
+   ],
+   "lesson": "Fab yield is the share of chips on a processed wafer that meet all functional specs and can be sold. Wafer throughput is how many wafers the fab finishes per unit time, showing equipment speed and process efficiency. Power intensity per wafer is the amount of electricity used for each wafer, found by dividing total fab power draw by the number of wafers processed. Cooling load is the heat that must be removed from the fab; it is usually a large fraction of the power draw because almost all electricity ends as heat. Uptime is the percentage of calendar time the fab is actually running, not in maintenance or fault recovery.\n\nIf a fab consumes 200 MW of electricity and finishes 10,000 wafers in a 24‑hour day, its power intensity is 20 kW per wafer (200 MW ÷ 10,000 wafer). The cooling system may need another 30 % of that power to keep tools at the right temperature, so the total energy cost per wafer rises accordingly.\n\nHigher uptime means more wafers are produced with the same fixed capital cost. If uptime falls from 95 % to 85 %, throughput drops and the fixed cost per wafer rises, squeezing profit.\n\nProfitability comes from revenue = wafers × yield × price per chip minus costs = power cost (power intensity × electricity price) + cooling cost + water cost + amortized capital. Larger wafers spread the same power and cooling load over more chips, improving economics, which is why the industry has chased 300 mm to 450 mm wafers [Semiconductor fabrication plant - Wikipedia].",
+   "check": [
+    {
+     "q": "What is the relationship between power intensity per wafer and fab profitability?",
+     "a": "Lower power intensity per wafer reduces energy cost per chip, raising profit if yield and price stay constant."
+    },
+    {
+     "q": "How does uptime affect the cost per wafer?",
+     "a": "Higher uptime spreads fixed capital and energy costs over more wafers, lowering the cost per wafer and improving profit."
+    }
+   ],
+   "ask": [
+    "How would a 10 % increase in fab yield change the breakeven electricity price?",
+    "What strategies can a fab use to improve uptime without adding new equipment?"
+   ],
+   "writtenAt": "2026-12-11T04:08:50.138Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "grid-modernization-technologies-for-continuous-r",
@@ -326,7 +371,25 @@
      "source": "Yahoo Finance UK",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
     }
-   ]
+   ],
+   "lesson": "A smart grid is an electricity network that uses digital sensors and two‑way communication to match supply with demand in real time. It can detect a fault, reroute power, and send alerts to operators. A microgrid is a smaller, self‑contained grid that can operate connected to the main grid or alone, called islanding, when the larger system fails. \n\nA synchrophasor is a high‑speed device that measures voltage and current waveforms across the network and timestamps them with GPS precision. This data lets control systems see frequency or phase shifts within milliseconds, enabling automated restoration—software that quickly isolates a fault and restores power to critical loads without human intervention. \n\nFor a semiconductor fab, which consumes very high electricity and relies on ultra‑pure gases and water [Semiconductor fabrication plant - Wikipedia], any outage can halt production and waste billions in lost wafers. By installing a microgrid with battery storage and on‑site renewable generation, the fab can island itself during a regional blackout. The synchrophasor network alerts the microgrid controller to a frequency dip, triggers automated restoration, and keeps the clean‑room climate and lithography tools running. \n\nSaudi Arabia’s Smart Grid 2026 project shows how large‑scale digital grids can coordinate many microgrids for resilience (Hitachi Energy). The growing market interest is reflected in ETFs focused on smart‑grid infrastructure (Yahoo Finance) and rising cybersecurity spending to protect these digital controls (openPR.com). Together, these tools turn a fragile power supply into a reliable backbone for continuous‑run manufacturing.",
+   "check": [
+    {
+     "q": "What is islanding and why is it important for a fab?",
+     "a": "Islanding is when a microgrid disconnects from the main grid and runs on its own. It lets a fab keep power during a wider outage, preventing costly production stops."
+    },
+    {
+     "q": "How does a synchrophasor help automated restoration?",
+     "a": "A synchrophasor measures voltage and current with precise timestamps, detecting frequency changes instantly. The data triggers software to isolate faults and restore power to critical equipment without manual steps."
+    }
+   ],
+   "ask": [
+    "How would you evaluate the cost‑benefit of adding a microgrid to an existing fab?",
+    "What cybersecurity measures are most critical for protecting smart‑grid controls in a semiconductor plant?",
+    "Can you describe a scenario where automated restoration fails and how backup plans should respond?"
+   ],
+   "writtenAt": "2026-12-11T04:08:50.120Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "current-policy-regulation-and-market-signals-202",
@@ -389,6 +452,13 @@
     },
     {
      "kind": "story",
+     "title": "German firm offers support for battery storage projects in LESCO, MEPCO to tackle surplus solar power, grid constraints",
+     "date": "2026-12-10",
+     "source": "Profit by Pakistan Today",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQU2NrdVBoaWNNZDVZUjJKbS12dnh0SndDblFCQ2MyNXBUNUdFY01EcTJKUERoYV94c0JBdnoxZEk2MUlFZ1lPaHJKTVZaOWlnUmtDcnZEaF83N2JITDRrZEJ3UjZsYkdOcENTaFFTa1dPTkg2QXJodkpWSEdRaFN2Y0prRzBqRWNxRnNSQVpxRlJIVDlpYnZiWVhCWW5VM3J6NldlT2xKUGhsMG9XQnJ2M2RCRGlrYXYtV0N1QUlVTVJqelFleW95c3dzTnFDVHM4NWg1N2NMZlVmTG1jQm54MVV6aGJSWHI1S1RDVDVXRzBFSHp5YU5r?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "NEWS: Radiant Receives DOE Authorization for Startup, Advancing Kaleidos to Become the Only Microreactor Cleared for a Historic Full-Power Test",
      "date": "2026-12-07",
      "source": "Energy Central",
@@ -400,13 +470,6 @@
      "date": "2026-12-04",
      "source": "pv magazine Global",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWVVaaDZwWHgzWG1lWGdUVWtjY3hOSGprM21OenQyMG85dWdDYmtjd2lYVEhZYTU1NC1VOWpPaUh6SGdXWjJYaVlxNDJEeE5ybkxYOUlNbWIwZ2RIZUNZcXlBeG9sNFVINVdvVWdFMlRCY19Pdy1lT2F0OFpmcC1vaVFNWThJa2lzOVlMOEkyQzYxZjFtMmhWN0RfRkU2QkVTTjNORXJzVzRlUk0tX0hqRm9TUVFacmEyQlE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "OX2 to couple Finnish wind farms with 1.1 GWh of battery storage",
-     "date": "2026-12-03",
-     "source": "Renewables Now",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZVBzNVg0YnA0R1FZN0lsbXV3U3BsQkNfTkh5OEhJQ21HY0RsNDE2SDRiV0VMRF9ZazF2dExURlZ5QVhPcjBkdVZ1S1RjT0NNeDg5d0tvQTQ0V2hLdmkxaGFVTUY5dmlVU1BObUhhM0FHN1ZCSmpKa1ZjMG9nU1VCVEY2VXhhUmZ4ZF9uM0NnZElXbGNQbjU0TUpXaFBJWlRDblZUekNxUQ?oc=5"
     },
     {
      "kind": "story",
