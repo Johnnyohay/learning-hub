@@ -34,22 +34,22 @@
   {
     "id": "equipmentmaterials",
     "heat": 5,
-    "state": "TSMC’s CEO publicly blamed ASML, Lam Research, and Applied Materials for the compute shortage, citing tool shortages as the root cause of maxed‑out wafer supply. Applied Materials shares have rallied 31% in a year, with CEO Stacy Rasgon forecasting demand growth >30% through 2027, but the stock recently fell 6% amid an OpenAI revenue shortfall. Lam Research shares fell 7% and Tokyo Electron slid 8% as investors weigh AI demand against broader sector weakness. KLA Corp is adding value within the semiconductor space and is being upgraded by New Street.",
-    "money": "Applied Materials is winning the margin war, reporting a 50.4% profit share versus Nvidia’s 74.8% in the AI hardware race, and is hiring 1,000 workers a quarter to meet projected demand. Lam Research and Tokyo Electron are losing ground, with shares down 7% and 8% respectively, while KLA is gaining traction from upgrades. Investors see Applied Materials as the clear winner in the equipment sector, while competitors face pressure.",
-    "watch": "The next supply constraint will hinge on ASML’s ability to deliver sufficient EUV lithography tools to keep TSMC’s wafer output at capacity; if tool bottlenecks persist, equipment demand could peak in 2027 before normalizing.",
-    "briefedAt": "2026-12-10T01:19:31.880Z"
+    "state": "Applied Materials posted a record $34.4 billion revenue year and a 50.4% gross margin, but its stock has fallen sharply this month—down 8% on Dec 10 and 19% over the past month, and 56% from its June peak. TSMC’s CEO reiterated that a shortage of tools from ASML, Lam Research and Applied Materials is capping wafer output. Lam Research shares are off about 6‑7% and Tokyo Electron down roughly 8%, while KLA Corp received an upgrade from New Street. Investors are still pricing a peak in equipment capex around 2027.",
+    "money": "Applied Materials is the clear winner in the equipment arena, holding the highest margin (50.4%) and expanding staff by 1,000 hires each quarter, while Lam Research and Tokyo Electron are losing ground with double‑digit share declines. KLA is gaining traction after analyst upgrades.",
+    "watch": "The next bottleneck will be ASML’s ability to ship enough EUV lithography tools to keep TSMC’s fabs at full capacity.",
+    "briefedAt": "2026-12-11T04:08:41.358Z"
   },
   {
     "id": "aidemanddrivers",
     "heat": 5,
-    "state": "AI chip demand is adding $300 to new car costs by 2027, with TSMC’s Southern Taiwan Science Park revenue topping NT$3.24 trillion in the first 10 months. South Korea’s chip exports are forecast to hit $1.4 trillion in 2027, while Micron’s revenue surged 379 % amid the build‑out. AWS has cut data‑center construction time to about 12 months, and Hut 8 signed a $7.2 billion, 18‑year lease for its first in‑house AI data center. Chinese smugglers are moving to Europe after Nvidia halted shipments to Southeast Asia, and Malaysia’s factories are eyeing chip demand after a November slowdown.",
-    "money": "TSMC, Micron, Samsung and Nvidia are winning, capturing record revenue from AI memory and logic chips; BofA notes a $290 billion buy‑back cushion. AMD is losing, its stock fell 9 % as OpenAI revenue shortfalls dent demand, and Chinese smuggling routes are losing confidence as shipments shift.",
-    "watch": "The next limits will be a skilled‑trades shortage and tightening environmental regulations in states like Indiana and West Virginia that could delay rapid data‑center expansion, while the shift of Chinese smuggling to Europe and US manufacturing capacity constraints may also constrain supply.",
-    "briefedAt": "2026-12-10T01:18:57.508Z"
+    "state": "TSMC’s November revenue jumped 63.5% year‑on‑year to a record, driven by sustained AI chip demand. Broadcom’s Q4 revenue surged 97%, with shares rising on the back of AI‑chip sales. AMD reports that AI chip demand is still expected to grow 80%+ in 2027, but it is gated by supply constraints. Nscale has paused its West Virginia data‑center build, and Amazon’s $10 B Ohio data‑center project is facing a local lawsuit.",
+    "money": "Winners this quarter are TSMC and Broadcom, both posting record revenue and strong shares. AMD remains optimistic about future growth but is constrained by supply, while Amazon’s data‑center expansion faces legal hurdles. The broader AI chip market continues to reward companies that can scale production quickly.",
+    "watch": "Supply will next be limited by a shortage of skilled trades and tightening environmental regulations in states like Indiana and West Virginia, which could delay rapid data‑center expansion. The shift of Chinese smuggling routes to Europe and U.S. manufacturing capacity constraints may also constrain supply.",
+    "briefedAt": "2026-12-11T04:08:37.927Z"
   },
   {
     "id": "competitivelandscape",
-    "heat": 4,
+    "heat": 1,
     "state": "Tech stocks are under pressure following Nvidia's ~8% drop and OpenAI's recent earnings. A major shift is occurring as Meta nears a deal to lease 375 MW of Google's Crux AI TPU capacity, signaling intense competition for compute power.",
     "money": "Nvidia faces a direct threat to its market dominance, with forecasts predicting its share will fall below 40% by 2027 as ASIC shipments surpass GPU sales. While Nvidia remains the primary beneficiary of current demand, competitors like Google and Meta are aggressively securing alternative TPU capacity to capture value.",
     "watch": "The industry trajectory is set for a structural shakeup in 2027 where custom ASICs will overtake general-purpose GPUs as the preferred compute architecture. Supply constraints will likely tighten further as major players race to secure specialized capacity before this market transition accelerates.",
