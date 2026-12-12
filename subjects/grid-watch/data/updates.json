@@ -1,5 +1,57 @@
 [
   {
+    "id": "u-20261212-hanoi-power-sector-accelerating-digitalization-and",
+    "d": "2026-12-12",
+    "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+    "body": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
+    "why": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+    "sectors": [
+      "gridmodernization"
+    ],
+    "type": "News",
+    "companies": [
+      "Power Sector"
+    ],
+    "src": {
+      "t": "Vietnam.vn",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVpLS3MxZzR2TS1uRmtJNHpUcG1oMkpQanFfSjNGeURTX0RkZmt3bG5lQTRwcXFFVzdVMk5QS2tsUWpBdkpyMkNaNDU0VGd3ZWcwLUk2dVg5UER1QUNFTDBSaExlRXRyZnhsdzMzODdZUHF0azRMLWRxanlpVm5tMDdSQ2FJT0lrWl96OFM5UVp5X1paNjR4Sg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:40.409Z",
+    "auto": true,
+    "orgs": [
+      "Power Sector"
+    ]
+  },
+  {
+    "id": "u-20261211-france-battery-storage-market-advances-on-ancillar",
+    "d": "2026-12-11",
+    "title": "France Battery Storage Market Advances on Ancillary Services and Flexibility Demand - News and Statistics",
+    "body": "France Battery Storage Market Advances on Ancillary Services and Flexibility Demand - News and Statistics",
+    "why": "Storage smooths intermittency and can lower electricity tariffs for energy‑intensive fabs",
+    "sectors": [
+      "storage"
+    ],
+    "type": "News",
+    "companies": [
+      "Battery Storage Market",
+      "News",
+      "Statistics"
+    ],
+    "src": {
+      "t": "IndexBox",
+      "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNV1c0alFjTmRSUHBXNVE3MHp4MHpzN2l0cVRwR3R0eFdfeldCcDI1QkRpWWZyeDRaN2YwMGNIdzkzQ3FQR3ZZMmVkaFliRkhTZnl5ZW5MRXdVejlYbkpnZ2xLdU4ybE5Pakw0UTZYVi1BODFEWXVPbmREOWFwMGpwMFMtT2FFS1hxZlg0RjFoWHZFY1U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:40.409Z",
+    "auto": true,
+    "orgs": [
+      "Battery Storage Market",
+      "News",
+      "Statistics"
+    ]
+  },
+  {
     "id": "u-20261210-german-firm-offers-support-for-battery-storage-pro",
     "d": "2026-12-10",
     "title": "German firm offers support for battery storage projects in LESCO, MEPCO to tackle surplus solar power, grid constraints",
