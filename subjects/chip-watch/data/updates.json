@@ -1,5 +1,472 @@
 [
   {
+    "id": "u-20261211-vw-adds-custom-silicon-to-an-already-bloated-tech-",
+    "d": "2026-12-11",
+    "title": "VW adds custom silicon to an already-bloated tech strategy",
+    "body": "VW adds custom silicon to an already-bloated tech strategy",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Automotive World",
+      "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1VidVkyM3J0dWM5RE40QmRoWkI1cFdrU2U0T2tXdDhZeGdHZ3JpVEtwNTRsRndzLTNrMEl3VkJqMjF2T1JwZ2JTVWR3TDZ6aF9SNkdRS3dnZUdCMEhqVk4xWWZJYTdRMVRmbkwtUG5vY1VUQm1FTzhDTzBIMnBKUWR1UzFvVlFRb3JnbFZETDV0OEVtR0RIYzlwRlJCZmMwemc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-the-evolution-of-ai-compute-infrastructure-custom-",
+    "d": "2026-12-11",
+    "title": "The Evolution of AI Compute Infrastructure: Custom Silicon and Next-Generation Connectivity",
+    "body": "The Evolution of AI Compute Infrastructure: Custom Silicon and Next-Generation Connectivity",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "ELE Times",
+      "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSnVoLWtCSVZYdnNOVjRiQWh2aWZFbTk1ZnZDeS1xRnJESmRfVTg4STVNcDRGMUg4OGE3TUhzR0l4bjc5Znd3dXROTWkzTDB3SjdvQTFJZEJMZ19GdUVTb181Z3pRdWVKRVNhdU9nUi1ITkJwQ2dfb0szMU9Lb0xvcDlYbzk5cHNhMTZJZ2RTLXNkQzhMVXRva3AtTzVQYlA1R0lELVlqVDR2VTYyTHA2VFZKOEo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-amazon-says-its-custom-silicon-portfolio-has-su",
+    "d": "2026-12-11",
+    "title": "Amazon says its custom silicon portfolio has su...",
+    "body": "Amazon says its custom silicon portfolio has su...",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "Amazon"
+    ],
+    "src": {
+      "t": "Pluang",
+      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpNWo2cVo3bE5mRVhiZ29VOWVlTWNtaWJVV1QwZjQ0ZEs3ZkdiZ1hxMDhZSERBWHZ1bFN2WXFKRXl6UmFQQ1R6am5fTGotdGpsekFabG5qM21JRXVENkN6c0kxQWVkZF9PNzBFSTV6RUphd194MUlV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Amazon"
+    ]
+  },
+  {
+    "id": "u-20261211-applied-materials-rises-4-after-leading-thursday-s",
+    "d": "2026-12-11",
+    "title": "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+    "body": "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "24/7 Wall St.",
+      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVDNSRXFlVllMRUJCcy11MkNVWG05ci0tMlBOTTJvX0xwWkFNZkhWTnlNRkRfN29WRy1iRkJlWEdsTGx6RnVrZHhSd3JCRjl6bFg0ZDBvOElhZWwyLUYyZ0RFMGF2LTZOWmVqRmotYkFOelJ3TUhRMXNKNVk5TldvWXB5RmdBelN5ZXRUTURnNTNjRHRBbXhwYWhXTTJCNm9aOWZSZDB1cVEyQ1pCNC1lN2JYc0JDS2FOVXJEcHdNeVI3SEd4MDlyc3laUFk2ZHdnSVFmdHNteGFKdUVCV1pJOFpPYTZTM3BOaVJDTWlxUk9ncFhVVDllLUFTWnY?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261211-applied-materials-beats-on-q4-and-guides-above-for",
+    "d": "2026-12-11",
+    "title": "Applied Materials beats on Q4 and guides above forecasts as chip equipment demand holds",
+    "body": "Applied Materials beats on Q4 and guides above forecasts as chip equipment demand holds",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "investingLive",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTW03cG1kUHctdmRQQS16RW5jaVRHd0xseHFwV2xhbkdqSUtQeVo0TjBtRGd5Nkx3WTdfMVNWcUF3bGQ3ZG9NT25VMlNJczlCcmhfRzlTVVdwMDRCR2F2UlZqbG1FQ0R1M180MkZiUTZYaG51YU40dVF4cDVYaWtwSDBwR3pyX3VVM015VWwwN0VPWkhDOWxGU1V4ajhOdEVRZHlvMmIzQjh2dk0xNV9qSXhDdjF6aVV3cHQ5WERR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261211-applied-materials-and-intel-accelerating-chipmakin",
+    "d": "2026-12-11",
+    "title": "Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing",
+    "body": "Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Intel",
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "ELE Times",
+      "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMExUckFBQUJwNnJDQTZ0cHpxSlc0Ny0tM3pOVXozeXBsczhYY3JhRFBicXFkUjZ3cURmY3BIcmRjNmdpNFNWODlXWlJUbkxHVXpKQXM5YWstaWdTbkhUOGF2VVhqX24xdk1hcVBkZlNpME9kb3NrTUdJU29NZHFkN2tiTmZMWW9JdzVuc1dLZXo4NUlSN0J0QmxNZFZOZ3hlNjRCYzBwRG5ncWthLVFjVw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261211-sk-group-chairman-sees-robust-memory-chip-demand-b",
+    "d": "2026-12-11",
+    "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+    "body": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "SK Group"
+    ],
+    "src": {
+      "t": "Reuters",
+      "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNamRCX21hdVF1aDJpTnFPTHdtWW0tZjR5SUxpeS1kZ3J1MWFtQVhYcnJZMVhaVGZsajY4SG1yZGJpc2hJbHNEU3lid0xKWm05VlFRQlpPOVlqLVVCNHR5dFZxdS05d1RqTlpIQS1Gc0RXMnExU3dYQm5Ob3JvQlprbmVDM0Z1WkNwdG9pNS05S255cDk2NmlsY0hCanctVXRlSHpoVVkyQko4NlphWE5RbTl3MG9tRy1aODV6SVF2N1ZlTnF4MFBGaE1xUm8?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "SK Group"
+    ]
+  },
+  {
+    "id": "u-20261211-nscale-pauses-anthropic-data-center-build-reported",
+    "d": "2026-12-11",
+    "title": "Nscale Pauses Anthropic Data Center Build: Reported Exit Clause Hinges on Financing Close",
+    "body": "Nscale Pauses Anthropic Data Center Build: Reported Exit Clause Hinges on Financing Close",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Data"
+    ],
+    "src": {
+      "t": "Tech Times",
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWp4V3ZQS2dydDhFeVB1OF81RnV1YjN0eDBtUkVDSW82T0swMFpiU3ppeXRGclVLLUhnckJ4QjlQT3A1aFluNnd2c2xTbXA0d29GZS1IV1JNOWliZzhJN1U2M1hLNXp4LXR2NnV4NlJ3UmZjaGhWbkhhWW5MTVhoNjc3dzZlMmJaRWVob3lRQVZvY0owVGJZQXhvSFdidV9GMEtWM0htd3JER1FXT1lha25CZ2VmNmJvU29udE9oUlpvcUNhU25oVGFxeE9MTFNtQjJBOENmYw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Data"
+    ]
+  },
+  {
+    "id": "u-20261211-can-rising-multi-die-chip-demand-boost-synopsys-ed",
+    "d": "2026-12-11",
+    "title": "Can Rising Multi-Die Chip Demand Boost Synopsys' EDA Business?",
+    "body": "Can Rising Multi-Die Chip Demand Boost Synopsys' EDA Business?",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Synopsys"
+    ],
+    "src": {
+      "t": "The Globe and Mail",
+      "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPLVpZVHF1RGs0NjY5eFBaUExOaGs5T0RUWXlSVklnMGtMR0tSbkVZTnI1d0ZGVmpKdGhiV0JhV3hRR3B1NGhyVWxiWmtyOTVBRHN0WmdtX3ptUThjMzFrdFNCSzNmXzVERHF4YU82WG5SRk1FSzlDbGVnMEJBLS1LSjBpS0ZHc1VldEQ4VHkzaUYtY1VRNHlBdGZwa1ROSjJKZ1FGR0t1V0VPWEp0dFZ6cDIzcGktM1lzLUxUVkJ1amZ4U3BLWXVmb3haYms5LU5Nby1LaWMzTHNmZWFZVHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Synopsys"
+    ]
+  },
+  {
+    "id": "u-20261211-anthropic-shares-slip-as-nscale-pauses-45-billion-",
+    "d": "2026-12-11",
+    "title": "Anthropic Shares Slip as Nscale Pauses $45 Billion Data Center Build and Lockup Looms",
+    "body": "Anthropic Shares Slip as Nscale Pauses $45 Billion Data Center Build and Lockup Looms",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJalpGNjl4Z3BuM0FfdDRqQUR1RzB5NTNPZ0dHYkZmSkUzcWZHblJ0T2wxZGRzcWpuUjFNb3c3X1FvODA3Sk0taVV0eVMtSDFpakdhZ1luRnpPZmZtOFJscUxVcDFKdW0yczFBT3JUU0NRNnV4ZGc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-dell-shares-drop-7-over-nscale-exposure-as-ai-data",
+    "d": "2026-12-11",
+    "title": "Dell shares drop 7% over Nscale exposure as AI data center build pauses",
+    "body": "Dell shares drop 7% over Nscale exposure as AI data center build pauses",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Dell",
+      "Nscale"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5DNFMtZ0F1RkRyTDVvMmNYcktkY2FRSDRvYnBSSGVpVW9TMjdqaUh2Z0VGZkE3OE0tQWI3MUg4ck0ycWNJQTBFaXdISUl4LVF0Ukdzd2M0MUNMN2hYYVNGVEJkc1hNWVA4alRyNERjQzQyVGpIYVlsUEtR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Dell",
+      "Nscale"
+    ]
+  },
+  {
+    "id": "u-20261211-amd-stocks-fall-6-94-as-a-paused-45-billion-ai-cam",
+    "d": "2026-12-11",
+    "title": "AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand",
+    "body": "AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "AMD"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkJha0JuY3U5N1dBX1pVUzZfYWRIcDhRcUJFRDZPR1dLMlJSVVJONlJwMEVmM3dqMl9ZaEc5UjJGaXluY0tadTd3ck1rWGZSUlBmcmVOS3JBaFlZZ2psWm1hc2pOLXU5c2RnSGx2ZTg4WkVWbTBZbzg5dm1IMEs1NnctVC1ybWJDb3JCeFA5ZDZ6THhrU2Vkclp4a0toa3g4bDZwbkpqZE53eGdwUi02QkQtcEdnZjNzMkJRbGhUVnpLZHV5dXdyTlhR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "AMD"
+    ]
+  },
+  {
+    "id": "u-20261211-tsmc-november-revenue-surges-63-5-to-17bn-as-ai-ch",
+    "d": "2026-12-11",
+    "title": "TSMC November Revenue Surges 63.5% to $17bn as AI Chip Demand Fuels Growth",
+    "body": "TSMC November Revenue Surges 63.5% to $17bn as AI Chip Demand Fuels Growth",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "Tekedia",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOEdfYzNFVXV5alJXVVp1RDZxYWpxZmxJUGUwOGhlUnJaQ0M2VXZpSVNmdGpFQXFhbXRSOG5KbTFaZEhmT19zYXlnSG9sUklTcjQwU3ozOUhTWng5Wk9CM0J5UUxzZGtXVjlULWdkWG5YcTBhT3hXX05EV0VOUnU1dVNCT1NINERldW95SmxBMm1pMENXTi1BZGtfVHNtZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "TSMC"
+    ]
+  },
+  {
+    "id": "u-20261211-digital-realty-trust-nyse-dlr-breaks-ground-on-a-m",
+    "d": "2026-12-11",
+    "title": "Digital Realty Trust (NYSE:DLR) Breaks Ground On A Massive New Data Center Build",
+    "body": "Digital Realty Trust (NYSE:DLR) Breaks Ground On A Massive New Data Center Build",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Kalkine Media",
+      "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVFVrdE1mZmd6eHNFZ2FNcWU3WTRGRGxYQ2stRVdnUkVNa2o2VXNnWkxIT18tQXpzZlRlTjBQdC14RGdOTUZfNGdScVVaT0JlTTBJX0p0N2RzZTI2LV9kVG42QjhreUMzRGxrVF9ZYm4za0M0MjFwMnBLNDNGeWNLc0NYaFpfakpmTldjNUFVMHFRd3pXc3M5SEdRZ3VlUUdLZVpKS2NhUXNWdnNjYTV6cW1naUhNeUwtTGlSRk4zQlRlUV9Pb3E5VXpFY0Y1b18xcXFwVTZIcEpFc1U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261211-tsmc-just-sent-a-loud-message-about-ai-chip-demand",
+    "d": "2026-12-11",
+    "title": "TSMC just sent a loud message about AI chip demand",
+    "body": "TSMC just sent a loud message about AI chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "TheStreet",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUZ6WnhZT1hFWkR6N0pMTThQUERlaEk5WWFDWkV1WUozM0pOTGM4dnhKb0loYm5McFhrMWlIVlZrOERTX2p4OXNEQzJBMmFVOUlrU0xuUGFydW5YVEtxUzFUYUNSeXFEc2pxZEF1MDFRLWZlTXA1dXk1clF2aDhROUpzeXpCLVh4NktDeHBmcXc0eFYxaGFZTg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "TSMC"
+    ]
+  },
+  {
+    "id": "u-20261211-nscale-pauses-monarch-ai-data-center-build-as-crwv",
+    "d": "2026-12-11",
+    "title": "Nscale Pauses Monarch AI Data Center Build as CRWV, IREN, NBIS Slide",
+    "body": "Nscale Pauses Monarch AI Data Center Build as CRWV, IREN, NBIS Slide",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Data Center"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWjNFb3U3dHZVdkhJdjVwQmJUb0ZMYktySVB4N3BHN3ZRS2NVQ3Y4ZVRSZzA2c245SUJndDFqZGotT0xfVjJvTW5MS3B2QzRqSFhjZGx0QWVMSThHRUV2N3ZhbVhIbkVfOHlvRUQxbXVSVXpCUlJWU0tLSXpfWUEtTXk3M2V0clNWMTNWV0c1bURrU0xDMHUyT1VZUGJTeTFBVkZqemZOUkU?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Data Center"
+    ]
+  },
+  {
+    "id": "u-20261211-sk-group-sees-ai-agents-humanoid-robots-fueling-ch",
+    "d": "2026-12-11",
+    "title": "SK Group sees AI agents, humanoid robots fueling chip demand",
+    "body": "SK Group sees AI agents, humanoid robots fueling chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "SK Group"
+    ],
+    "src": {
+      "t": "The News International",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbTI4QkRyMWtfcTRWc1k5dVZENEh5U1UzWVR6VjlIZHo3bnRRb3pvZnlzTF9QRGFNNkVhZTh4XzdXM2RDSXp4NXlDRW5HbERjeFNhemdpcGtuM0ZNTUtoQXdVQ2lKYi02QmFiTkVmNncyVzAyV0U0M1BtN051RG1tSGw5UHV4Q2ZOVEVjMVFkMjV5MHNlSTFSQ3N5Mjl5THRaUHFr0gGfAUFVX3lxTFB2M1ZnQlJUeFIyMHp2Q1Z2dFV4UFctbFNIcnUwQmxQcEkxWjRKc2hHemFDRnRIS0VlbjhpY1lHXzl4YTFfNm9xd015ZGlVOGZ5R0FiUXpiVk9lbzN0WnRydEp4ejdxa0wxbHBWU3ZnMzJXVFB3dXliblRnN0UtSDlFa2VBMFBpUmNyanBCR0Fpa29ydmdsbEZEWnAxa3cycw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "SK Group"
+    ]
+  },
+  {
+    "id": "u-20261211-tsm-sales-jump-64-in-november-as-ai-chip-demand-ho",
+    "d": "2026-12-11",
+    "title": "TSM Sales Jump 64% in November as AI Chip Demand Holds Firm",
+    "body": "TSM Sales Jump 64% in November as AI Chip Demand Holds Firm",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSM"
+    ],
+    "src": {
+      "t": "GuruFocus",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVThZeUYwMXB3cUt6S2tSWHI5S0lBMGlSR0FNU212RnFQbHZMWG5RZE5kUFZSbEx4MnVyRmo1QWIzZ0g4bWJveU9QVHB0d0Y5d0xDUjB1ZVI5STNRbG5MUTJvaG1BY21pQWtDOW5QMVB3bVVZa1pCMC1aWkdfRVRhMnNwcHlyendqUDMyYXNEVTFKVzFlRVh0cjNUblZ2dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "TSM"
+    ]
+  },
+  {
+    "id": "u-20261211-tsmc-reports-63-5-revenue-jump-for-november-as-ai-",
+    "d": "2026-12-11",
+    "title": "TSMC Reports 63.5% Revenue Jump for November as AI Chip Demand Outpaces Supply",
+    "body": "TSMC Reports 63.5% Revenue Jump for November as AI Chip Demand Outpaces Supply",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNmpQaGctdl80WWFEX0VfR2x5Ynl3RFVnai1GSU1HbkhCT3BRem42RVBiam8yd3pEWDVpRUpkbjNvSVc2TEY1c1BUbUt5cmlvLUg3c0FlS1N5MDQwcmR2RGR1cjVPenlyN2N3YVZ5NlBiV3c5ckJQQWdfRVFwRy1hbw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "TSMC"
+    ]
+  },
+  {
+    "id": "u-20261211-sk-group-chairman-says-ai-agents-and-robots-will-k",
+    "d": "2026-12-11",
+    "title": "SK Group Chairman Says AI Agents and Robots Will Keep Memory Chip Demand High",
+    "body": "SK Group Chairman Says AI Agents and Robots Will Keep Memory Chip Demand High",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "SK Group"
+    ],
+    "src": {
+      "t": "Wisevoter",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWWJQdFc3eG56ZVg1cHhsU09RdVlKM2NzaWpiTG10RnplcGk5b3pZcGlsVjE5dGhTU0NwZlBuT19IdGIxc0JiTlRSMWRmbjBQa25qcHliXzNZYmtWbGgwek4zUTVuYjdUblNuMEZ6aVljcmZ1SHZmOENTNTJsTzk3UnNTWDJsQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "SK Group"
+    ]
+  },
+  {
     "id": "u-20261210-amd-bets-on-chiplet-flexibility-as-ai-customers-se",
     "d": "2026-12-10",
     "title": "AMD bets on chiplet flexibility as AI customers seek custom silicon",
@@ -903,6 +1370,59 @@
     "auto": true,
     "orgs": [
       "Broadcom"
+    ]
+  },
+  {
+    "id": "u-20261210-applied-materials-nasdaq-amat-beats-qualcomm-nasda",
+    "d": "2026-12-10",
+    "title": "Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation",
+    "body": "Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials",
+      "Qualcomm"
+    ],
+    "src": {
+      "t": "Foreign Policy Journal",
+      "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd29iTkFHYmpzcXlmTnoxOHBNUm1WNGl3Y2duczMyX3JsN1VxTmdXY1dpZDVxMHU0RmRHUjZGZHFfdXEyWjBXVTB4ckFNV2s1RTJYcGpPWkowTmljcFkzdzBVTVNRQng0Tk1abExtYnllcV9sUmRhQXZXaDd0NENNU2Y4RGVncmxldnBLX0NGTGpoM3hlNER2bk1qdzNWYXMyQXNxUjREQ1JfajlmYVQtX2JaanpGbzBGcERtQThwSEFCa3IwVkdEZ0hqUEVyU1BLTUIwc1c1Ykd4bEl4bno0dklpQms4T19KV2dNN3ItRjVpSDVReVNv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials"
+    ]
+  },
+  {
+    "id": "u-20261210-nscale-cancels-anyscale-acquisition-halts-data-cen",
+    "d": "2026-12-10",
+    "title": "Nscale cancels Anyscale acquisition, halts data center build as Nvidia credit guarantee stalls",
+    "body": "Nscale cancels Anyscale acquisition, halts data center build as Nvidia credit guarantee stalls",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Nscale",
+      "Anyscale"
+    ],
+    "src": {
+      "t": "digitimes",
+      "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa2s5emktc3d2SlZ4WnVyRFo0Y3BPSElHTUk4OE50VW1pRi1weWQ0cjNoUGprVXUxejF2c0RUZFlzWWZFZzRZQ3c1TDl5M1h4MW4wVnRxSjdQNVZfMmtLRG13aXdsWGNKMjIycTN3c3RhRldqUzN2aXZTQ25Wa1R6Vm0tdW42TUNTOTdIOU13NThvU1NqT0lIRA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-12T03:56:39.849Z",
+    "auto": true,
+    "orgs": [
+      "Nscale",
+      "Anyscale",
+      "Nvidia"
     ]
   },
   {
