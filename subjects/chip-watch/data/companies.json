@@ -13,7 +13,7 @@
     "aliases": [
       "Taiwan Semiconductor Manufacturing Company"
     ],
-    "latest": "2026-12-10: Applied Materials Is Down 56% From Its June High. TSMC’s CEO Says He’s Short of Tools. Time to Buy?"
+    "latest": "2026-12-11: TSMC November Revenue Surges 63.5% to $17bn as AI Chip Demand Fuels Growth"
   },
   {
     "id": "asml",
@@ -43,7 +43,7 @@
     "aliases": [
       "Intel Corporation"
     ],
-    "latest": "2026-12-10: Intel, Applied Materials, Entegris, and Axcelis Technologies stocks trade down, what you need to know"
+    "latest": "2026-12-11: Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing"
   },
   {
     "id": "nvidia",
@@ -148,7 +148,7 @@
     "aliases": [
       "Applied Materials Inc."
     ],
-    "latest": "2026-12-10: Applied Materials Tumbles 8% as a Broad Tech Selloff Deepens, Leaving the Chip Equipment Maker Down 19% in a Month"
+    "latest": "2026-12-11: Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month"
   },
   {
     "id": "kla",
@@ -193,7 +193,7 @@
     "aliases": [
       "Qualcomm Incorporated"
     ],
-    "latest": ""
+    "latest": "2026-12-10: Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation"
   },
   {
     "id": "cohere",
@@ -391,7 +391,7 @@
     "aliases": [
       "Advantage Advanced Micro Devices Inc."
     ],
-    "latest": "2026-12-10: AMD bets on chiplet flexibility as AI customers seek custom silicon"
+    "latest": "2026-12-11: AMD Stocks Fall 6.94% as a Paused $45 Billion AI Campus Hits Chip Demand"
   },
   {
     "id": "cadence-design-systems",
@@ -421,7 +421,7 @@
     "aliases": [
       "Synopsys Inc."
     ],
-    "latest": "2026-12-10: Synopsys Q4 FY 2026: Custom Silicon IP Lifts Backlog to $14 Billion"
+    "latest": "2026-12-11: Can Rising Multi-Die Chip Demand Boost Synopsys' EDA Business?"
   },
   {
     "id": "terafab",
@@ -522,7 +522,7 @@
     ],
     "about": "Amazon Web Services develops custom silicon such as Trainium and Graviton for cloud and AI workloads, expanding its custom silicon portfolio.",
     "aliases": [],
-    "latest": "2026-12-10: Neighbors Sue to Stop Amazon’s $10B Ohio Data Center Build",
+    "latest": "2026-12-11: Amazon says its custom silicon portfolio has su...",
     "addedAt": "2026-12-10T01:19:13.404Z"
   },
   {
@@ -535,5 +535,16 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-11T04:08:37.867Z"
+  },
+  {
+    "id": "sk-group",
+    "name": "SK Group",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [],
+    "about": "SK Group, through its subsidiary SK Hynix, is a leading memory chip manufacturer driving demand for AI and robotics.",
+    "aliases": [],
+    "latest": "2026-12-11: SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+    "addedAt": "2026-12-12T03:57:48.257Z"
   }
 ]

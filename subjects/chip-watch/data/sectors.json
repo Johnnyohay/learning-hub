@@ -1,7 +1,7 @@
 [
   {
     "id": "advancedlithography",
-    "heat": 3,
+    "heat": 1,
     "state": "Tesla's Terafab is pushing for 100 ASML EUV machines between 2027 and 2030, a plan valued at roughly $40 billion. ASML has labeled this demand 'too ambitious,' indicating the current supply chain cannot meet such a volume without significant delays or capacity constraints.",
     "money": "ASML remains the undisputed monopoly on EUV lithography, commanding premium prices that make a 100-machine order worth $40 billion. Tesla is betting on massive scale to drive down unit costs and secure its own manufacturing dominance, while traditional chipmakers struggle to match this capital intensity.",
     "watch": "The next critical bottleneck is ASML's ability to ramp production from its current pace to support hundreds of new machines within the 2027-2030 window. Any delay in delivering these tools will directly stall Terafab's advanced node expansion and limit global AI hardware scaling.",
@@ -10,14 +10,14 @@
   {
     "id": "chipdesignnpu",
     "heat": 5,
-    "state": "Custom silicon is now the dominant force in AI hardware, with AWS expanding its Trainium3SR and Graviton5 line and Amazon securing a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog.  Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2.  Huawei’s Ascend 960DT roadmap calls for 384 GB of memory and 38.4 TB/s bandwidth by Q1 2027, and Broadcom’s AI‑chip revenue jumped 221% as custom silicon erodes Nvidia’s share; meanwhile Nvidia’s H100 and B200 rental prices are spiking.",
-    "money": "Amazon, Synopsys, Intel, Marvell, and Broadcom are the clear winners, each reporting record deals or revenue growth.  Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
+    "state": "Custom silicon has become the dominant force in AI hardware. AWS is expanding its Trainium3SR and Graviton5 line and Amazon secured a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2. Huawei’s Ascend 960DT roadmap calls for 384 GB of memory and 38.4 TB/s bandwidth by Q1 2027, and Broadcom’s AI‑chip revenue jumped 221% as custom silicon erodes Nvidia’s share; meanwhile Nvidia’s H100 and B200 rental prices are spiking.",
+    "money": "Amazon, Synopsys, Intel, Marvell, and Broadcom are the clear winners, each reporting record deals or revenue growth. Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
     "watch": "The next bottleneck will be scaling memory bandwidth to meet the 38.4 TB/s target of Huawei’s Ascend 960DT, which will pressure suppliers to deliver higher‑bandwidth memory and more efficient chiplet integration for the next wave of custom silicon.",
-    "briefedAt": "2026-12-10T01:20:18.989Z"
+    "briefedAt": "2026-12-12T03:58:56.061Z"
   },
   {
     "id": "foundryeconomics",
-    "heat": 4
+    "heat": 1
   },
   {
     "id": "supplychainlogistics",
@@ -34,18 +34,18 @@
   {
     "id": "equipmentmaterials",
     "heat": 5,
-    "state": "Applied Materials posted a record $34.4 billion revenue year and a 50.4% gross margin, but its stock has fallen sharply this month—down 8% on Dec 10 and 19% over the past month, and 56% from its June peak. TSMC’s CEO reiterated that a shortage of tools from ASML, Lam Research and Applied Materials is capping wafer output. Lam Research shares are off about 6‑7% and Tokyo Electron down roughly 8%, while KLA Corp received an upgrade from New Street. Investors are still pricing a peak in equipment capex around 2027.",
-    "money": "Applied Materials is the clear winner in the equipment arena, holding the highest margin (50.4%) and expanding staff by 1,000 hires each quarter, while Lam Research and Tokyo Electron are losing ground with double‑digit share declines. KLA is gaining traction after analyst upgrades.",
+    "state": "Applied Materials posted a record $34.4 billion revenue and a 50.4% gross margin in Q4, but its shares are down 8% on Dec 10, 19% over the month, and 56% from the June peak. TSMC’s CEO said a shortage of tools from ASML, Lam Research and Applied Materials is capping wafer output. Lam Research shares fell 6‑7% and Tokyo Electron fell about 8%, while KLA Corp received an upgrade from New Street. Investors still price a peak in equipment capex around 2027.",
+    "money": "Applied Materials is the clear winner in the equipment arena, holding the highest margin and adding 1,000 hires each quarter. Lam Research and Tokyo Electron are losing ground with double‑digit share declines. KLA is gaining traction after analyst upgrades.",
     "watch": "The next bottleneck will be ASML’s ability to ship enough EUV lithography tools to keep TSMC’s fabs at full capacity.",
-    "briefedAt": "2026-12-11T04:08:41.358Z"
+    "briefedAt": "2026-12-12T03:58:10.963Z"
   },
   {
     "id": "aidemanddrivers",
     "heat": 5,
-    "state": "TSMC’s November revenue jumped 63.5% year‑on‑year to a record, driven by sustained AI chip demand. Broadcom’s Q4 revenue surged 97%, with shares rising on the back of AI‑chip sales. AMD reports that AI chip demand is still expected to grow 80%+ in 2027, but it is gated by supply constraints. Nscale has paused its West Virginia data‑center build, and Amazon’s $10 B Ohio data‑center project is facing a local lawsuit.",
-    "money": "Winners this quarter are TSMC and Broadcom, both posting record revenue and strong shares. AMD remains optimistic about future growth but is constrained by supply, while Amazon’s data‑center expansion faces legal hurdles. The broader AI chip market continues to reward companies that can scale production quickly.",
+    "state": "TSMC’s November revenue hit $17 bn, up 63.5% YoY, driven by AI chip demand. Broadcom’s Q4 revenue surged 97%, and its shares rose on AI‑chip sales. AMD shares fell 6.94% after the pause of a $45 bn Anthropic AI campus, and Nscale halted its Anthropic data‑center build. SK Group’s chairman said AI agents and humanoid robots will keep memory‑chip demand high.",
+    "money": "Winners this quarter are TSMC and Broadcom, both posting record revenue and strong share performance. AMD remains optimistic but is constrained by supply, while Nscale, Anthropic, Dell and Amazon’s Ohio project face legal or financing hurdles that dampen their upside.",
     "watch": "Supply will next be limited by a shortage of skilled trades and tightening environmental regulations in states like Indiana and West Virginia, which could delay rapid data‑center expansion. The shift of Chinese smuggling routes to Europe and U.S. manufacturing capacity constraints may also constrain supply.",
-    "briefedAt": "2026-12-11T04:08:37.927Z"
+    "briefedAt": "2026-12-12T03:57:37.558Z"
   },
   {
     "id": "competitivelandscape",
