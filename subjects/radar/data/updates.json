@@ -24,6 +24,66 @@
     ]
   },
   {
+    "id": "u-20261212-antibiotics-vol-15-pages-1270-antimicrobial-resist",
+    "d": "2026-12-12",
+    "title": "Antibiotics, Vol. 15, Pages 1270: Antimicrobial Resistance: Genetic Mechanisms, Evolutionary Convergence, and Emerging Strategies for Control",
+    "body": "Antimicrobial resistance (AMR) has emerged as a critical threat to global public health. Genetic mutations and horizontal gene transfer (HGT) represent distinct mechanisms contributing to the emergence and dissemination of resistance in bacterial populations.",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1270",
+      "q": "research"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261212-lo-hk-s-new-drug-approval-system-to-ensure-faster-",
+    "d": "2026-12-12",
+    "title": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
+    "body": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
+    "why": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+    "sectors": [
+      "approvals"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "chinadailyhk",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261212-no-drug-shortage",
+    "d": "2026-12-12",
+    "title": "NO DRUG SHORTAGE",
+    "body": "NO DRUG SHORTAGE",
+    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+    "sectors": [
+      "shortages"
+    ],
+    "type": "Shortage",
+    "companies": [],
+    "src": {
+      "t": "Trinidad Express Newspapers",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSExRNHU5WVV4dm5Lak9uLXBGRGN2NGFSODR2NnBXSnh2Vi1tTmptN0JrTGlJby1ITC01UXRtOURTd0M3ZkVUSWVKcUZEc1hFRHlDQXQwYkhBZ01JeXdvTVNYVElMVjduU2NuUC1ueXlhVVNOYzlxMlpWWEZOTkpMTEtGT3E4Tlk1dF96OGtpMENxaW5NZU1INlVvdkNTbE53YkFlUkpWT2rSAa4BQVVfeXFMUE9KZXpKM0xSSUNIaDhiczZtZThsM0YxN3NxdENveWNTRElKS09LX0FvOGlVR1RYaExoNm5MZ2ZjVmlqZDlDaHg0aWRaaUdlQkNXcFRyaU1paEg0aGhQLWpRbkkxQ0ZmcEQ3OVdCQmhWcnY0N3BRUzhaUmtBWlpRSjBKVzBBbENNbDFSbWZJb3QwbjZib1JWckczNnVMUW9nc0ZocTBVYjVUbTk1a1F3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261211-antibiotics-vol-15-pages-1268-antimicrobial-resist",
     "d": "2026-12-11",
     "title": "Antibiotics, Vol. 15, Pages 1268: Antimicrobial Resistance Awareness and Self-Reported Antibiotic Prescribing Among Italian General Practitioners: A Nationwide Cross-Sectional Survey",
@@ -184,6 +244,106 @@
       "q": "news"
     },
     "addedAt": "2026-12-11T04:07:48.334Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-africa-s-antimicrobial-resistance-stumbles-on-fund",
+    "d": "2026-12-10",
+    "title": "Africa’s Antimicrobial Resistance Stumbles on Funding, Lab Gaps",
+    "body": "Africa’s Antimicrobial Resistance Stumbles on Funding, Lab Gaps",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Per Second News",
+      "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSXhlcHUwd3drSVFyWlkyVmZhekxsb0dtdGNyWjNwU3gtak5jdzczTHFzVTBEZTJ3WUlHRmFIZTRLc1BTRW5VazZMQW90YXk5ZVlMZFBhZjN3UDdKUzVFWnlkSkRwclJyRUFrcUJCNDhBZzRRTkRSd3pWWDZUdlpvSXBJUEpZTkc0MkpPRm1rN3VYOVp2UXlXTE82dTVGN0pM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-uk-launches-fresh-3m-project-in-abuja-to-tackle-an",
+    "d": "2026-12-10",
+    "title": "UK launches fresh £3m project in Abuja to tackle antimicrobial resistance",
+    "body": "UK launches fresh £3m project in Abuja to tackle antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Daily Trust",
+      "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnZ0eU16alZMN3picDRGYlRHMVdsejA4Q3d6Q3dmOXVOWWV0YmpsOWdzdjYyYU1BX1RCalVIb1dVTTN1SE9jZzFIRVhQZXFBcEtpUGRKWkJPMlVKcjZuOGl6akcwRnM1OVdQSUhXM2Q3SXUxNGJWZy1oTGc4QkVqcU5peVRYWjRXY2tEUmlfeEtGVjBUM0lLLWpGQ3Q?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-uk-launches-new-3-million-project-to-tackle-antimi",
+    "d": "2026-12-10",
+    "title": "UK Launches New £3 Million Project to Tackle Antimicrobial Resistance in Nigeria",
+    "body": "UK Launches New £3 Million Project to Tackle Antimicrobial Resistance in Nigeria",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Nigeria Communications Week",
+      "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQekhLdTlfZTRqaDBhLThhcWVlWFk3MS1pNHpyWWU2ZEQwMWJub1VnUDFkakxDcXBDZjhIVkNuQTE1bWlQQ1Y2UWVMb2hJaEVFaFdQbHFPRHlIa0xYejNwUVJLd3d0UFY3RXlpTVN4NE1WblVNVC02a3dJZ3YtN0l0OFlOc01vdnhnckJOd29JMjZ4R0JRaDk4Z2Nha1hmODFTR1dNb3hXUzFUbHBSc0l5aTczRUJjV1FLbTNWRkVFckpXWVpURm5TOE5hbw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-oman-participates-in-international-meeting-on-anti",
+    "d": "2026-12-10",
+    "title": "Oman Participates in International Meeting on Antimicrobial Resistance",
+    "body": "Oman Participates in International Meeting on Antimicrobial Resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "وكالة الأنباء العمانية (العمانية)",
+      "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE42c2FJb3BtLWpCMG5TTUJMRjQ3anNGQWVDSzFYX2dRTkVBenZQcHVNQmZsS0tzUVFRMlptdkk3VkI2YnVmcjNRTW5ONDRPdW1TMy1XTUFFbVZrUkU5?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261210-uk-commits-3m-to-strengthen-global-fight-against-a",
+    "d": "2026-12-10",
+    "title": "UK commits £3m to strengthen global fight against antimicrobial resistance",
+    "body": "UK commits £3m to strengthen global fight against antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Tribune Online",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaFViQ1dPbFpxVTRlbTJLT2dHUmRYblBOY2g3QnNjUVB4MFdtZ3RCcExfT2VFY3h4b1p4SzJDcTZ5dnp0Sl9iU1FLa2tjOWhRVHlWVC1uWDF2aWtjUDVKNXF1djJtc3A5UGh4MU56RE55WVdKeE1leUZUVTVxTDJ5UHdfdDVOaXplUGN6c2ZtLXhxMlJsV0pmZlhaZUhOWGp3T3JUNUFHQU5HZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:26.665Z",
     "auto": true,
     "orgs": []
   },
