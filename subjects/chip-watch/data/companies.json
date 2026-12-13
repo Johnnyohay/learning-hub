@@ -13,7 +13,7 @@
     "aliases": [
       "Taiwan Semiconductor Manufacturing Company"
     ],
-    "latest": "2026-12-11: TSMC November Revenue Surges 63.5% to $17bn as AI Chip Demand Fuels Growth"
+    "latest": "2026-12-12: TSMC Shares Face Selloff Despite Strong AI Chip Demand"
   },
   {
     "id": "asml",
@@ -480,7 +480,7 @@
     ],
     "about": "A prominent semiconductor company seeing AI chip demand drive its Q4 earnings expectations and sector upgrade status.",
     "aliases": [],
-    "latest": "2026-12-10: Broadcom Raises AI Bar Again as Custom Chip Demand Outruns Supply",
+    "latest": "2026-12-12: Broadcom (AVGO) Shares Soar 8.72% on Earnings and AI Chip Demand",
     "addedAt": "2026-12-07T16:38:00.175Z"
   },
   {
@@ -544,7 +544,18 @@
     "sectors": [],
     "about": "SK Group, through its subsidiary SK Hynix, is a leading memory chip manufacturer driving demand for AI and robotics.",
     "aliases": [],
-    "latest": "2026-12-11: SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+    "latest": "2026-12-12: SK Group sees strong memory chip demand",
     "addedAt": "2026-12-12T03:57:48.257Z"
+  },
+  {
+    "id": "kla-corp",
+    "name": "KLA Corp",
+    "kind": "equipment",
+    "type": "Equipment Vendor",
+    "sectors": [],
+    "about": "Semiconductor equipment and services provider for lithography and inspection",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-13T02:34:27.665Z"
   }
 ]
