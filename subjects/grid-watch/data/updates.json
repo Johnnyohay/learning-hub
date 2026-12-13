@@ -24,6 +24,36 @@
     ]
   },
   {
+    "id": "u-20261212-first-trust-nasdaq-clean-edge-smart-grid-infrastru",
+    "d": "2026-12-12",
+    "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
+    "body": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
+    "why": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+    "sectors": [
+      "gridmodernization"
+    ],
+    "type": "News",
+    "companies": [
+      "First Trust",
+      "Clean Edge Smart",
+      "Fund",
+      "Edge Smart Grid"
+    ],
+    "src": {
+      "t": "MarketBeat",
+      "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSWNHQlFuakg4M1BMTy1TR05YZDhYOURXVS1Jb0FackR3RDRobjRJUHZaODVBQ0xBRGc5NGpjWFA3bnRoYjgyZG4yZnl6eW5HaGtsVDF4NlJBQ3JKVkRUQjZmZldta1BHR095NDVzZUV6WnJ4b1doSEZHcW9BM3pJc3Z6bVY5dk0wNkUxVzIweXItU1RvdjZtTjZLNG8zSzBPUVdad180TGtBME1RbHlpZzRrSWptVl9GSVQ5ZWM4MmFiV3ZUYnAzQm83bldIbU1VbXVIT0Q3dnJvamJ3Z1lET2dsbUc4SlRfeW1lalduOUdXQ05FYWNQRVpiVmVBX1lacUE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:30.483Z",
+    "auto": true,
+    "orgs": [
+      "First Trust",
+      "Clean Edge Smart",
+      "Fund",
+      "Edge Smart Grid"
+    ]
+  },
+  {
     "id": "u-20261211-france-battery-storage-market-advances-on-ancillar",
     "d": "2026-12-11",
     "title": "France Battery Storage Market Advances on Ancillary Services and Flexibility Demand - News and Statistics",
@@ -49,6 +79,32 @@
       "Battery Storage Market",
       "News",
       "Statistics"
+    ]
+  },
+  {
+    "id": "u-20261211-xtrackers-electrification-technologies-smart-grid-",
+    "d": "2026-12-11",
+    "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "body": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
+    "why": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+    "sectors": [
+      "gridmodernization"
+    ],
+    "type": "News",
+    "companies": [
+      "Electrification Technologies",
+      "Grid"
+    ],
+    "src": {
+      "t": "Yahoo! Finance Canada",
+      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veFRaNDh0alVjQXo4d1BYdkNuOWhXR0RZLU1tcU1DX2wwTV9xY2FqZUFVb2NpbGF3dmVnUU5hSXFpSnZxRkg2NktKZ3ozNXh1dXpUZWNhZVNxcHgzR3VXb1hoQjVwc2lBaXc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-13T02:33:30.483Z",
+    "auto": true,
+    "orgs": [
+      "Electrification Technologies",
+      "Grid"
     ]
   },
   {
