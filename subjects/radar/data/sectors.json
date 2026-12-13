@@ -1,15 +1,19 @@
 [
   {
     "id": "approvals",
-    "heat": 4
+    "heat": 5,
+    "state": "Hong Kong has introduced a new drug approval system aimed at speeding up and reducing the cost of bringing medicines to market. The system, overseen by the Department of Health, is expected to cut approval times and lower costs, though specific figures were not disclosed. The article also highlights concerns about the welfare costs of mandatory FDA approval in the United States, noting that it can delay drug availability and increase costs, but no concrete numbers were provided.",
+    "money": "Key numbers: No specific cost savings or financial figures were reported for Hong Kong’s new system, and the U.S. article did not provide exact monetary estimates for the welfare costs of mandatory FDA approval.",
+    "watch": "Watch for the official rollout schedule of Hong Kong’s new approval framework and any forthcoming data on its impact on approval times and costs. In the U.S., monitor policy debates and potential reforms to the FDA approval process that could alter the welfare cost narrative.",
+    "briefedAt": "2026-12-13T02:34:10.084Z"
   },
   {
     "id": "shortages",
     "heat": 5,
-    "state": "Diazepam injection and aspirin suppositories are both experiencing shortages, as reported by ASHP. Patients are rationing pain relief amid the diazepam shortage, while pharmacists are seeking alternatives. In Edo State, a malaria drug shortage is affecting rural areas.",
-    "money": "No monetary figures were reported in the stories. The reports did not disclose specific cost or pricing data.",
-    "watch": "Monitor updates from ASHP and local health authorities for resolution of the diazepam and aspirin shortages. Watch for supply chain interventions and new supply announcements in Edo State regarding the malaria drug shortage.",
-    "briefedAt": "2026-12-09T00:25:15.008Z"
+    "state": "Diazepam injection and aspirin suppository shortages persist, with patients rationing pain relief as reported by ASHP. A malaria drug shortage continues to affect rural areas in Edo State, per AIT LIVE. A Pharma in Focus report indicates a drug shortage has been extended another six months, while Pharmacy Times notes pharmacists are strengthening preparedness and offering alternatives. Trinidad Express reports no drug shortage for a different product, but that does not resolve the current shortages.",
+    "money": "No monetary figures reported in the stories.",
+    "watch": "Monitor supply chain interventions, new supply announcements, and pharmacists’ alternative recommendations for diazepam, aspirin, and other injectable generics.",
+    "briefedAt": "2026-12-13T02:34:10.268Z"
   },
   {
     "id": "safetyrecalls",
@@ -38,10 +42,10 @@
   {
     "id": "antimicrobialresistance",
     "heat": 5,
-    "state": "Antimicrobial resistance remains a global threat, with more than 1 million deaths annually. In 2026, 76 countries have adopted the Abuja Compact, but only 75 have registered for the upcoming global summit and less than half of all countries attended the last meeting. In India, an AIIMS doctor reports rising resistance in newborns, while a nationwide Italian GP survey shows high self‑reported antibiotic prescribing. WHO and Nigeria are conducting a national AMR survey and Tinubu has directed annual reporting on AMR.",
-    "money": "Key numbers: over 1 million deaths per year; 1.4 % laboratory testing capacity in 14 African countries; 76 countries adopted the Abuja Compact; UK £3 million project; Gothenburg SEK 36 million research investment.",
-    "watch": "Watch for the results of Nigeria’s national AMR survey, the outcomes of the UK £3 million project, the uptake of the new WOAH aquaculture guidelines, and the impact of the Italian GP prescribing survey.",
-    "briefedAt": "2026-12-12T03:57:21.435Z"
+    "state": "AIIMS doctors report rising antimicrobial resistance in newborns, with new data highlighting increased treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring continued misuse in primary care. Nigeria’s 75‑country registration for the upcoming AMR summit follows a report that less than half of all countries attended the last meeting, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project to tackle AMR in Nigeria, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
+    "money": "Over 1 million deaths per year from AMR; 1.4 % laboratory testing capacity in 14 African countries; 76 countries adopted the Abuja Compact; UK £3 million project; Gothenburg SEK 36 million research investment.",
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project in Nigeria, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy.",
+    "briefedAt": "2026-12-13T02:34:09.499Z"
   },
   {
     "id": "markettrends",
