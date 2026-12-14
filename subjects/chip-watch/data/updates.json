@@ -1,5 +1,49 @@
 [
   {
+    "id": "u-20261214-ict-exports-log-record-high-growth-in-nov-on-chip-",
+    "d": "2026-12-14",
+    "title": "ICT exports log record-high growth in Nov. on chip demand",
+    "body": "ICT exports log record-high growth in Nov. on chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "ICT"
+    ],
+    "src": {
+      "t": "Yonhap News Agency",
+      "u": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CYkNhZjVGRGVOdzM4UW8zRWdHT3NUYjN1Vld4VFhCM0RMRkl3MGJsaUhxSDVZcWtZenZ6QnpKZG1jTncxZ1pXd3VFZUlkd2k2allWbjQ2UHo4dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:20:09.281Z",
+    "auto": true,
+    "orgs": [
+      "ICT"
+    ]
+  },
+  {
+    "id": "u-20261213-ai-chip-demand-drives-record-computer-price-increa",
+    "d": "2026-12-13",
+    "title": "AI chip demand drives record computer price increases",
+    "body": "AI chip demand drives record computer price increases",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Traders Union",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYUQ2SnUyREtXdHZhS3NNWjlaUElJSDJ4QWdzcWVFeF9PeU9EdVZFYnF2OVVkMjZsZUJoQkQ2VG40QUlSa1ZLQjU1VWxDcWlmNGdGMGFtekhZQ0ZvdkVYT1NtVHM2emJVX0dsWXV3cTRmcjB5Wl92MlZGcU4zaUpLdkFvTTJUMTZ6alg5N21SUnJwNFp6bnh3bDAzY1lwUQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-14T02:20:09.281Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261212-ai-chip-demand-keeps-world-goods-trade-strong-desp",
     "d": "2026-12-12",
     "title": "AI Chip Demand Keeps World Goods Trade Strong Despite West Asia Conflict: WTO",
