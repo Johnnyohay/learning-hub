@@ -110,6 +110,13 @@
     },
     {
      "kind": "story",
+     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+     "date": "2026-12-13",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcXBmbTd5TzdRanB2TWhsWFRYRFJHbDl4UlZ1Z2tQSVU5UXE3NV8tQlFUVVNYaVJjX2FRWHBLanVWd0pGaXcwZ1AzWEYxdjE1TVE?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
      "date": "2026-12-12",
      "source": "Vietnam.vn",
@@ -121,13 +128,6 @@
      "date": "2026-12-12",
      "source": "MarketBeat",
      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSWNHQlFuakg4M1BMTy1TR05YZDhYOURXVS1Jb0FackR3RDRobjRJUHZaODVBQ0xBRGc5NGpjWFA3bnRoYjgyZG4yZnl6eW5HaGtsVDF4NlJBQ3JKVkRUQjZmZldta1BHR095NDVzZUV6WnJ4b1doSEZHcW9BM3pJc3Z6bVY5dk0wNkUxVzIweXItU1RvdjZtTjZLNG8zSzBPUVdad180TGtBME1RbHlpZzRrSWptVl9GSVQ5ZWM4MmFiV3ZUYnAzQm83bldIbU1VbXVIT0Q3dnJvamJ3Z1lET2dsbUc4SlRfeW1lalduOUdXQ05FYWNQRVpiVmVBX1lacUE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST)",
-     "date": "2026-12-11",
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veFRaNDh0alVjQXo4d1BYdkNuOWhXR0RZLU1tcU1DX2wwTV9xY2FqZUFVb2NpbGF3dmVnUU5hSXFpSnZxRkg2NktKZ3ozNXh1dXpUZWNhZVNxcHgzR3VXb1hoQjVwc2lBaXc?oc=5"
     }
    ],
    "lesson": "Transmission congestion means the wires that move electricity cannot carry more power because they are at their limit. When this happens, the price of electricity rises and some power may be cut back. The definition comes from the learner’s site [Transmission Congestion: When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.].\n\nLine loss is the energy that disappears as heat while electricity travels along a wire. The longer the distance, the more loss, and the higher the cost for a factory that draws power far from the source.\n\nGrid topology describes how generators, transmission lines, and substations are arranged. A simple “hub‑spoke” layout can create bottlenecks if many users connect to the same hub.\n\nN-1 reliability is a rule that the grid must stay stable even if any single component (a line or a transformer) fails. Planners keep extra capacity so that losing one element does not cause outages.\n\nThe interconnection queue is the line‑up of projects waiting to tie into the transmission system. A fab must wait its turn, and the waiting time adds uncertainty to cost planning.\n\nExample: A chip maker looks at a site near a major substation in Brazil. The region recently announced a BRL 84 million transmission upgrade to relieve congestion [ISA Energia Brasil stock: BRL 84 million transmission upgrade]. The fab would face high line loss if it built far from the upgrade, and it would have to join the interconnection queue. The company must check that the grid can meet N-1 reliability after the upgrade before committing to the location.",
@@ -352,6 +352,13 @@
     },
     {
      "kind": "story",
+     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
+     "date": "2026-12-13",
+     "source": "Yahoo! Finance Canada",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcXBmbTd5TzdRanB2TWhsWFRYRFJHbDl4UlZ1Z2tQSVU5UXE3NV8tQlFUVVNYaVJjX2FRWHBLanVWd0pGaXcwZ1AzWEYxdjE1TVE?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
      "date": "2026-12-12",
      "source": "Vietnam.vn",
@@ -370,13 +377,6 @@
      "date": "2026-12-11",
      "source": "Yahoo! Finance Canada",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1veFRaNDh0alVjQXo4d1BYdkNuOWhXR0RZLU1tcU1DX2wwTV9xY2FqZUFVb2NpbGF3dmVnUU5hSXFpSnZxRkg2NktKZ3ozNXh1dXpUZWNhZVNxcHgzR3VXb1hoQjVwc2lBaXc?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Xtrackers Electrification Technologies & Smart Grid UCITS ETF 1C (WIRE.ST) income statement",
-     "date": "2026-12-07",
-     "source": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE91ZHM4bjNHQTZDZmhIbmJRSGVpOVpnSVF5Vnc4ODNHdTE4S3cwa2NXNVcxdUFyRWw2cmtLMWNjRC1RWnlMTTh5ZlV0MjhqZDBUcU4xbzlkMUNuRWZENWpaa2pUVTM?oc=5"
     }
    ],
    "lesson": "A smart grid is an electricity network that uses digital sensors and two‑way communication to match supply with demand in real time. It can detect a fault, reroute power, and send alerts to operators. A microgrid is a smaller, self‑contained grid that can operate connected to the main grid or alone, called islanding, when the larger system fails. \n\nA synchrophasor is a high‑speed device that measures voltage and current waveforms across the network and timestamps them with GPS precision. This data lets control systems see frequency or phase shifts within milliseconds, enabling automated restoration—software that quickly isolates a fault and restores power to critical loads without human intervention. \n\nFor a semiconductor fab, which consumes very high electricity and relies on ultra‑pure gases and water [Semiconductor fabrication plant - Wikipedia], any outage can halt production and waste billions in lost wafers. By installing a microgrid with battery storage and on‑site renewable generation, the fab can island itself during a regional blackout. The synchrophasor network alerts the microgrid controller to a frequency dip, triggers automated restoration, and keeps the clean‑room climate and lithography tools running. \n\nSaudi Arabia’s Smart Grid 2026 project shows how large‑scale digital grids can coordinate many microgrids for resilience (Hitachi Energy). The growing market interest is reflected in ETFs focused on smart‑grid infrastructure (Yahoo Finance) and rising cybersecurity spending to protect these digital controls (openPR.com). Together, these tools turn a fragile power supply into a reliable backbone for continuous‑run manufacturing.",
