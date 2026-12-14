@@ -9,7 +9,7 @@
   },
   {
     "id": "chipdesignnpu",
-    "heat": 5,
+    "heat": 4,
     "state": "Custom silicon has become the dominant force in AI hardware. AWS is expanding its Trainium3SR and Graviton5 line and Amazon secured a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2. Huawei’s Ascend 960DT roadmap calls for 384 GB of memory and 38.4 TB/s bandwidth by Q1 2027, and Broadcom’s AI‑chip revenue jumped 221% as custom silicon erodes Nvidia’s share; meanwhile Nvidia’s H100 and B200 rental prices are spiking.",
     "money": "Amazon, Synopsys, Intel, Marvell, and Broadcom are the clear winners, each reporting record deals or revenue growth. Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
     "watch": "The next bottleneck will be scaling memory bandwidth to meet the 38.4 TB/s target of Huawei’s Ascend 960DT, which will pressure suppliers to deliver higher‑bandwidth memory and more efficient chiplet integration for the next wave of custom silicon.",

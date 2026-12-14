@@ -2,43 +2,47 @@
   "createdAt": "2026-12-07T16:19:29.631Z",
   "request": "### What do you want to follow and learn about?\n\nHow the semiconductor supply chain works, and who is winning in AI chips\n\n### Who is it for, and what do you want from it?\n\nI'm interviewing for strategy roles at chip companies and need to talk about it like an insider\n\n### What do you want to be able to do, and where are you starting from?\n\nI'm new to hardware; I want to explain how a fab makes money and what limits supply\n\n### A name for this subject\n\nChip Watch\n\n### Sources you already read or trust\n\n_No response_\n\n### YouTube channels you like\n\nAsianometry",
   "collectedAt": "2026-12-14T02:20:09.281Z",
-  "headline": "TSMC's C.C. Wei forces a hard pivot from customers to equipment makers, exposing that the AI boom is now bottlenecked by lithography capacity rather than silicon wafers.",
+  "headline": "AI chip demand outpaces supply, sending prices soaring and straining fab capacity worldwide",
   "forces": [
     {
-      "t": "foundryeconomics",
-      "b": "C.C. Wei explicitly told customers to stop squeezing margins and instead demand more capital for ASML, Lam Research, and Applied Materials, noting that tool shortages are the root cause of maxed-out wafer supply.",
+      "t": "AI Chip Demand Surge",
+      "b": "AI‑driven workloads pushed computer prices to record highs in November, while TSMC’s November revenue jumped 63.5% to $17 bn and sales rose about 64% on the back of AI orders. SK Group also reported robust memory‑chip demand fueled by AI agents and humanoid robots, underscoring the breadth of the surge.",
       "s": [
+        "aidemanddrivers",
         "foundryeconomics",
-        "supplychainlogistics"
+        "competitivelandscape"
       ]
     },
     {
-      "t": "advancedlithography",
-      "b": "The industry is shifting from a customer-driven capex race to an equipment-constrained reality, with Tesla reportedly ordering 100 ASML EUV machines and Musk's Terafab deemed \"too ambitious\" by ASML.",
+      "t": "Supply Bottlenecks and Tool Shortages",
+      "b": "TSMC’s CEO warned the fab is \"short of tools\" as AI demand spikes, and AMD flagged that growth is \"gated by supply\" even as it projects 80%+ AI‑chip expansion in 2027. Applied Materials shares swung wildly—up 4% after earnings but down 56% from its June high—reflecting equipment makers’ strain to keep pace with fab orders.",
       "s": [
-        "advancedlithography",
-        "equipmentmaterials"
+        "equipmentmaterials",
+        "supplychainlogistics",
+        "foundryeconomics"
       ]
     },
     {
-      "t": "aidemanddrivers",
-      "b": "Despite OpenAI revenue shortfalls causing sector-wide sell-offs in Nvidia and AMD, Micron revenue soared 379% and Taiwan's Southern Science Park set record revenues due to surging AI chip demand.",
+      "t": "Custom Silicon & Chiplet Momentum",
+      "b": "AMD is betting on chiplet flexibility to meet AI customers’ custom silicon needs, while Synopsys lifted its custom‑silicon IP backlog to $14 bn, and Amazon highlighted a growing portfolio of proprietary chips. VW’s addition of custom silicon to its tech stack illustrates how OEMs are joining the race for differentiated AI compute.",
       "s": [
+        "chipdesignnpu",
         "aidemanddrivers",
         "competitivelandscape"
       ]
     },
     {
-      "t": "supplychainlogistics",
-      "b": "Nvidia parts are being shipped to Russia through over 300 middlemen who sit outside US/EU sanctions lists, while the industry simultaneously faces a skilled trades shortage for data center build-outs.",
+      "t": "Data‑Center Build Uncertainty",
+      "b": "Nscale’s pause of a $45 bn AI data‑center project triggered share drops at Dell and AMD, and highlighted financing risks for large‑scale builds. Meanwhile, Equinix stock is positioned as a linchpin for U.S. AI data‑center expansion, even as local opposition stalls Amazon’s $10 bn Ohio project.",
       "s": [
         "supplychainlogistics",
-        "geopoliticsexportcontrol"
+        "aidemanddrivers",
+        "competitivelandscape"
       ]
     }
   ],
-  "pictureAt": "2026-12-07T16:32:25.927Z",
-  "ideasAt": "2026-12-07T16:40:53.164Z",
-  "glossaryAt": "2026-12-07T16:43:38.501Z",
-  "curatedAt": "2026-12-13T02:35:13.260Z"
+  "pictureAt": "2026-12-14T02:20:47.961Z",
+  "ideasAt": "2026-12-14T02:20:46.984Z",
+  "glossaryAt": "2026-12-14T02:21:04.580Z",
+  "curatedAt": "2026-12-14T02:21:04.638Z"
 }
