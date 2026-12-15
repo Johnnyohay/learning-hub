@@ -226,5 +226,16 @@
       "JNJ"
     ],
     "latest": ""
+  },
+  {
+    "id": "tinubu",
+    "name": "Tinubu",
+    "kind": "regulator",
+    "type": "Regulator",
+    "sectors": [],
+    "about": "Tinubu orders annual report on antimicrobial resistance, seeks stronger global action.",
+    "aliases": [],
+    "latest": "2026-12-08: Tinubu orders annual report on antimicrobial resistance, seeks stronger global action",
+    "addedAt": "2026-12-15T08:16:49.919Z"
   }
 ]

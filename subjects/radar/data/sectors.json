@@ -17,11 +17,11 @@
   },
   {
     "id": "safetyrecalls",
-    "heat": 4
+    "heat": 1
   },
   {
     "id": "pricingpolicy",
-    "heat": 4
+    "heat": 1
   },
   {
     "id": "clinicalevidence",
@@ -41,14 +41,14 @@
   },
   {
     "id": "antimicrobialresistance",
-    "heat": 5,
-    "state": "AIIMS doctors report rising antimicrobial resistance in newborns, with new data highlighting increased treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring continued misuse in primary care. Nigeria’s 75‑country registration for the upcoming AMR summit follows a report that less than half of all countries attended the last meeting, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project to tackle AMR in Nigeria, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
-    "money": "Over 1 million deaths per year from AMR; 1.4 % laboratory testing capacity in 14 African countries; 76 countries adopted the Abuja Compact; UK £3 million project; Gothenburg SEK 36 million research investment.",
-    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project in Nigeria, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy.",
-    "briefedAt": "2026-12-13T02:34:09.499Z"
+    "heat": 4,
+    "state": "AIIMS doctors report rising antimicrobial resistance in newborns, with treatment failures increasing in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring misuse in primary care. Nigeria has 75 countries registered for the upcoming AMR summit, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project to tackle AMR in Nigeria, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
+    "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Nigeria; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths per year attributed to AMR; SEK 36 million research investment in Gothenburg.",
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy.",
+    "briefedAt": "2026-12-15T08:16:49.973Z"
   },
   {
     "id": "markettrends",
-    "heat": 4
+    "heat": 1
   }
 ]
