@@ -9,7 +9,11 @@
   },
   {
     "id": "transmission",
-    "heat": 4
+    "heat": 5,
+    "state": "The North of Kincardine transmission upgrade is moving forward, as reported by the Alloa Advertiser. In Kumasi, the transmission upgrade has been completed and full power restoration is expected this week, according to Modern Ghana and Ghanaian Times. ISA Energia Brasil has announced a BRL 84 million investment in a transmission upgrade, highlighted by ad‑hoc‑news.de.",
+    "money": "Key Financials: ISA Energia Brasil’s transmission upgrade is budgeted at BRL 84 million. No other financial figures were disclosed in the recent reports.",
+    "watch": "What to Watch: Monitor the completion of power restoration in Kumasi and the progress of the Kincardine upgrade. Also track any further investment announcements from ISA Energia Brasil.",
+    "briefedAt": "2026-12-15T08:16:51.706Z"
   },
   {
     "id": "storage",
