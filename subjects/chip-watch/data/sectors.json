@@ -1,11 +1,11 @@
 [
   {
     "id": "advancedlithography",
-    "heat": 1,
-    "state": "Tesla's Terafab is pushing for 100 ASML EUV machines between 2027 and 2030, a plan valued at roughly $40 billion. ASML has labeled this demand 'too ambitious,' indicating the current supply chain cannot meet such a volume without significant delays or capacity constraints.",
-    "money": "ASML remains the undisputed monopoly on EUV lithography, commanding premium prices that make a 100-machine order worth $40 billion. Tesla is betting on massive scale to drive down unit costs and secure its own manufacturing dominance, while traditional chipmakers struggle to match this capital intensity.",
-    "watch": "The next critical bottleneck is ASML's ability to ramp production from its current pace to support hundreds of new machines within the 2027-2030 window. Any delay in delivering these tools will directly stall Terafab's advanced node expansion and limit global AI hardware scaling.",
-    "briefedAt": "2026-12-07T16:28:29.042Z"
+    "heat": 3,
+    "state": "Tesla’s Terafab has reportedly ordered 100 ASML EUV machines worth $40 billion, slated for 2027‑2030. ASML, the sole EUV supplier, has called the order “too ambitious” and warned that its current production pace cannot meet such volume without delays. The supply chain hinges on TRUMPF’s laser technology, which is critical to ASML’s EUV tool build. Any slowdown in delivering these machines will stall Terafab’s advanced node rollout and limit global AI hardware scaling.",
+    "money": "ASML dominates the EUV market, commanding premium prices that make the $40 billion order a significant revenue win for the Dutch firm. Tesla is betting on massive scale to drive down unit costs and secure manufacturing dominance, while traditional chipmakers face higher capital intensity and slower access to EUV tools.",
+    "watch": "The next bottleneck is ASML’s ability to ramp production from its current pace to support the 100 new machines. TRUMPF’s laser supply remains a critical enabler for ASML’s EUV tool output.",
+    "briefedAt": "2026-12-15T08:17:54.954Z"
   },
   {
     "id": "chipdesignnpu",
@@ -17,7 +17,11 @@
   },
   {
     "id": "foundryeconomics",
-    "heat": 1
+    "heat": 4,
+    "state": "TSMC announced a 10% increase in mature-node wafer prices effective next quarter, targeting its 300mm and 200mm fabs. The company also revealed plans to invest an additional $100 billion in U.S. chip infrastructure, expanding its operations in Arizona, Texas, and other states.",
+    "money": "The price hike positions TSMC to boost margins, while U.S. customers may face higher costs. The $100 billion investment strengthens the U.S. supply chain, benefiting domestic fabs and potentially offsetting price impacts for local manufacturers.",
+    "watch": "Supply will next be constrained by the pace of new U.S. fab construction and the availability of advanced lithography equipment needed to support the expanded capacity.",
+    "briefedAt": "2026-12-15T08:17:13.353Z"
   },
   {
     "id": "supplychainlogistics",
@@ -25,7 +29,7 @@
   },
   {
     "id": "geopoliticsexportcontrol",
-    "heat": 5,
+    "heat": 4,
     "state": "ASML is proposing new NDAA‑based restrictions that would limit the sale of EUV lithography equipment to Chinese firms, tightening the supply of advanced process tools to China. Nvidia’s chip sellers are shifting priority to US buyers as China restrictions tighten, increasing demand from the US side. Yle uncovered more than 300 middlemen shipping Nvidia parts to Russia, most of whom are not on US or EU sanctions lists, exposing a loophole in the supply chain.",
     "money": "Winners include US companies such as Nvidia and ASML, which see higher demand and tighter control over their technology. Losers are Chinese chipmakers and Russian importers, who face supply bottlenecks and heightened scrutiny from sanctions enforcement.",
     "watch": "The next supply limits will hinge on the enforcement of the new NDAA restrictions and potential sanctions on the identified middlemen network, as well as monitoring of EUV equipment export controls and Russian import channels.",
@@ -42,17 +46,17 @@
   {
     "id": "aidemanddrivers",
     "heat": 5,
-    "state": "TSMC’s November revenue surged 63.5% to $17 bn, driven by AI chip demand, while Broadcom shares rose 8.72% on earnings and AI chip sales. SK Group’s chairman said AI agents and humanoid robots will keep memory‑chip demand high. Nscale paused its $45 bn Anthropic data‑center build, and AMD shares fell 6.94% after the pause. Broadcom and TSMC posted record revenue and strong share performance, whereas AMD remains constrained by supply and Nscale, Anthropic, Dell and Amazon’s Ohio project face legal or financing hurdles.",
-    "money": "Winners this quarter are TSMC and Broadcom, both posting record revenue and strong share performance. AMD remains optimistic but is constrained by supply, while Nscale, Anthropic, Dell and Amazon’s Ohio project face legal or financing hurdles that dampen their upside.",
-    "watch": "Supply will next be limited by a shortage of skilled trades and tightening environmental regulations in states like Indiana and West Virginia, which could delay rapid data‑center expansion. Chinese smuggling routes shifting to Europe and U.S. manufacturing capacity constraints may also constrain supply.",
-    "briefedAt": "2026-12-13T02:34:49.582Z"
+    "state": "TSMC announced a 10% price hike as chip demand tightens, while Oracle revenue surged thanks to AI data‑center expansion, and Broadcom shares climbed 8.7% on earnings. SK Hynix stock rose on Micron earnings that highlighted AI‑driven memory demand. Qualcomm shares slid as the AI boom squeezes smartphone chip demand, and Nscale paused its West Virginia data‑center build amid funding delays. US data‑center capacity may fall short of AI chip demand by 2030, per Deutsche Bank.",
+    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm, Nscale, and Anthropic, whose shares slipped or projects stalled. AMD remains optimistic but constrained by supply, though not highlighted in the latest data.",
+    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs and a projected shortfall of US capacity to meet AI chip demand by 2030, compounded by funding delays and tightening environmental regulations.",
+    "briefedAt": "2026-12-15T08:17:14.522Z"
   },
   {
     "id": "competitivelandscape",
     "heat": 1,
-    "state": "Tech stocks are under pressure following Nvidia's ~8% drop and OpenAI's recent earnings. A major shift is occurring as Meta nears a deal to lease 375 MW of Google's Crux AI TPU capacity, signaling intense competition for compute power.",
-    "money": "Nvidia faces a direct threat to its market dominance, with forecasts predicting its share will fall below 40% by 2027 as ASIC shipments surpass GPU sales. While Nvidia remains the primary beneficiary of current demand, competitors like Google and Meta are aggressively securing alternative TPU capacity to capture value.",
-    "watch": "The industry trajectory is set for a structural shakeup in 2027 where custom ASICs will overtake general-purpose GPUs as the preferred compute architecture. Supply constraints will likely tighten further as major players race to secure specialized capacity before this market transition accelerates.",
-    "briefedAt": "2026-12-07T16:29:08.550Z"
+    "state": "On December 4, 2026 Nvidia shares fell nearly 8% after earnings reports triggered a tech selloff. The following day Meta announced it is close to leasing 375 MW of TPU capacity from Google’s Crux AI. A research firm on December 1 forecast that by 2027 ASIC shipments will exceed GPU shipments, pushing Nvidia’s market share below 40 %.",
+    "money": "Nvidia remains the main beneficiary of current demand but is losing ground to competitors. Meta and Google are actively securing TPU capacity to capture value, while ASIC vendors are positioned to win as the market shifts. The shift threatens Nvidia’s dominance and benefits those who secure alternative compute platforms.",
+    "watch": "Supply will tighten as firms race to lock in specialized TPU and ASIC capacity before the 2027 transition accelerates.",
+    "briefedAt": "2026-12-15T08:17:56.788Z"
   }
 ]

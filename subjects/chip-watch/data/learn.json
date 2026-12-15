@@ -62,32 +62,24 @@
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzFycWFMZlBQN2lNYzZwOVdvbEV6bHptUXo2WDlCTUo1U3AtOHpHZS1wMUJ4eUhyalg0STdoblcwcVZaemFYeTF6bkxnNldBTGZtOURvVXVGUU10cHBGSktVLThyaXJCSGEtS0I1dkczNmRQc2JDOUwwdjJWVV9lMndQZmE5Mk9UU1JZTW5zU1Y2Y2dlYUg1b0Q5RVpBRlIwQTg0Q2FFdkdmdVg0SVFxeHJUNDVOaUNWUnVvSkxYSkFBbElCd19GOVZCNmRtakgyb1paVWNCUkNDaVNy?oc=5"
     }
    ],
-   "lesson": "Making a chip isn't just about code; it's about physics and purity. The entire process happens inside a cleanroom, a room where the air is filtered to remove dust down to the size of a human hair. A single speck of dust can ruin a chip because components are only a few nanometers wide [Semiconductor fabrication plant - Wikipedia]. To build this environment, you need massive capital investment. You aren't just buying machines; you are building a factory within a factory with its own HVAC systems and chemical recycling loops on the ground floor [Semiconductor fabrication plant - Wikipedia]. This makes fabs incredibly capital intensive, meaning they require huge upfront cash to operate.\n\nThe core material is the wafer, a thin slice of silicon grown in a giant crucible. These wafers act as the canvas where billions of transistors are etched using light and chemicals. If you drop one particle on a wafer during this process, that entire chip might fail. This leads to yield, which measures how many good chips you get out of the total number started. Low yield means wasted silicon and lost money.\n\nRecent news shows why this matters. TSMC recently announced another $100 billion investment in US infrastructure to expand capacity [Silicon Angle]. Meanwhile, leaders like Wei from TSMC are pointing fingers at tool makers like ASML and Applied Materials for global shortages [Tom's Hardware]. These companies make the machines that cut and etch the wafers. If they run out of parts or face delays, the fabs cannot produce chips, causing supply bottlenecks regardless of how clean the room is.\n\nThink of it this way: you can't just clone a factory. You need unique land, specialized power grids, and decades of engineering to get the cleanliness right. That's why one company like TSMC dominates; they have mastered the physics of keeping things clean while running expensive equipment at high speeds.",
+   "lesson": "A wafer is a thin slice of silicon that becomes the base for many chips. It starts as a single crystal grown in a furnace, then is cut, polished and shipped to a fab. A fab (fabrication plant) is built like a layered cake: a roof with air‑handling equipment, a plenum that spreads filtered air to fan filter units, the cleanroom where the machines sit, a return‑air plenum, a sub‑fab for chemicals, and finally the ground floor for power.\n\nThe cleanroom is kept at a specific class (e.g., Class 1) meaning only one particle larger than 0.5 µm per cubic foot of air. This extreme cleanliness matters because a single dust particle can land on a 300 mm wafer and ruin dozens of tiny transistors, turning good dies into scrap. The proportion of good dies that survive all steps is called the yield.\n\nIf the yield falls from 90 % to 80 %, a fab that spent $10 billion on equipment loses hundreds of millions of dollars in revenue. That loss illustrates capital intensity: building a fab costs billions, and the equipment must run continuously at high yield to justify the investment. For example, a 300 mm wafer holds about 2,000 chips; a particle that spoils one chip reduces the wafer’s value by roughly $5 million, showing why cleanliness, yield, and massive capital go hand‑in‑hand.",
    "check": [
     {
-     "q": "What is the primary reason a single dust particle can ruin a semiconductor chip?",
-     "a": "Because components are only a few nanometers wide, a speck of dust can prevent proper assembly or function."
+     "q": "What is a wafer and why is it the starting point for many chips?",
+     "a": "A wafer is a thin, polished slice of single‑crystal silicon that serves as the substrate on which many individual integrated circuits (chips) are built through successive processing steps."
     },
     {
-     "q": "Why is semiconductor manufacturing described as 'capital intensive'?",
-     "a": "It requires massive upfront cash to build specialized infrastructure like cleanrooms and chemical recycling systems."
-    },
-    {
-     "q": "What role does the ground floor play in a typical fab structure?",
-     "a": "It houses electrical equipment, support machinery, and systems for chemical delivery and recycling."
-    },
-    {
-     "q": "Who are the companies cited as potential bottlenecks for chip supply right now?",
-     "a": "ASML, Applied Materials, and Lam Research are being blamed for tool shortages limiting wafer supply."
+     "q": "How does a particle in the cleanroom affect fab yield and costs?",
+     "a": "A particle can damage many transistors on a wafer, lowering the percentage of functional dies (yield). A lower yield means fewer sellable chips, turning billions of invested capital into lost revenue because each bad die can represent millions of dollars of lost profit."
     }
    ],
    "ask": [
-    "What specific type of light is mentioned in the document regarding alignment tools?",
-    "How does TSMC's recent investment strategy reflect the industry's current priorities?",
-    "If yield drops significantly, what is the direct financial consequence for the fab owner?"
+    "How do cleanroom class ratings translate into allowable particle counts?",
+    "What strategies do fabs use to improve yield after a contamination event?",
+    "Why does the high capital cost of a fab make yield optimization critical?"
    ],
-   "writtenAt": "2026-12-07T16:47:39.199Z",
-   "by": "qwen3.5:4b run inside the GitHub job (free)"
+   "writtenAt": "2026-12-15T08:17:58.549Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "how-chips-are-made",
@@ -202,6 +194,13 @@
     },
     {
      "kind": "story",
+     "title": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
+     "date": "2026-12-14",
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVNfa0FPWGtTNmxMRE9raHFMWEFlNF80TGJHaThBX25TSDV0RFhjQ1NtNTA0ZklDOGZDTHNURThVazBiYVVyTTUxTzdGWnJJci1KSTV5SVNhSXhEc0RoTkM0VU9fMWhGa1hqR2RUdWh4a25LS0pRVHJ2UzN4Q1FGWWFwMzFXNlFBQ3FxS3htdUQ2UUtqbFBheXBsY3kwVHg0cUZ0Y2xQNFphY0U?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "'Remember his face': TSMC leader puts CEOs of ASML, Lam Research, and Applied Materials on the spot for global compute shortage — points out that fab chipmaking tool shortages are root cause of maxed-out wafer supply",
      "date": "2026-12-07",
      "source": "Tom's Hardware",
@@ -220,13 +219,6 @@
      "date": "2026-12-09",
      "source": "Kalkine",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbzFycWFMZlBQN2lNYzZwOVdvbEV6bHptUXo2WDlCTUo1U3AtOHpHZS1wMUJ4eUhyalg0STdoblcwcVZaemFYeTF6bkxnNldBTGZtOURvVXVGUU10cHBGSktVLThyaXJCSGEtS0I1dkczNmRQc2JDOUwwdjJWVV9lMndQZmE5Mk9UU1JZTW5zU1Y2Y2dlYUg1b0Q5RVpBRlIwQTg0Q2FFdkdmdVg0SVFxeHJUNDVOaUNWUnVvSkxYSkFBbElCd19GOVZCNmRtakgyb1paVWNCUkNDaVNy?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Applied Materials Stock And 2 Chip Equipment Shares For New Export Rules",
-     "date": "2026-12-09",
-     "source": "Simply Wall St",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLWIzTVB6THlzV1hxa2o1SGFpaVgycjlTcG9xRVRRRG52ZjBrT2VIOTRfVi1BYnRsMkowbURvcDJ6SnNodFZNc2k4WnBMQkh6VkVjajVydHpvTGVVRDBqOUd3dlNXOWZud096T0RoQUJxS3BZdDIwTWE5VEJpMUNDTVcyMmZ0bENHTkRESVhMRUtkX0ZLenhvOEhBSGY4aHZhX0xSUUh3TERkS3lqRENmcGVlWTBuV1prZnhqbTNudFBZRlgyb3pwWjdqdVZ1N0ZUQnVlS3Y3XzfSAd4BQVVfeXFMT1JkZ0V0dVpxc1ZxQi1PUEFrQzJTcUZZTjdZdVZMcHh5ekNGYVNaZGNOT3J3MnhYcHdCYkFUTUNhb3BiSFREdkEyaVVucm0xZmMwNVdaQlVwS1h0VmUwdG5hZVgwbXdHRmpMemJ5ZXFuc2lKZFE1UVhfRnJXZmlrSF8wVzVlRkhZNFJ3VW5EcUpGOUlRdnQwSTRyT2x4Vl9LUnFDU1p3YXJsYmE0NEZITnFUYVJleS1MRjJmZ1RrRjlaWkFOandWY0hPeXFNMG9DcldKUEN6azhTTFIyS1FR?oc=5"
     }
    ],
    "lesson": "Scaling up chip production isn't just about bigger machines; it's a fundamental shift in how you spend money. The core metric here is wafer size, the diameter of the silicon disk holding chips. Moving from 200mm to 300mm was a massive leap because one large wafer holds many more chips than several small ones. This spreads the fixed costs of chemicals and machine time across more units, drastically lowering the cost per chip [Semiconductor fabrication plant - Wikipedia]. However, you cannot simply upgrade old equipment to handle larger wafers; the machinery is physically locked into its original design. Retrofitting existing fabs for 450mm or even 300mm production is practically impossible without rebuilding the entire factory floor.\n\nThis leads to a critical decision: do you keep your older, cheaper-to-run lines for simple logic chips, or invest billions in new state-of-the-art lines? The industry has historically pushed for ever-larger nodes and wafers to maximize yield. For decades, the goal was to move from 300mm to 450mm wafers by 2018, but joint research efforts stopped dead in 2016 [Semiconductor fabrication plant - Wikipedia]. Why? Because the economics of building a new fab for larger nodes require insane capital expenditure, or capex. Capex refers to the heavy upfront investment in physical assets like land, buildings, and specialized tools.\n\nRecent headlines show this tension playing out now. TSMC's leader recently put CEOs of tool makers on the spot regarding global compute shortages, highlighting that tool shortages are the root cause of maxed-out wafer supply [Tom's Hardware]. Meanwhile, TSMC is pouring another $100 billion into US infrastructure to keep up with demand [Silicon Angle]. Conversely, Applied Materials stock has declined amid sector weakness, though its CEO notes investors might price in a peak capex cycle around 2027 [TIKR.com]. The lesson is clear: increasing node density and wafer size drives efficiency but demands massive, irreversible capital outlays that can easily bankrupt a company if the market doesn't absorb the new chips.",
@@ -442,6 +434,13 @@
     },
     {
      "kind": "story",
+     "title": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
+     "date": "2026-12-14",
+     "source": "MLQ.ai",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVNfa0FPWGtTNmxMRE9raHFMWEFlNF80TGJHaThBX25TSDV0RFhjQ1NtNTA0ZklDOGZDTHNURThVazBiYVVyTTUxTzdGWnJJci1KSTV5SVNhSXhEc0RoTkM0VU9fMWhGa1hqR2RUdWh4a25LS0pRVHJ2UzN4Q1FGWWFwMzFXNlFBQ3FxS3htdUQ2UUtqbFBheXBsY3kwVHg0cUZ0Y2xQNFphY0U?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "TSMC to invest $100B more in US chip infrastructure",
      "date": "2026-12-05",
      "source": "Silicon Angle",
@@ -580,6 +579,13 @@
     },
     {
      "kind": "story",
+     "title": "Semiconductor Industry Outlook: Chip Demand, Supply Chains and Export Controls",
+     "date": "2026-12-14",
+     "source": "kalkine.co.uk",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNndGQlJjYWpudXZIQXNMZkQ4cDA3NmMwX2puMW5qRUZsajAtZVlkZDQ3OVU2OW5jYV9wb3h6QTEzNDVTeTBpMG1NWUdPSFUxaldKOHVHemhDWlVBa2xSQVVGTmpJcjQ0bGQxTU1XMmRCYXZxVE5kb3Nhc1RWNzJSWWNUaFhiYldZQ1NsYTFwQUJLWmtRRXNFVnlOYURFd3d4NXNaQlZMSkxiel8xYTdLZGR2TWZJR28?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "TSMC Reports 63.5% Revenue Jump for November as AI Chip Demand Outpaces Supply",
      "date": "2026-12-11",
      "source": "Wisevoter",
@@ -594,17 +600,10 @@
     },
     {
      "kind": "story",
-     "title": "AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027",
-     "date": "2026-12-10",
-     "source": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeFJzNUhhT0huQTZ2ZVQ0SHh3eUVRb1BrNzZnYVNBcW55S0xmQW1UQ0pyRXZkRURYc25ocmFvZ3pYRkhGQklGWjR2a25EdWd3TkdDdnFVaGRRRUhwRGU2S1g0TGRVTEVIZmcyX1M2enBqY2xrd2pydXUtVHQwc05hX2xQVzhZRzhOLXR4bF9XRVNFWmxRdFRSSV9pUHVrelpQZFJ1VVBCNk4tUWExanpYdFRTN3c3dTI1eC1LSDF6cw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
-     "date": "2026-12-05",
-     "source": "TIKR.com",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVXZsTFI0enI5ckhBYjNBbG9KZEp0c3VQcllVdnFsQThxWnF1anIzOE42ZS1KdDI2LXg1cWJJVVhhdVVKclByWkdZakcwb0JldzZpblpvek9kZnE4Yl9HeHdld3AtOWR0dlRENWxQekVlWXVULVNRQmhwQjZpZGJrelViQW5hOFlWblVacnA4TS1tc0lkenJtNTh3Tk9jb2hkdktzUXgzSjNQR3pqYVNJNTl4RnZ3WldNMDE0TTNadDIxQWxjWVlaZExIUUFfTU1NMFQ4Ng?oc=5"
+     "title": "Without TRUMPF’s lasers, there would be no ASML EUV machines",
+     "date": "2026-12-15",
+     "source": "IO+",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2ZZMk5UVWE3ZUI4WG1qV0JYRXV3ZXJjYlFRbVdPcEVTZ01PUVVfWUVRZGRBblVhc2xJYTZRRmxCQ2tKNHpxTnNRN0VmenZBOTROeW1mNmJ2TU5hcU1CUFBJOTZhSm9ON3FzVXV2WEctY19CLTBVZkMwejJveDVqMVd4dV8xNzA4bEpQNTln?oc=5"
     }
    ],
    "lesson": "AI demand drivers are the apps and user habits that push companies to buy more compute.  Large language models, autonomous‑driving software, and generative video tools all need faster, larger chips.  In 2026 the surge is visible: Broadcom says custom AI chips are selling faster than it can make them, and AMD warns that supply will limit its 80%+ growth forecast for 2027 [Broadcom Raises AI Bar Again as Custom Chip Demand Outruns Supply][AMD Says AI Chip Demand Is Gated by Supply and Still Expects 80%+ Growth in 2027].\n\nWhen demand outpaces the fab’s ability to produce, a capacity crunch appears.  A capacity crunch means the fab’s usable output is lower than the market’s order book.  It is caused by three linked factors.  First, the physical limit of how many wafers a fab can run each month.  Second, the production cap set by the number of critical tools – especially extreme‑ultraviolet (EUV) lithography machines – that can be bought and installed.  Third, the size of the wafers themselves.  The industry has moved to ever larger wafers to spread cost over more chips, but each step still requires a fixed set of machines, making it impractical to simply add more lines [Semiconductor fabrication plant - Wikipedia].\n\nMusk’s proposed “Terafab” would need about 100 EUV tools to meet his AI‑chip vision, a number ASML calls “too ambitious” but would lift the global production cap if realized [Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t].  Until such capacity is built, the physical limit forces a production cap: the maximum number of chips that can leave the fab each month.  That cap is now showing up in the market – new cars cost $300 more because memory chips for AI are scarce [New cars to cost $300 more as AI chip demand squeezes memory supply].\n\nThe takeaway: AI demand drivers are driving a capacity crunch that hits the physical limit of current fabs, creating a production cap that raises prices and slows product roll‑outs.",

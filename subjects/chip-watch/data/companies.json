@@ -13,7 +13,7 @@
     "aliases": [
       "Taiwan Semiconductor Manufacturing Company"
     ],
-    "latest": "2026-12-12: TSMC Shares Face Selloff Despite Strong AI Chip Demand"
+    "latest": "2026-12-14: TSMC reportedly plans 10% mature-node wafer price hike next quarter"
   },
   {
     "id": "asml",
@@ -28,7 +28,7 @@
     "aliases": [
       "ASML Holding NV"
     ],
-    "latest": "2026-12-09: ASML and NDAA China Restrictions: What's Proposed"
+    "latest": "2026-12-15: Without TRUMPF’s lasers, there would be no ASML EUV machines"
   },
   {
     "id": "intel",
@@ -58,7 +58,7 @@
     "aliases": [
       "NVIDIA Corporation"
     ],
-    "latest": "2026-12-10: Nvidia Stock Puts Secure AI Chip Demand In Focus"
+    "latest": "2026-12-14: The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia"
   },
   {
     "id": "samsung-electronics",
@@ -88,7 +88,7 @@
     "aliases": [
       "SK Hynix Inc."
     ],
-    "latest": ""
+    "latest": "2026-12-14: SK Hynix Stock Gains in Seoul as Micron Earnings Set to Test AI Chip Demand"
   },
   {
     "id": "globalfoundries",
@@ -193,7 +193,7 @@
     "aliases": [
       "Qualcomm Incorporated"
     ],
-    "latest": "2026-12-10: Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation"
+    "latest": "2026-12-14: Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?"
   },
   {
     "id": "cohere",
@@ -557,5 +557,19 @@
     "aliases": [],
     "latest": "",
     "addedAt": "2026-12-13T02:34:27.665Z"
+  },
+  {
+    "id": "micron",
+    "name": "Micron",
+    "kind": "chipmaker",
+    "type": "Chip Designer",
+    "sectors": [
+      "chipdesignnpu",
+      "foundryeconomics"
+    ],
+    "about": "Memory and storage solutions provider, manufacturing DRAM, NAND flash, and emerging memory technologies for AI and data center applications.",
+    "aliases": [],
+    "latest": "",
+    "addedAt": "2026-12-15T08:17:35.825Z"
   }
 ]
