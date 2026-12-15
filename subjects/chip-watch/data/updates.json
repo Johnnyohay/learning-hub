@@ -1,5 +1,77 @@
 [
   {
+    "id": "u-20261215-without-trumpf-s-lasers-there-would-be-no-asml-euv",
+    "d": "2026-12-15",
+    "title": "Without TRUMPF’s lasers, there would be no ASML EUV machines",
+    "body": "Without TRUMPF’s lasers, there would be no ASML EUV machines",
+    "why": "This sector explains the physical bottleneck that caps global AI chip production capacity.",
+    "sectors": [
+      "advancedlithography"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML"
+    ],
+    "src": {
+      "t": "IO+",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQY2ZZMk5UVWE3ZUI4WG1qV0JYRXV3ZXJjYlFRbVdPcEVTZ01PUVVfWUVRZGRBblVhc2xJYTZRRmxCQ2tKNHpxTnNRN0VmenZBOTROeW1mNmJ2TU5hcU1CUFBJOTZhSm9ON3FzVXV2WEctY19CLTBVZkMwejJveDVqMVd4dV8xNzA4bEpQNTln?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-news-oracle-revenue-jumps-with-aid-of-ai-data-cent",
+    "d": "2026-12-15",
+    "title": "News | Oracle revenue jumps with aid of AI data center build-out",
+    "body": "News | Oracle revenue jumps with aid of AI data center build-out",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "News",
+      "Oracle"
+    ],
+    "src": {
+      "t": "CoStar",
+      "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaDFOM3lXM3hMNWsyX1lOcFBhbmhHSF9CUGE0U1EzOXU4V3dsYVkyT1ZxVGpNSDJqQXVTdXB3eDdIaEhpWkZvUmZZc29VY2pucG04ZENJQzVnOXFNTjNuWkN1bDkycVY2dGZyTXQ3UllDNG52LXFaRFoxbGpCSVdSd3ZYVzY3dHprekR0eU54OUc4MFNEbHJBWnhnal85S1U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "News",
+      "Oracle"
+    ]
+  },
+  {
+    "id": "u-20261215-nextdc-lines-up-au-1-2-billion-for-data-center-bui",
+    "d": "2026-12-15",
+    "title": "NEXTDC Lines Up AU$1.2 Billion For Data Center Build-Out",
+    "body": "NEXTDC Lines Up AU$1.2 Billion For Data Center Build-Out",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Center"
+    ],
+    "src": {
+      "t": "Finimize",
+      "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSVBXUkdKUkgwWHBXOFZXdzhyOTY0TEU2eVRvT0hIOU15RTNwT0RJOWtzSGlxeG1NbjA4MWp0MHVJbUsxRUxuenN3ZC02aWdDcVV4ZktnQlFyRlFtXzhxY1YzelUzQllNTGJJWm8zbnFSRFVRa3dDalNGeGZSX1B4c1M2V3BraUFiVXJJ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "Center"
+    ]
+  },
+  {
     "id": "u-20261214-ict-exports-log-record-high-growth-in-nov-on-chip-",
     "d": "2026-12-14",
     "title": "ICT exports log record-high growth in Nov. on chip demand",
@@ -22,6 +94,283 @@
     "orgs": [
       "ICT"
     ]
+  },
+  {
+    "id": "u-20261214-tsmc-reportedly-plans-10-mature-node-wafer-price-h",
+    "d": "2026-12-14",
+    "title": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
+    "body": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
+    "why": "This sector reveals how fab owners monetize their assets and where the real profit lies.",
+    "sectors": [
+      "foundryeconomics"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "MLQ.ai",
+      "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTVNfa0FPWGtTNmxMRE9raHFMWEFlNF80TGJHaThBX25TSDV0RFhjQ1NtNTA0ZklDOGZDTHNURThVazBiYVVyTTUxTzdGWnJJci1KSTV5SVNhSXhEc0RoTkM0VU9fMWhGa1hqR2RUdWh4a25LS0pRVHJ2UzN4Q1FGWWFwMzFXNlFBQ3FxS3htdUQ2UUtqbFBheXBsY3kwVHg0cUZ0Y2xQNFphY0U?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "TSMC"
+    ]
+  },
+  {
+    "id": "u-20261214-oracle-micron-earnings-put-ai-spending-and-memory-",
+    "d": "2026-12-14",
+    "title": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+    "body": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Oracle"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVkdhUVVKOXk5emYtRGFFY0VLaDhyNHRuRXNjS0FNUUZ0aEtpbEtoMTI2aVFfWXJFZXFmVXR6QXV1OWJkYlR4clE4WHZZUUx6T0VEZ2plSFZDajVGTnJhRmRvT2E4MlBqQTh6dk54V3JJWjFmOXlyNVNsclJFdlZNSm9HQmQ3bGFhNDdTdTZ3cjhzNTRsUldLUGIySVEweERPQ3NpenI5VGxjQjZ0NDV2X1d3SGhYY3kyRV81OA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "Oracle"
+    ]
+  },
+  {
+    "id": "u-20261214-the-data-center-build-out-is-poised-to-slow-down-n",
+    "d": "2026-12-14",
+    "title": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
+    "body": "The Data Center Build-Out Is “Poised to Slow Down” Next Year, per Torsten Slok. Bad News for Nvidia",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Data"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbXVDbzc1T1dJMTZkOUQyZEdNU3FncDZFdEVRX0pyald2WlY3Z3dQVFpieVhzb3NJM2dHOEhEcTJyX1BKX2Qtb0xuTU9CaDRhOEphZmhSWFVfOHNNeTRSMm5SVlFhSndQcDJVWWhhR3A5bmhsb2c1WHpGYjdMc1VtYkNuMlZZMk9PaFoyS3lQbklvT1FiYm9Od2NUcnVEMEFHYUtMSmhuV0xwaTJ0dFVJb040MENsbElxNEo3T1ZR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "Data"
+    ]
+  },
+  {
+    "id": "u-20261214-qualcomm-stock-slides-as-ai-boom-squeezes-smartpho",
+    "d": "2026-12-14",
+    "title": "Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?",
+    "body": "Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Qualcomm"
+    ],
+    "src": {
+      "t": "Benzinga",
+      "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPc0lqbGNIQ0Fkamw5U3lQN3pmSnVleldocnl2TWdRNXU1RzluQ210dUQ0R0k0Q3d0VURPTTlkazRyS0dtTHo0ZGJMbEtldjVTVFNpb3ZlSE1waF9aTlM0akE0VDBTTlcxRnlURjR0X2FFN1g0TVNOODJJMkJNNUlIekFndERxS0dhUUkyazdUalNJVTd1R1JDNUZWWjdiZ3lUQ29ScGRjRU5Dcm12TU1FX2lGQVNLc2R3TkJlbmhDdWdXYzRyVTNiLXZBWDVuY2s0SXY0QkMzbw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-tsmc-reportedly-plans-10-price-hike-as-chip-demand",
+    "d": "2026-12-14",
+    "title": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+    "body": "TSMC Reportedly Plans 10% Price Hike As Chip Demand Tightens, Stock Ticks Higher Overnight",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXB4X3FLZkhKNFJWNUFoSnpMdTRJbDBPbEQyeDVhQ042UlRrUzg4QUhZSy1JTTNXMjdOcENMVFJhcWVsTERHc0ZDdF9xY2RRN1I4OTlHM3Q0M3ZzMFBRQjgyQklHWUh6c0M1TUNtVlFnTldoU3lBaW1aMmYzYVRQTVpwNlBHc3UwVFNZTExEN3NHWl9HUjAxdVhIWQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-oracle-stock-ai-chip-demand-drives-146-cloud-infra",
+    "d": "2026-12-14",
+    "title": "Oracle Stock: AI Chip Demand Drives 146% Cloud Infrastructure Growth",
+    "body": "Oracle Stock: AI Chip Demand Drives 146% Cloud Infrastructure Growth",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Oracle"
+    ],
+    "src": {
+      "t": "Coinpaper",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOEtzb0VwTDRrcVp0QmlLMlZqeGNvT0dtX0Y0RUVnNUYtbG0wNThGYWdmUXM5RDVnNFA3cF96TlhPb09CRmRSVU45TER2N2dSd1lMSWJUNHRraHVzV2lGVDNJTk1HR0NvcVhNVHQ4RmhRQV9kRnQxQk12NGQzekNYTW1pbzAwUGZkbk5UclNGNmZ6MHJjdGJ0VFlB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "Oracle"
+    ]
+  },
+  {
+    "id": "u-20261214-us-data-center-capacity-may-fall-short-of-ai-chip-",
+    "d": "2026-12-14",
+    "title": "US data center capacity may fall short of AI chip demand by 2030: Deutsche Bank",
+    "body": "US data center capacity may fall short of AI chip demand by 2030: Deutsche Bank",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Deutsche Bank"
+    ],
+    "src": {
+      "t": "Crypto Briefing",
+      "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVdTd3h0MEVnZklIbWxLdkNqMEtRdzB2M0xUY1JWNDZVRnU1ZERSLUhTa1p5OGdYRzlHZFFsQ1ExVThXSWtkTEdFZnpiR0ZUemhiNXdFNUhPVC1QOG1BLUlyTk1Ycjc0WHA2NXh5SWg4RmxjajN6X3hNNEtZRUZqWmR3Q0ZxcE1MdUZxbTQ3Z3BkcmlMWGo1N1JBODVpcmdTd1I1OVVxT091dw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "Deutsche Bank"
+    ]
+  },
+  {
+    "id": "u-20261214-orcl-stock-price-and-micron-shares-in-focus-as-ear",
+    "d": "2026-12-14",
+    "title": "ORCL Stock Price and Micron Shares in Focus as Earnings Shed Light on AI Spending and Memory Chip Demand",
+    "body": "ORCL Stock Price and Micron Shares in Focus as Earnings Shed Light on AI Spending and Memory Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "ORCL"
+    ],
+    "src": {
+      "t": "Kotak Neo",
+      "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbWl3YmpSQ1lqdmIyTVlsYWdmOEZZYjdJM3h5TGNrQjUyeTJaZ25Ba2NELU16ZFBSdGRTc0dfSHRYS2lOVWFDZExuWUUzNGhPQmoxcEFHaHBkNWxaWEEzaHNfbTg1U20teDlaSXA5a0RLQ1Y5bU9vSVljSVB3ZTNEM3hYYWpBYnFWMUZrN2VCcEpGZlJPRzNZa00tcU15WXJtbFpIazM4NTRPcUpVZ0dwNndMcGJ5VVF3WDJpWktON084MVdON0dpWmJ4M19namg4dzZJY0xqMVJ3WThNOXBGREV4Szc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "ORCL"
+    ]
+  },
+  {
+    "id": "u-20261214-sk-hynix-stock-gains-in-seoul-as-micron-earnings-s",
+    "d": "2026-12-14",
+    "title": "SK Hynix Stock Gains in Seoul as Micron Earnings Set to Test AI Chip Demand",
+    "body": "SK Hynix Stock Gains in Seoul as Micron Earnings Set to Test AI Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "SK Hynix"
+    ],
+    "src": {
+      "t": "TipRanks",
+      "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXNtQXVSN3VNLXhVbDRkNkxUc2ZYX0trQUhjVi1tRDZVbUNLZDFwZXd2aFQ1TUxyMWZkVXZ6ZTFRQTN3dHdtaGJzV3BVTE9pQlRqUFBHbEc4cGlLTnRZVzN2R0hSd3ZPUnM1cjNucG90ekM2Z29zZGMycFNGeC00OGtiSnk3UnphRWwwRWRDRExkbzNHbmVHNlA0dTlrckhITEVKTy05eFM?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "SK Hynix Stock Gains"
+    ]
+  },
+  {
+    "id": "u-20261214-semiconductor-industry-outlook-chip-demand-supply-",
+    "d": "2026-12-14",
+    "title": "Semiconductor Industry Outlook: Chip Demand, Supply Chains and Export Controls",
+    "body": "Semiconductor Industry Outlook: Chip Demand, Supply Chains and Export Controls",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "kalkine.co.uk",
+      "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNndGQlJjYWpudXZIQXNMZkQ4cDA3NmMwX2puMW5qRUZsajAtZVlkZDQ3OVU2OW5jYV9wb3h6QTEzNDVTeTBpMG1NWUdPSFUxaldKOHVHemhDWlVBa2xSQVVGTmpJcjQ0bGQxTU1XMmRCYXZxVE5kb3Nhc1RWNzJSWWNUaFhiYldZQ1NsYTFwQUJLWmtRRXNFVnlOYURFd3d4NXNaQlZMSkxiel8xYTdLZGR2TWZJR28?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-nscale-pauses-west-virginia-data-center-build-amid",
+    "d": "2026-12-14",
+    "title": "Nscale Pauses West Virginia Data Center Build Amid Funding Delays",
+    "body": "Nscale Pauses West Virginia Data Center Build Amid Funding Delays",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "West Virginia Data Center"
+    ],
+    "src": {
+      "t": "www.tokenpost.com",
+      "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PVXpsZVBiOW5OZEpLblpXZzJFV2tRamlkazlYYnNrQjZ0QzZFNy1hdU00dDc1QTRIVXhTZHRIdHhMVkJZVWJvcXljZmwwVW9TMGlzRFc0ME0?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": [
+      "West Virginia Data Center"
+    ]
+  },
+  {
+    "id": "u-20261214-korea-s-ict-exports-log-record-high-growth-in-nove",
+    "d": "2026-12-14",
+    "title": "Korea's ICT exports log record-high growth in November on chip demand",
+    "body": "Korea's ICT exports log record-high growth in November on chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "UrduPoint",
+      "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR1luU2ptcE1GOUJDb09ReW1TLWRUVUlvZzNJVU96VlhId21Rb01paFk1TnAyekZVc3RLNVVVaFMyY0F1MnZMbjJPZXRKZDhVY3BvYnI1ZGxZb2IwOWpSa1ZjNE1pQ3B4Ulh4V3R1VjlGZS0td1Bub3FzaDFDSGNZNVZlWWU4eVctREdfZHJ0R3dRVEN1aHBDZHJtRmlJQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.933Z",
+    "auto": true,
+    "orgs": []
   },
   {
     "id": "u-20261213-ai-chip-demand-drives-record-computer-price-increa",
