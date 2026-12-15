@@ -1,5 +1,71 @@
 [
   {
+    "id": "u-20261215-new-research-fund-opens-to-tackle-asia-pacific-hea",
+    "d": "2026-12-15",
+    "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
+    "body": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Australian Academy of Science",
+      "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR255STBJRUJHMjQ4Um9zZGxPaHFxZ3ByY2FTejJ2N2xaY25YQXpHa25rSEhyOG55Y25OX0VmQTJrcEljckkwWWhpZmpYTTRJeXlQRU04TDZiRnhpTEdCUVNDNVk3T0Q5c3FmQlRVT2dKSDJZWTVBUmlfS3I3alRKYVIyczBoZXAxZHd4MHhyNjk1T2tyUWRmVXFoaTdXUF9NOUhZdDVDNy1TRUxIZFBfR09ZelZLUkpPN2FNYTBZZGc5NXpiZ29La3lR?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-stat-pharmalittle-we-re-reading-about-a-nearing-as",
+    "d": "2026-12-14",
+    "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
+    "body": "AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs",
+    "why": "Signals strategic moves that reshape the competitive landscape.",
+    "sectors": [
+      "companyactivity"
+    ],
+    "type": "Deal",
+    "companies": [
+      "AstraZeneca",
+      "Rhythm Pharmaceuticals"
+    ],
+    "src": {
+      "t": "STAT News - Pharma",
+      "u": "https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.756Z",
+    "auto": true,
+    "orgs": [
+      "AstraZeneca",
+      "Rhythm Pharmaceuticals"
+    ]
+  },
+  {
+    "id": "u-20261214-international-workshop-tackles-antimicrobial-resis",
+    "d": "2026-12-14",
+    "title": "International workshop tackles antimicrobial resistance with AI and big data",
+    "body": "International workshop tackles antimicrobial resistance with AI and big data",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "SGGP English Edition",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2tySllDYXl6c0RvaWFPSE1LclFsV3AwSDRHeG8xMnhqZ1ZMc096Uy1wSHdyTFQzdzZrVFl3ZEZtcGZ4a1pxTXozWnI1VWpTbjhQdncwTWlIc0dGODF4LWhxZG9uTVhOZ2lTSFJGSHJPOFZaOFVKS0RLT1dZX0FkZFgxcklMaUpYWVItS3MyUU9zRG0zMV9KbGVHR0l2Q0VzUk4xa2Fjc2ZYTmtYc2hzVmYwcjFEdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261213-beyond-abuja-compact-the-unfinished-fight-against-",
     "d": "2026-12-13",
     "title": "Beyond Abuja Compact, the unfinished fight against antimicrobial resistance",
@@ -16,6 +82,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-14T02:20:13.960Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261213-canada-menopause-drug-shortage-forces-patients-to-",
+    "d": "2026-12-13",
+    "title": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+    "body": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
+    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+    "sectors": [
+      "shortages"
+    ],
+    "type": "Shortage",
+    "companies": [],
+    "src": {
+      "t": "Dosya Haber",
+      "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSWotWklQa1pQOHQzbnB4aGFCYWpLamt5ZDBoVTZRVWI1ZWY3YXhWZFAzNHduYnV3U3pTX3JFOUtoSnEyUFJvM3RmdUZrbnp3UGNxeFJQLTJpOEF6N1d2QWhsVkZSN1JRYlh2VTNYakQzbGhKMUxXOE8xV3ZIal9OZVFkSFEwLTQtMnB3eXA3X19zTXpLMXNtUHFpdV9CY2I1ZU0yRnY3WQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-15T08:16:05.756Z",
     "auto": true,
     "orgs": []
   },
