@@ -9,7 +9,7 @@
   },
   {
     "id": "chipdesignnpu",
-    "heat": 4,
+    "heat": 3,
     "state": "Custom silicon has become the dominant force in AI hardware. AWS is expanding its Trainium3SR and Graviton5 line and Amazon secured a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2. Huawei’s Ascend 960DT roadmap calls for 384 GB of memory and 38.4 TB/s bandwidth by Q1 2027, and Broadcom’s AI‑chip revenue jumped 221% as custom silicon erodes Nvidia’s share; meanwhile Nvidia’s H100 and B200 rental prices are spiking.",
     "money": "Amazon, Synopsys, Intel, Marvell, and Broadcom are the clear winners, each reporting record deals or revenue growth. Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
     "watch": "The next bottleneck will be scaling memory bandwidth to meet the 38.4 TB/s target of Huawei’s Ascend 960DT, which will pressure suppliers to deliver higher‑bandwidth memory and more efficient chiplet integration for the next wave of custom silicon.",
@@ -29,7 +29,7 @@
   },
   {
     "id": "geopoliticsexportcontrol",
-    "heat": 4,
+    "heat": 3,
     "state": "ASML is proposing new NDAA‑based restrictions that would limit the sale of EUV lithography equipment to Chinese firms, tightening the supply of advanced process tools to China. Nvidia’s chip sellers are shifting priority to US buyers as China restrictions tighten, increasing demand from the US side. Yle uncovered more than 300 middlemen shipping Nvidia parts to Russia, most of whom are not on US or EU sanctions lists, exposing a loophole in the supply chain.",
     "money": "Winners include US companies such as Nvidia and ASML, which see higher demand and tighter control over their technology. Losers are Chinese chipmakers and Russian importers, who face supply bottlenecks and heightened scrutiny from sanctions enforcement.",
     "watch": "The next supply limits will hinge on the enforcement of the new NDAA restrictions and potential sanctions on the identified middlemen network, as well as monitoring of EUV equipment export controls and Russian import channels.",
@@ -37,7 +37,7 @@
   },
   {
     "id": "equipmentmaterials",
-    "heat": 5,
+    "heat": 4,
     "state": "Applied Materials posted a record $34.4 billion revenue and a 50.4% gross margin in Q4, but its shares are down 8% on Dec 10, 19% over the month, and 56% from the June peak. TSMC’s CEO said a shortage of tools from ASML, Lam Research and Applied Materials is capping wafer output. Lam Research shares fell 6‑7% and Tokyo Electron fell about 8%, while KLA Corp received an upgrade from New Street. Investors still price a peak in equipment capex around 2027.",
     "money": "Applied Materials is the clear winner in the equipment arena, holding the highest margin and adding 1,000 hires each quarter. Lam Research and Tokyo Electron are losing ground with double‑digit share declines. KLA is gaining traction after analyst upgrades.",
     "watch": "The next bottleneck will be ASML’s ability to ship enough EUV lithography tools to keep TSMC’s fabs at full capacity.",
@@ -46,14 +46,14 @@
   {
     "id": "aidemanddrivers",
     "heat": 5,
-    "state": "TSMC announced a 10% price hike as chip demand tightens, while Oracle revenue surged thanks to AI data‑center expansion, and Broadcom shares climbed 8.7% on earnings. SK Hynix stock rose on Micron earnings that highlighted AI‑driven memory demand. Qualcomm shares slid as the AI boom squeezes smartphone chip demand, and Nscale paused its West Virginia data‑center build amid funding delays. US data‑center capacity may fall short of AI chip demand by 2030, per Deutsche Bank.",
-    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm, Nscale, and Anthropic, whose shares slipped or projects stalled. AMD remains optimistic but constrained by supply, though not highlighted in the latest data.",
-    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs and a projected shortfall of US capacity to meet AI chip demand by 2030, compounded by funding delays and tightening environmental regulations.",
-    "briefedAt": "2026-12-15T08:17:14.522Z"
+    "state": "TSMC has announced a 10% price hike as chip demand tightens. Oracle revenue jumped 146% in cloud infrastructure driven by AI chip demand. Broadcom shares rose 8.7% on earnings, and SK Hynix stock gained in Seoul after Micron earnings highlighted AI memory demand. Qualcomm shares slid as AI boom squeezes smartphone chip demand, and Nscale paused its West Virginia data‑center build amid funding delays.",
+    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm and Nscale, whose shares slipped or projects stalled. Morgan Stanley now favors Broadcom as custom chip demand and new customers increase.",
+    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs after the midterms, and a projected shortfall of US capacity to meet AI chip demand by 2030.",
+    "briefedAt": "2026-12-16T04:56:49.293Z"
   },
   {
     "id": "competitivelandscape",
-    "heat": 1,
+    "heat": 3,
     "state": "On December 4, 2026 Nvidia shares fell nearly 8% after earnings reports triggered a tech selloff. The following day Meta announced it is close to leasing 375 MW of TPU capacity from Google’s Crux AI. A research firm on December 1 forecast that by 2027 ASIC shipments will exceed GPU shipments, pushing Nvidia’s market share below 40 %.",
     "money": "Nvidia remains the main beneficiary of current demand but is losing ground to competitors. Meta and Google are actively securing TPU capacity to capture value, while ASIC vendors are positioned to win as the market shifts. The shift threatens Nvidia’s dominance and benefits those who secure alternative compute platforms.",
     "watch": "Supply will tighten as firms race to lock in specialized TPU and ASIC capacity before the 2027 transition accelerates.",

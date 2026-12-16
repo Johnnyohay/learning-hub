@@ -35,6 +35,17 @@
     "ref": "u-20261203-tesla-tsla-terafab-plans-100-asml-euv-machines-in-"
   },
   {
+    "id": "c-20270101-tsmc-10-mature-node-wafer-price-hike-next-quarter",
+    "d": "2027-01-01",
+    "approx": true,
+    "title": "TSMC 10% mature-node wafer price hike next quarter",
+    "why": "TSMC's price increase will affect global semiconductor supply costs.",
+    "sectors": [
+      "foundryeconomics"
+    ],
+    "ref": "u-20261214-tsmc-reportedly-plans-10-mature-node-wafer-price-h"
+  },
+  {
     "id": "c-20270115-tsmc-reportedly-plans-10-mature-node-wafer-price-h",
     "d": "2027-01-15",
     "approx": true,
@@ -93,6 +104,17 @@
       "aidemanddrivers"
     ],
     "ref": "u-20261206-marvell-mrvl-pre-earnings-aug-26-google-custom-sil"
+  },
+  {
+    "id": "c-20300101-us-data-center-capacity-may-fall-short-of-ai-chip-",
+    "d": "2030-01-01",
+    "approx": true,
+    "title": "US data center capacity may fall short of AI chip demand by 2030",
+    "why": "Projected capacity shortfall could constrain AI infrastructure growth.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "ref": "u-20261214-us-data-center-capacity-may-fall-short-of-ai-chip-"
   },
   {
     "id": "c-20300115-us-data-center-capacity-may-fall-short-of-ai-chip-",

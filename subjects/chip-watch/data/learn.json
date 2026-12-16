@@ -110,6 +110,13 @@
     },
     {
      "kind": "story",
+     "title": "Applied Materials Chip Products President Raja Gets Awards",
+     "date": "2026-12-15",
+     "source": "StockTitan",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0I4bXZEX1NCdmFra3V3WFhEcWtncjdIbXYtVGdsVnFpT2Z2Zy1rOV9zNUJlSUVid1lvWGZtRnppOEZLMXlSNzNYdmJqS2p3ZmlqTmNMLTJZanpMTUJraVllNWVXZ3k4OThRNGtDRVBJN1RkQTNiMFo1TjZsTkJJQ0Q0WFNCcWpyaU54dDV4dmY1a2JIQU9HZXY2N21neEVaM1dic0ZEbXZiV0x2RDRvN0F2alBtb00wdEE?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Applied Materials Rises 4% After Leading Thursday's Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
      "date": "2026-12-11",
      "source": "24/7 Wall St.",
@@ -124,45 +131,29 @@
     },
     {
      "kind": "story",
-     "title": "Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing",
-     "date": "2026-12-11",
-     "source": "ELE Times",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMExUckFBQUJwNnJDQTZ0cHpxSlc0Ny0tM3pOVXozeXBsczhYY3JhRFBicXFkUjZ3cURmY3BIcmRjNmdpNFNWODlXWlJUbkxHVXpKQXM5YWstaWdTbkhUOGF2VVhqX24xdk1hcVBkZlNpME9kb3NrTUdJU29NZHFkN2tiTmZMWW9JdzVuc1dLZXo4NUlSN0J0QmxNZFZOZ3hlNjRCYzBwRG5ncWthLVFjVw?oc=5"
-    },
-    {
-     "kind": "story",
      "title": "Applied Materials (NASDAQ: AMAT) Beats Qualcomm (NASDAQ: QCOM) As The Smarter Semiconductor Bet Despite Pricier Valuation",
      "date": "2026-12-10",
      "source": "Foreign Policy Journal",
      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOd29iTkFHYmpzcXlmTnoxOHBNUm1WNGl3Y2duczMyX3JsN1VxTmdXY1dpZDVxMHU0RmRHUjZGZHFfdXEyWjBXVTB4ckFNV2s1RTJYcGpPWkowTmljcFkzdzBVTVNRQng0Tk1abExtYnllcV9sUmRhQXZXaDd0NENNU2Y4RGVncmxldnBLX0NGTGpoM3hlNER2bk1qdzNWYXMyQXNxUjREQ1JfajlmYVQtX2JaanpGbzBGcERtQThwSEFCa3IwVkdEZ0hqUEVyU1BLTUIwc1c1Ykd4bEl4bno0dklpQms4T19KV2dNN3ItRjVpSDVReVNv?oc=5"
     }
    ],
-   "lesson": "Turning silicon into a chip is not assembly; it is atomic sculpting inside a sterile bubble. The process starts with a silicon wafer, a thin disc of pure silicon grown in a furnace [Semiconductor fabrication plant - Wikipedia]. This wafer sits in a cleanroom, a room so clean that even one dust particle can ruin a multi-billion dollar chip. Inside, machines perform four core steps: lithography, etching, deposition, and doping.\n\nLithography is the art of drawing patterns onto the silicon. A photomask, a glass plate with a circuit design burned into it, sits above the wafer. Light shines through the mask, projecting the pattern onto a light-sensitive chemical layer on the silicon surface [Semiconductor fabrication plant - Wikipedia]. This step defines where transistors will live.\n\nNext comes etching. If lithography draws the picture, etching carves it out. An acid or gas blasts away unwanted material, leaving only the desired shapes in the silicon. Without precise etching, the electrical paths would be too wide or too narrow to function correctly.\n\nThen, deposition adds layers back on top. Machines spray atoms of metal or insulator onto the wafer, building up walls and floors for the tiny structures. This layering repeats dozens of times, creating a vertical city of billions of transistors.\n\nFinally, doping changes the electrical behavior of the silicon by adding impurities like boron or phosphorus. This turns pure silicon into conductive material that can switch on and off. The result is an integrated circuit ready for packaging.",
+   "lesson": "A silicon wafer starts as a flat, polished disc of pure silicon. The wafer is first cleaned in a cleanroom, a dust‑free space where all steps happen. \n\nThe first pattern is created with a photomask, a transparent plate that has the circuit design printed as opaque shapes. Light shines through the mask onto a light‑sensitive coating called photoresist that has been spun onto the wafer. This step is called lithography. The exposed photoresist hardens, while the unexposed parts stay soft and are washed away, leaving a tiny stencil of the circuit on the wafer. \n\nNext comes deposition. Thin layers of material—metal for wires or dielectric for insulation—are added over the whole wafer using techniques such as chemical vapor deposition (CVD) or physical vapor deposition (PVD). The deposited film covers both the hardened photoresist and the open areas. \n\nEtching removes material where it is not needed. In a wet or plasma etch, chemicals or ions eat away the film everywhere except where the photoresist protects it. After etching, the remaining photoresist is stripped, leaving the newly formed metal or dielectric pattern that matches the original mask. \n\nThese steps repeat many times, each layer building on the previous one, to create transistors, interconnects, and other features of an integrated circuit. The final wafer is tested, then cut into individual chips. Modern fabs cost tens of billions of dollars because each tool—steppers for lithography, etchers, and deposition reactors—must operate at nanometer precision in a pristine environment [Semiconductor fabrication plant - Wikipedia].",
    "check": [
     {
-     "q": "What is the primary purpose of a photomask in chip manufacturing?",
-     "a": "To project a circuit design pattern onto a light-sensitive chemical layer via lithography."
+     "q": "What role does the photomask play in lithography?",
+     "a": "The photomask carries the circuit design and blocks light where photoresist should stay soft, creating a stencil of the pattern on the wafer."
     },
     {
-     "q": "Why must fabrication take place inside a cleanroom?",
-     "a": "Because even microscopic dust particles can ruin the delicate atomic structures being built."
-    },
-    {
-     "q": "What is the function of etching in the chipmaking process?",
-     "a": "To carve away unwanted material based on the pattern drawn by lithography."
-    },
-    {
-     "q": "How does doping affect the silicon wafer?",
-     "a": "It adds impurities to change the electrical conductivity, allowing the silicon to switch on and off."
+     "q": "Why is deposition needed after lithography?",
+     "a": "Deposition adds a thin film of metal or dielectric over the whole wafer so that, after etching, the desired material remains only where the pattern allows."
     }
    ],
    "ask": [
-    "What specific tool shortage did TSMC's Wei highlight as a root cause for the compute shortage?",
-    "How do lithography and etching work together to define transistor shapes?",
-    "Why are modern semiconductor fabrication plants considered among the most expensive structures built?"
+    "How does the choice of etching chemistry affect feature size and yield?",
+    "What are the cost drivers for the lithography equipment in a modern fab?"
    ],
-   "writtenAt": "2026-12-07T16:49:12.994Z",
-   "by": "qwen3.5:4b run inside the GitHub job (free)"
+   "writtenAt": "2026-12-16T04:58:01.148Z",
+   "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
    "id": "the-cost-of-scaling",
@@ -283,17 +274,17 @@
     },
     {
      "kind": "story",
-     "title": "VW adds custom silicon to an already-bloated tech strategy",
-     "date": "2026-12-11",
-     "source": "Automotive World",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1VidVkyM3J0dWM5RE40QmRoWkI1cFdrU2U0T2tXdDhZeGdHZ3JpVEtwNTRsRndzLTNrMEl3VkJqMjF2T1JwZ2JTVWR3TDZ6aF9SNkdRS3dnZUdCMEhqVk4xWWZJYTdRMVRmbkwtUG5vY1VUQm1FTzhDTzBIMnBKUWR1UzFvVlFRb3JnbFZETDV0OEVtR0RIYzlwRlJCZmMwemc?oc=5"
+     "title": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
+     "date": "2026-12-16",
+     "source": "Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1RnWE9BbzB1MV9kS1pNYXF4dkNab0lvTEJhMThOeVd1dnY2Z2RvMndqeFZuNU43TjBBcTBXZHp5bGlzbWN2WTV6eklhOEkzR3AwMWhhMTh0UVdUNWozZEs3TFEtVnZQZ2tPcU8tS3E2M1FyRW1uS0J0d3otR3Ria050QU1ZckNHMUxGRkRXYkxaQ0FOdi0zemlSd0ZONWhXZjc4?oc=5"
     },
     {
      "kind": "story",
-     "title": "The Evolution of AI Compute Infrastructure: Custom Silicon and Next-Generation Connectivity",
-     "date": "2026-12-11",
-     "source": "ELE Times",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSnVoLWtCSVZYdnNOVjRiQWh2aWZFbTk1ZnZDeS1xRnJESmRfVTg4STVNcDRGMUg4OGE3TUhzR0l4bjc5Znd3dXROTWkzTDB3SjdvQTFJZEJMZ19GdUVTb181Z3pRdWVKRVNhdU9nUi1ITkJwQ2dfb0szMU9Lb0xvcDlYbzk5cHNhMTZJZ2RTLXNkQzhMVXRva3AtTzVQYlA1R0lELVlqVDR2VTYyTHA2VFZKOEo?oc=5"
+     "title": "Hygon Unveils AI Accelerator to Rival Nvidia's Product",
+     "date": "2026-12-15",
+     "source": "www.citynewsservice.cn",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUxUZEdjOVFuNXNISXZlczFjZmROZUlGcWYxUTBMel9HVFZEOGZxbGYyNTE4bTIyWENueXNOcDRtODFXRGpPOW1sZTRYTFpIeFpYRF85N01rY1B2SkVid01odWMyM1QyVVcxbDlEWmdiZ1BDbVpXYmtCTUU4TXlRVUpqakN1U3lTSlMxa0NvRlRmZlRiN2E5bnJodllmTmNSQi1KTW92RHN0S3RYVm9hUzNOTmNsZjV3c0FPVG83VQ?oc=5"
     },
     {
      "kind": "story",
@@ -441,17 +432,17 @@
     },
     {
      "kind": "story",
+     "title": "TSMC market share rises to 74%",
+     "date": "2026-12-13",
+     "source": "Taipei Times",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "TSMC to invest $100B more in US chip infrastructure",
      "date": "2026-12-05",
      "source": "Silicon Angle",
      "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
-    },
-    {
-     "kind": "story",
-     "title": "Meta Nears Deal with Google's Crux AI to Lease 375 MW of TPU Capacity; Nvidia Faces Fresh Competition",
-     "date": "2026-12-03",
-     "source": "Kotak Neo",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSlc0NHEyS1A1UlBtVUZjTWgyMXJWMWNZX3dXdGZTSkE4TDgyLWRWTFV1V1dOX3IzZFljLXZna0NpZjVaX3A4c0lwbFI4UEFjb21xcC0yRW0zaFd4cTlpUlh1Vjkzell4azctOWpGaDdQR0lfWW5aSDRGd1dBT0luVDNIeUltdHJWNkZUQWl3bjdGNXk0OXIxVlFlNXZtVEtzekU4bTIzQjdCYVF4cTl1V2hlRnQyZw?oc=5"
     }
    ],
    "lesson": "Foundries make money by selling wafers, the thin silicon disks that become chips. A wafer is counted in units called \"wafers sold\"; each wafer contains many die, the individual chips. The price per wafer depends on the process node (the size of transistors) and the volume the customer orders.\n\nCapacity utilization measures how much of a fab’s total production time is actually used for paying work. A fab that runs at 90 % utilization spreads its fixed costs—clean‑room space, expensive lithography tools—over more wafers, lowering the average cost per wafer. When utilization falls, the same fixed costs are spread over fewer wafers, squeezing profit.\n\nMargin compression occurs when competition forces the price per wafer down while the fab’s costs stay high. This is common in the pure‑play foundry market, where many customers (fabless companies) shop around for the lowest price. The fab must keep yields high and cycle time short to protect margins.\n\nThe industry split into two roles in the 1990s. Integrated device manufacturers (IDMs) own both design and fabrication. Fabless firms design chips but outsource production to pure‑play foundries, which own no designs themselves [Semiconductor fabrication plant - Wikipedia]. For example, Nvidia contracts TSMC to produce its AI GPUs; TSMC sells the wafers, while Nvidia focuses on design and market.\n\nProfit therefore lives in the spread between wafer price and the fully‑absorbed cost of running the fab at high utilization. Managing capacity, yields, and pricing is the core of the foundry profit model.",
@@ -524,10 +515,10 @@
     },
     {
      "kind": "story",
-     "title": "VW adds custom silicon to an already-bloated tech strategy",
-     "date": "2026-12-11",
-     "source": "Automotive World",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV1VidVkyM3J0dWM5RE40QmRoWkI1cFdrU2U0T2tXdDhZeGdHZ3JpVEtwNTRsRndzLTNrMEl3VkJqMjF2T1JwZ2JTVWR3TDZ6aF9SNkdRS3dnZUdCMEhqVk4xWWZJYTdRMVRmbkwtUG5vY1VUQm1FTzhDTzBIMnBKUWR1UzFvVlFRb3JnbFZETDV0OEVtR0RIYzlwRlJCZmMwemc?oc=5"
+     "title": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
+     "date": "2026-12-16",
+     "source": "Seoul Economic Daily",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1RnWE9BbzB1MV9kS1pNYXF4dkNab0lvTEJhMThOeVd1dnY2Z2RvMndqeFZuNU43TjBBcTBXZHp5bGlzbWN2WTV6eklhOEkzR3AwMWhhMTh0UVdUNWozZEs3TFEtVnZQZ2tPcU8tS3E2M1FyRW1uS0J0d3otR3Ria050QU1ZckNHMUxGRkRXYkxaQ0FOdi0zemlSd0ZONWhXZjc4?oc=5"
     }
    ],
    "lesson": "The *market share* of a chip maker is the slice of total sales it controls.  In 2026 Nvidia holds the biggest slice of the AI‑accelerator market, followed by Broadcom, AMD, Marvell and Astera Labs, according to a recent ranking of AI‑accelerator leaders [kalkine.ca].  The *technology node race* is the competition to produce chips on ever‑smaller process geometries – measured in nanometers – because smaller nodes give higher performance and lower power.  A new node usually requires a brand‑new fab, because the equipment to outfit a fab for the latest node is far more expensive than older generations and cannot be retro‑fitted easily [Semiconductor fabrication plant - Wikipedia].\n\nA *dominant player* is the company that consistently leads the node race and captures the most market share.  Nvidia’s H100 and B200 GPUs, built on the latest node, are in such high demand that rental prices have spiked this year [Yahoo Finance].  That price pressure shows Nvidia’s dominance and also signals that rivals must invest heavily to catch up.\n\nThe *innovation cycle* is the repeatable loop of research, design, fab construction, and product launch.  AMD illustrates a different strategy: it bets on chiplet flexibility, stitching together smaller dies to create custom AI silicon without waiting for a full‑node jump [digitimes].  This lets AMD stay competitive while the massive capital spend of a new fab is delayed.\n\nComparing strategies, Nvidia pushes the fastest node and captures premium market share; AMD leverages modular design to reduce fab risk; Broadcom and Marvell focus on integration with existing data‑center ecosystems.  The winner of the current hardware competition is the firm that can align its innovation cycle with the node race while keeping enough cash to build or access the needed fab capacity.",
