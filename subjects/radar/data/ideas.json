@@ -1,5 +1,44 @@
 [
   {
+    "id": "i-20261216-injectable-antibiotic-amr-surveillance-dashboard",
+    "t": "Injectable Antibiotic AMR Surveillance Dashboard",
+    "what": "Create a real‑time dashboard that aggregates AMR data from point‑of‑care device studies, AI‑driven workshops, and national surveillance reports to track resistance patterns in injectable antibiotics. Offer alerts and trend analytics to manufacturers, hospitals, and policymakers.",
+    "why": "The surge of stories on antimicrobial resistance—including the Dec 15 point‑of‑care device research, the Dec 14 international AI workshop, and multiple Dec 10–12 AMR surveys—highlights urgent demand for actionable resistance intelligence for injectables.",
+    "sectors": [
+      "Pharmaceuticals",
+      "Healthcare Analytics",
+      "Public Health",
+      "Regulatory Affairs"
+    ],
+    "at": "2026-12-16"
+  },
+  {
+    "id": "i-20261216-market-impact-modeling-for-new-fda-approved-inject",
+    "t": "Market Impact Modeling for New FDA‑Approved Injectable Biologics",
+    "what": "Develop a predictive model that quantifies how recent FDA approvals of injectable biologics (ianalumab, CS2009, and ERZOFRI) will affect generic injectable market share, pricing, and pipeline opportunities. Use approval timelines, trial designs, and therapeutic areas to guide strategic positioning for generic manufacturers.",
+    "why": "FDA approvals reported on Dec 15 (ianalumab, rare‑disease therapy, paliperidone ER) signal shifting demand toward biologic injectables, creating a timely window to assess downstream effects on generic competition.",
+    "sectors": [
+      "Pharmaceuticals",
+      "Market Research",
+      "Regulatory Affairs",
+      "Clinical Research"
+    ],
+    "at": "2026-12-16"
+  },
+  {
+    "id": "i-20261216-injectable-hormonal-therapy-shortage-risk-service",
+    "t": "Injectable Hormonal Therapy Shortage Risk Service",
+    "what": "Launch a monitoring service that tracks global supply chain signals, regulatory notices, and patient impact reports for injectable hormonal therapies, providing early warnings of shortages. Integrate data from the Canada menopause drug shortage (Dec 13), the six‑month shortage extension (Dec 9), and best‑practice guidelines on shortage preparedness (Dec 10).",
+    "why": "Recent coverage of a menopause drug shortage in Canada and broader shortage preparedness articles underscore immediate risk for injectable hormone markets, presenting an opportunity to offer proactive risk mitigation to manufacturers and health systems.",
+    "sectors": [
+      "Pharmaceuticals",
+      "Supply Chain Management",
+      "Healthcare Providers",
+      "Regulatory Affairs"
+    ],
+    "at": "2026-12-16"
+  },
+  {
     "id": "i-20261209-pricing-deal-impact-tracker",
     "t": "Pricing Deal Impact Tracker",
     "what": "Build a weekly pricing index that compares UK generic injectable price changes against US reference pricing after the UK‑US drug pricing deal announced on 2026‑12‑08. Overlay the index with volume data to spot price‑sensitive therapeutic classes and forecast margin shifts.",

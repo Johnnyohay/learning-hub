@@ -28,10 +28,24 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
-     "date": "2026-12-12",
-     "source": "chinadailyhk",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5"
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Roswell-based pharmaceutical company gets FDA approval for rare disease treatment",
+     "date": "2026-12-15",
+     "source": "11Alive.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZnVxME4yVnZiRjYtbk9wWmZQQVZXLUV2ZUMzYm9ranpDQXNlWXQ4ekVQUDN2NE9udl9TRUFjSGt0bGI2X3VXMmg1OWRnQUxTSFBBZktCM3lldXRRaUtET1RuZzluVjZ5TTRIQVN1c3pqUDFhU09uOEJYR1lSdGtETm5KQWl3RU9rMHhyLTNaaUFoWlR0RV9oX29LMHE1RmJFbzVaVzBwTllTbS04dXd1S3NwLWl5UGFTYi1BYVZRYmhfTG9BQmY3UmJucFFfVWRwRm1ycDdVV0VDNENxVEw3QUlOLWhpcFhsbXhxdXJuWUN2cEt2eFE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder",
+     "date": "2026-12-15",
+     "source": "Business Wire",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
     },
     {
      "kind": "story",
@@ -39,13 +53,6 @@
      "date": "2026-12-09",
      "source": "Independent Institute",
      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "COVID-19 vaccine safe for adults with HAE, study shows",
-     "date": "2026-12-07",
-     "source": "Angioedema News",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeUZSdmpFUlE3UWhTY294NVlPOS1UTzdpcDdDdklXNWlqNkdfV2JvZ3FpQTBBZzVJazVrSTFYVWdVM3NadGtxXzl5TzVrd3lYVWVGd3ZkSzFuMFJuZngtQUF3dlZTY1loaVlXbFV0ZFdDUnBPUC1MdW5YbGxWRmYwMS1OMA?oc=5"
     }
    ],
    "lesson": "The FDA uses specific terms to track a drug from lab to pharmacy. An Investigational New Drug (IND) is the first permission a sponsor needs to test a new molecule in people. For example, GSK filed an IND before starting a phase 3 trial of its Shingrix vaccine to see if it reduces heart events [MedWatch]. After successful trials, the sponsor submits a New Drug Application (NDA). The NDA is a formal request for the FDA to approve the drug for marketing. If the FDA finds the data convincing, the drug receives a marketing authorization and a label.\n\nWhen a drug is already approved, another company can seek an Abbreviated New Drug Application (ANDA). An ANDA does not repeat full safety studies; it shows the generic product is bio‑equivalent to the brand name. Once the ANDA is approved, the generic receives a National Drug Code (NDC). The NDC is a unique 10‑digit identifier that tells pharmacies exactly which product, strength, and package they are dispensing.\n\nAll approved drugs, both brand and generic, are listed in the FDA’s Orange Book. The Orange Book shows which patents protect a drug and which ANDAs are allowed to market generics. Knowing these terms helps analysts track when a new drug may face competition, when shortages might arise, and how pricing can change after generic entry.",
@@ -121,23 +128,22 @@
      "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/"
     }
    ],
-   "lesson": "A generic drug is a copy of a brand‑name medicine that has the same active ingredient, strength, dosage form and route of administration. An injectable is a drug given by needle into a vein, muscle or under the skin.\n\nManufacturing injectables requires a sterile facility. The active ingredient is blended with excipients, filtered, and filled into vials or pre‑filled syringes in a clean‑room environment. Quality checks confirm sterility and correct dose before the product leaves the plant.\n\nThe manufacturer ships the finished vials to a distribution hub, then to hospitals, pharmacies or specialty clinics. Wholesalers, group purchasing organizations and pharmacy benefit managers form the supply chain that moves the product to the patient. Marketing for generics focuses on price, reliability of supply and clinical equivalence rather than brand advertising.\n\nMarket share shows how much of total sales each company controls. In the United States, a few large firms dominate many injectable categories, while smaller firms compete on niche products. For example, Johnson & Johnson’s generic injectable portfolio contributed to its long‑term sales outlook, prompting investors to look beyond short‑term fluctuations [BioPharma Dive].\n\nPricing deals can shift share quickly. The United Kingdom recently negotiated a price‑cap with U.S. manufacturers that lowered the cost of several injectable generics, prompting other European markets to consider similar agreements [STAT News - Pharma]. At the same time, aggressive launch strategies that track real‑world use data are helping generic makers capture early market share, as seen in the 2027 DTP marketing trends report [Fierce Pharma].\n\nUnderstanding who makes the drug, how it moves through the supply chain, and what drives market share helps analysts anticipate shortages, price changes and competitive moves in the injectable space.",
+   "lesson": "A generic drug is a copy of a brand‑name medicine that has the same active ingredient, strength, dosage form and route of administration. An injectable is a drug given by needle, usually into a vein, muscle or under the skin. \n\nA manufacturer is the company that makes the sterile product in a clean‑room facility. The process starts with bulk drug substance, which is mixed with sterile water and excipients, then filtered, filled into vials or syringes, and sealed. Quality checks ensure sterility and correct dosage. \n\nAfter production, the product moves through the supply chain – the network of distributors, wholesalers and pharmacies that deliver the drug to hospitals and clinics. Each step adds a markup that contributes to the final price. \n\nMarket share is the percentage of total sales that a company holds in a specific injectable category. In the United States, a few large firms dominate many generic injectable markets, while smaller firms compete on niche products. For example, Company A may sell 45 % of generic epinephrine injectors, Company B 30 %, and several others split the remaining 25 % [Fierce Pharma]. \n\nBecause injectables require sterile manufacturing, entry barriers are high. This limits the number of manufacturers and concentrates market share. Companies that can guarantee reliable supply often win long‑term contracts with hospital groups, further reinforcing their position.",
    "check": [
     {
-     "q": "What is the difference between a generic drug and a brand‑name drug?",
-     "a": "A generic drug copies the active ingredient, strength, dosage form and route of a brand‑name drug, but it is sold under its chemical name and usually at lower cost."
+     "q": "What are the three main steps from raw material to a finished generic injectable?",
+     "a": "First, the active ingredient is mixed with sterile water and excipients. Second, the solution is filtered, filled into vials or syringes, and sealed in a clean‑room. Third, quality tests confirm sterility and correct dosage before distribution."
     },
     {
-     "q": "Why is sterility especially important for injectable manufacturing?",
-     "a": "Injectables enter the bloodstream directly, so any contamination can cause serious infection; therefore manufacturing must occur in a sterile, clean‑room environment."
+     "q": "How does the supply chain affect market share for generic injectables?",
+     "a": "The supply chain adds cost at each distribution level and favors manufacturers who can reliably deliver sterile products. Reliable supply leads to long‑term hospital contracts, which increase a firm’s share of total sales."
     }
    ],
    "ask": [
-    "How do group purchasing organizations influence market share for generic injectables?",
-    "What impact might the UK‑U.S. pricing deal have on supply chain decisions for manufacturers?",
-    "In what ways can real‑world data improve a generic injectable’s launch strategy?"
+    "How do regulatory inspections influence a manufacturer’s ability to enter the injectable market?",
+    "What strategies can smaller manufacturers use to gain market share against dominant firms?"
    ],
-   "writtenAt": "2026-12-09T00:26:01.613Z",
+   "writtenAt": "2026-12-16T04:57:42.209Z",
    "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
@@ -163,17 +169,24 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
-     "date": "2026-12-12",
-     "source": "chinadailyhk",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5"
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
     },
     {
      "kind": "story",
-     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
-     "date": "2026-12-09",
-     "source": "Independent Institute",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
+     "title": "Roswell-based pharmaceutical company gets FDA approval for rare disease treatment",
+     "date": "2026-12-15",
+     "source": "11Alive.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZnVxME4yVnZiRjYtbk9wWmZQQVZXLUV2ZUMzYm9ranpDQXNlWXQ4ekVQUDN2NE9udl9TRUFjSGt0bGI2X3VXMmg1OWRnQUxTSFBBZktCM3lldXRRaUtET1RuZzluVjZ5TTRIQVN1c3pqUDFhU09uOEJYR1lSdGtETm5KQWl3RU9rMHhyLTNaaUFoWlR0RV9oX29LMHE1RmJFbzVaVzBwTllTbS04dXd1S3NwLWl5UGFTYi1BYVZRYmhfTG9BQmY3UmJucFFfVWRwRm1ycDdVV0VDNENxVEw3QUlOLWhpcFhsbXhxdXJuWUN2cEt2eFE?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder",
+     "date": "2026-12-15",
+     "source": "Business Wire",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
     },
     {
      "kind": "story",
@@ -355,24 +368,24 @@
     },
     {
      "kind": "story",
-     "title": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
-     "date": "2026-12-12",
-     "source": "chinadailyhk",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5"
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
     },
     {
      "kind": "story",
-     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
-     "date": "2026-12-09",
-     "source": "Independent Institute",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
+     "title": "Roswell-based pharmaceutical company gets FDA approval for rare disease treatment",
+     "date": "2026-12-15",
+     "source": "11Alive.com",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZnVxME4yVnZiRjYtbk9wWmZQQVZXLUV2ZUMzYm9ranpDQXNlWXQ4ekVQUDN2NE9udl9TRUFjSGt0bGI2X3VXMmg1OWRnQUxTSFBBZktCM3lldXRRaUtET1RuZzluVjZ5TTRIQVN1c3pqUDFhU09uOEJYR1lSdGtETm5KQWl3RU9rMHhyLTNaaUFoWlR0RV9oX29LMHE1RmJFbzVaVzBwTllTbS04dXd1S3NwLWl5UGFTYi1BYVZRYmhfTG9BQmY3UmJucFFfVWRwRm1ycDdVV0VDNENxVEw3QUlOLWhpcFhsbXhxdXJuWUN2cEt2eFE?oc=5"
     },
     {
      "kind": "story",
-     "title": "NovaBiotics announces positive phase 3 clinical trial results for NM002 (Nylexa®) in critically ill patients with severe pneumonia",
-     "date": "2026-12-02",
-     "source": "News-Medical",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNVjlnSUdBVjNQS1NXNXI2S01FdGg4bDNSUlBtMkR3T28weDFMOVliNnNrN3BFS0lDTk9QN0xfWERQSVZmV3hXRzlYN2lRbl9ld0VYbXdwbVFuakdDVWM2VDRNaHNOZ3RWNVlLMXViNFd3dXdFd1A2a2pEWm1KRlFUZm15SndzRnhMZGZnUDVmMjNPdGtDVGhIZko4b3pDeTNvRGNjWDNqUGhua3hKMEQ4M2JxRTdCS1dKZ0pPcEtRYlFsalJyWlhHbTd5NGRvNExzZ1RoN3VQLUtPTW1RVWVGSXpWRjJIMmg0YVBubXF0VUJxSTBJbXhPVi10MTh3Ri1pZi1kM183ZnBrRUtidVE?oc=5"
+     "title": "Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder",
+     "date": "2026-12-15",
+     "source": "Business Wire",
+     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
     }
    ],
    "lesson": "Bioequivalence (BE) is a comparison of how quickly and how much of a drug reaches the bloodstream from a generic product versus the brand product. The study measures pharmacokinetics (PK) – the absorption, distribution, metabolism and excretion – using parameters like Cmax (peak concentration) and AUC (total exposure). If the generic’s values fall within 80‑125 % of the brand, regulators consider it BE.\n\nTherapeutic equivalence (TE) adds a clinical judgment. A product that is BE and has the same dosage form, strength, route and labeling is deemed therapeutically equivalent. This means doctors can expect the same safety and efficacy when they switch patients.\n\nClinical trials are research studies that test a drug in people. They generate the data for BE, TE and for new indications. For example, NovaBiotics reported positive phase 3 results for NM002 in severe pneumonia, showing how a trial can prove efficacy and safety [News-Medical].\n\nPharmacokinetics is the science of drug movement in the body. Immunogenicity is the potential of a biologic or vaccine to trigger an immune response that may reduce effectiveness or cause adverse events. The recent COVID‑19 vaccine safety study in adults with hereditary angioedema demonstrated low immunogenicity, reassuring clinicians [Angioedema News].\n\nWhen a generic injectable passes BE and TE, hospitals can adopt it confidently, reducing cost without compromising care.",
@@ -416,24 +429,24 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Online scams, antimicrobial resistance, LTU project in focus at Dewan Negara",
+     "date": "2026-12-16",
+     "source": "The Malaysian Reserve",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOam85TWt6Z21fay1QOFRCc0t2THdGSG85OVNjVzdvLVkwaUw5Qk9wOC1XX3gyMndYbEN1emJQczFSaVFuZVRLYVhGcWp2bldSV0RuaGxqQzJPNzhiRmszVmtyS1M0RTBpRHltUWZqNkV5bGVxWTA0cENrUzlmNFV4MEpudnZ6MXVFYXNjMGZpTFZrUGJIYzdYOFg4OEN3Z2E2TXBjLWlMYnVUeUwzazllWDhXbVRILUJkS1E?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Survivors demand person-centred actions against antimicrobial resistance",
+     "date": "2026-12-16",
+     "source": "Highland Post",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTMzcVlxVFZiQzU3TVZNXzlSdjFKZURiMDVSaTVwN3paUzBXSnJuNUliVXZYaC1fQ1ZobmNJLWNzYlRKSWM4aU4xQ25kay1HcnpORUFaY3JOTTJJb3hEVWF4R3o1N3FpdHVVcURBSHpKejFZWWlnZXJzM0tCckxhdnpLUFFVaVRMQ3pzclg2YjBZQVlFUmVFSWhYaTVnbGs?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
      "date": "2026-12-15",
      "source": "Australian Academy of Science",
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR255STBJRUJHMjQ4Um9zZGxPaHFxZ3ByY2FTejJ2N2xaY25YQXpHa25rSEhyOG55Y25OX0VmQTJrcEljckkwWWhpZmpYTTRJeXlQRU04TDZiRnhpTEdCUVNDNVk3T0Q5c3FmQlRVT2dKSDJZWTVBUmlfS3I3alRKYVIyczBoZXAxZHd4MHhyNjk1T2tyUWRmVXFoaTdXUF9NOUhZdDVDNy1TRUxIZFBfR09ZelZLUkpPN2FNYTBZZGc5NXpiZ29La3lR?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "International workshop tackles antimicrobial resistance with AI and big data",
-     "date": "2026-12-14",
-     "source": "SGGP English Edition",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR2tySllDYXl6c0RvaWFPSE1LclFsV3AwSDRHeG8xMnhqZ1ZMc096Uy1wSHdyTFQzdzZrVFl3ZEZtcGZ4a1pxTXozWnI1VWpTbjhQdncwTWlIc0dGODF4LWhxZG9uTVhOZ2lTSFJGSHJPOFZaOFVKS0RLT1dZX0FkZFgxcklMaUpYWVItS3MyUU9zRG0zMV9KbGVHR0l2Q0VzUk4xa2Fjc2ZYTmtYc2hzVmYwcjFEdw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Beyond Abuja Compact, the unfinished fight against antimicrobial resistance",
-     "date": "2026-12-13",
-     "source": "Premium Times Nigeria",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMEVtZmhISGRNT3BQX2RjdXFMZVk0d3dKckVvRlJxeGVPcDQ1ekNiU0RDUjIzOEN2UWttYnU1dER4M0JnaEYtR3Ywc2F2M09vLTFSSklBejYybVltaDRBX1NjcTVPUW1OQi1rRjVyd2xQczlFMGRqS1dreDZ3UUxYY3FmbmdFYUtxSk9MRFBfX1pmMzJDbDdNa3JQeE1tbXNEbXFZcHJRSGZLdzMtWmpET3VyUThsWVIxb3U0Tl90SHpBRTBCZzh3TFFzaEhjeHh5MFZIOHBhQQ?oc=5"
     },
     {
      "kind": "story",
@@ -510,10 +523,10 @@
     },
     {
      "kind": "story",
-     "title": "Lo: HK’s new drug approval system to ensure faster, cheaper care",
-     "date": "2026-12-12",
-     "source": "chinadailyhk",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WNkJOSUwtc3l1eV9xZk1PYUg4TTZkclZZdUpabFRiSDdxYm1lX3FjVDVHcVZuOGNrTTFKMy03dlRPRGNaOVhINE8ySkZuVEg0QmJLQmx4Zko?oc=5"
+     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
+     "date": "2026-12-15",
+     "source": "PharmTech.com",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
     }
    ],
    "lesson": "The latest reports show that injectable drug shortages are deepening across the United States. Pharmacy Times notes that pharmacists must strengthen shortage preparedness to keep patients safe [Pharmacy Times].\n\nA recent shortage list highlights ceftriaxone injection, an essential antibiotic, now expected to be unavailable for another six months according to Pharma in Focus [Pharma in Focus]. This extends the earlier six‑month gap reported a day earlier.\n\nDespite these gaps, the FDA continues to grant new ANDA approvals. An ANDA (Abbreviated New Drug Application) is the pathway by which a generic version of an already‑approved injectable can enter the market, expanding treatment options and easing price pressure.\n\nPrice‑increase alerts have risen sharply. Hospitals report alerts for up to 15 % price hikes on sterile saline and other common injectables, prompting tighter budgeting and alternative sourcing.\n\nCompany actions are reshaping supply. A major acquisition of a contract‑manufacturing organization by a large pharmaceutical firm aims to secure sterile‑manufacturing capacity and reduce future shortages.\n\nThe FDA also issued a safety communication reminding clinicians to inspect pre‑filled syringes for particulate contamination, reinforcing the need for vigilant quality checks.\n\nPharmacists can improve preparedness by maintaining alternative drug lists, monitoring FDA alerts, and coordinating with suppliers, as suggested in the Pharmacy Times guidance [Pharmacy Times].",

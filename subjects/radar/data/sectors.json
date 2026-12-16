@@ -2,14 +2,14 @@
   {
     "id": "approvals",
     "heat": 5,
-    "state": "Hong Kong has introduced a new drug approval system aimed at speeding up and reducing the cost of bringing medicines to market. The system, overseen by the Department of Health, is expected to cut approval times and lower costs, though specific figures were not disclosed. The article also highlights concerns about the welfare costs of mandatory FDA approval in the United States, noting that it can delay drug availability and increase costs, but no concrete numbers were provided.",
-    "money": "Key numbers: No specific cost savings or financial figures were reported for Hong Kong’s new system, and the U.S. article did not provide exact monetary estimates for the welfare costs of mandatory FDA approval.",
-    "watch": "Watch for the official rollout schedule of Hong Kong’s new approval framework and any forthcoming data on its impact on approval times and costs. In the U.S., monitor policy debates and potential reforms to the FDA approval process that could alter the welfare cost narrative.",
-    "briefedAt": "2026-12-13T02:34:10.084Z"
+    "state": "Hong Kong has launched a new drug approval system overseen by the Department of Health, aimed at speeding approvals and reducing costs, though specific metrics are not yet disclosed. In the U.S., the FDA approved Ianalumab, a B‑cell biologic, signaling increased demand for manufacturing capacity. A Roswell‑based company also received FDA approval for a rare disease treatment, and Luye Pharma secured supplemental NDA approval for ERZOFRI® (paliperidone palmitate), expanding maintenance dosing options for schizophrenia and schizoaffective disorder. A new law passed on December 13 added $6 billion in funding to accelerate FDA approvals for medical devices and pharmaceuticals.",
+    "money": "Key numbers: $6 billion in new funding to speed FDA approvals; no other monetary figures were reported in the recent approvals.",
+    "watch": "Watch for the official rollout schedule of Hong Kong’s new approval framework, the impact of the $6 billion funding on FDA throughput, and any forthcoming data on capacity demands following the Ianalumab approval.",
+    "briefedAt": "2026-12-16T04:57:15.510Z"
   },
   {
     "id": "shortages",
-    "heat": 5,
+    "heat": 4,
     "state": "Diazepam injection and aspirin suppository shortages persist, with patients rationing pain relief as reported by ASHP. A malaria drug shortage continues to affect rural areas in Edo State, per AIT LIVE. A Pharma in Focus report indicates a drug shortage has been extended another six months, while Pharmacy Times notes pharmacists are strengthening preparedness and offering alternatives. Trinidad Express reports no drug shortage for a different product, but that does not resolve the current shortages.",
     "money": "No monetary figures reported in the stories.",
     "watch": "Monitor supply chain interventions, new supply announcements, and pharmacists’ alternative recommendations for diazepam, aspirin, and other injectable generics.",
@@ -25,7 +25,7 @@
   },
   {
     "id": "clinicalevidence",
-    "heat": 1,
+    "heat": 3,
     "state": "A recent study published on 2026-12-07 found that the COVID‑19 vaccine is safe for adults with hereditary angioedema (HAE). GSK announced on 2026-12-04 that it is launching a phase‑3 trial of the Shingrix vaccine to assess its impact on cardiovascular events. NovaBiotics reported on 2026-12-02 that its phase‑3 trial of NM002 (Nylexa®) in critically ill patients with severe pneumonia yielded positive results.",
     "money": "No financial figures were disclosed in these reports. The studies did not provide cost or reimbursement data.",
     "watch": "Watch for regulatory review of the HAE safety data and potential labeling changes, GSK’s enrollment progress and interim results from the Shingrix cardiovascular trial, and NovaBiotics’ submission for approval and possible market launch.",
@@ -41,11 +41,11 @@
   },
   {
     "id": "antimicrobialresistance",
-    "heat": 4,
-    "state": "AIIMS doctors report rising antimicrobial resistance in newborns, with treatment failures increasing in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring misuse in primary care. Nigeria has 75 countries registered for the upcoming AMR summit, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project to tackle AMR in Nigeria, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
-    "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Nigeria; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths per year attributed to AMR; SEK 36 million research investment in Gothenburg.",
-    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy.",
-    "briefedAt": "2026-12-15T08:16:49.973Z"
+    "heat": 3,
+    "state": "AIIMS doctor in Delhi reports rising antimicrobial resistance in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring misuse in primary care. Nigeria has 75 countries registered for its upcoming AMR summit, and President Tinubu has ordered annual AMR reporting from ministers; the UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
+    "money": "75 countries registered for the Nigeria AMR summit, and the UK has committed £3 million to a project in Abuja; Africa has 1.4 % laboratory testing capacity in 14 countries, with over 1 million deaths annually attributed to AMR, and a SEK 36 million research investment in Gothenburg.",
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy; also monitor the outcomes of the Malaysia online‑scam crackdown, the survivors’ demand for person‑centred actions, the new Asia‑Pacific research fund, and the adoption of point‑of‑care devices and AI‑driven workshops.",
+    "briefedAt": "2026-12-16T04:57:40.693Z"
   },
   {
     "id": "markettrends",
