@@ -128,5 +128,38 @@
       "competitivelandscape"
     ],
     "ref": "u-20261214-us-data-center-capacity-may-fall-short-of-ai-chip-"
+  },
+  {
+    "id": "c-20301231-oracle-ai-data-center-build-out-fully-funded-throu",
+    "d": "2030-12-31",
+    "approx": true,
+    "title": "Oracle AI data‑center build‑out fully funded through FY2030",
+    "why": "Shows long‑term capital commitment to AI infrastructure, sustaining chip demand",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "ref": "u-20261216-oracle-says-ai-data-center-build-out-is-fully-fund"
+  },
+  {
+    "id": "c-20311215-laser-chip-demand-to-reach-4-95-billion-units-by-2",
+    "d": "2031-12-15",
+    "approx": true,
+    "title": "Laser chip demand to reach 4.95 billion units by 2031",
+    "why": "Indicates massive growth for laser‑based photonic components used in AI data‑center optics",
+    "sectors": [
+      "supplychainlogistics"
+    ],
+    "ref": "u-20261216-trendforce-ai-drives-significant-growth-in-laser-c"
+  },
+  {
+    "id": "c-20311215-20-fold-rise-in-ai-data-center-laser-chip-demand-p",
+    "d": "2031-12-15",
+    "approx": true,
+    "title": "20‑fold rise in AI data‑center laser chip demand projected by 2031",
+    "why": "Highlights a ten‑times surge in component needs, stressing supply‑chain capacity and equipment demand",
+    "sectors": [
+      "supplychainlogistics"
+    ],
+    "ref": "u-20261216-trendforce-forecasts-20-fold-rise-in-ai-data-cente"
   }
 ]

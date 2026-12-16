@@ -13,7 +13,7 @@
     "aliases": [
       "Taiwan Semiconductor Manufacturing Company"
     ],
-    "latest": "2026-12-14: TSMC reportedly plans 10% mature-node wafer price hike next quarter"
+    "latest": "2026-12-16: Google TPU v10 Could Be MediaTek’s First Test Case For Mixing Intel EMIB With TSMC CoWoS, Giving Google A Second Packaging Source"
   },
   {
     "id": "asml",
@@ -43,7 +43,7 @@
     "aliases": [
       "Intel Corporation"
     ],
-    "latest": "2026-12-11: Applied Materials and Intel: Accelerating Chipmaking Innovations for AI-Driven Computing"
+    "latest": "2026-12-16: Google TPU v10 Could Be MediaTek’s First Test Case For Mixing Intel EMIB With TSMC CoWoS, Giving Google A Second Packaging Source"
   },
   {
     "id": "nvidia",
@@ -73,7 +73,7 @@
     "aliases": [
       "Samsung Foundry"
     ],
-    "latest": ""
+    "latest": "2026-12-16: Samsung Google TPU Chip Partnership Talks Explained"
   },
   {
     "id": "sk-hynix",
@@ -148,7 +148,7 @@
     "aliases": [
       "Applied Materials Inc."
     ],
-    "latest": "2026-12-15: Applied Materials Chip Products President Raja Gets Awards"
+    "latest": "2026-12-16: Applied Materials India brings in 150 apprentices to build semiconductor talent pipeline"
   },
   {
     "id": "kla",
@@ -508,7 +508,7 @@
     ],
     "about": "Technology conglomerate that designs and licenses custom silicon for AI and cloud infrastructure, including TPU and other accelerators.",
     "aliases": [],
-    "latest": "2026-12-08: Google exploring potential data center build in Delaware County as residents raise concerns",
+    "latest": "2026-12-16: Samsung Google TPU Chip Partnership Talks Explained",
     "addedAt": "2026-12-10T01:19:13.404Z"
   },
   {
