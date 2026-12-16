@@ -1,5 +1,83 @@
 [
   {
+    "id": "u-20261216-lg-innotek-bets-3-trillion-won-on-chip-substrates-",
+    "d": "2026-12-16",
+    "title": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
+    "body": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "LG Innotek Bets",
+      "AI Accelerator Market"
+    ],
+    "src": {
+      "t": "Seoul Economic Daily",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1RnWE9BbzB1MV9kS1pNYXF4dkNab0lvTEJhMThOeVd1dnY2Z2RvMndqeFZuNU43TjBBcTBXZHp5bGlzbWN2WTV6eklhOEkzR3AwMWhhMTh0UVdUNWozZEs3TFEtVnZQZ2tPcU8tS3E2M1FyRW1uS0J0d3otR3Ria050QU1ZckNHMUxGRkRXYkxaQ0FOdi0zemlSd0ZONWhXZjc4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "LG Innotek Bets",
+      "AI Accelerator Market"
+    ]
+  },
+  {
+    "id": "u-20261216-rebellions-ceo-says-japan-europe-seek-korean-ai-ch",
+    "d": "2026-12-16",
+    "title": "Rebellions CEO Says Japan, Europe Seek Korean AI Chips Amid Nvidia GPU Shortage",
+    "body": "Rebellions CEO Says Japan, Europe Seek Korean AI Chips Amid Nvidia GPU Shortage",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "Supply Shock",
+    "companies": [
+      "NVIDIA",
+      "GPU"
+    ],
+    "src": {
+      "t": "THE ELEC, Korea Electronics Industry Media",
+      "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rLTVzcHR2SkVpRkh5QVBWUEJhUi1adUxMTTlXX3ZVSTFHZUNHT1F6SmVzdGYwbkRGRC13X1Z6S3BGNU5tRnpSZE8ycGR3SUZPaTZzQnQtZzVxYlkyNnlZVWpqei0zam8?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "GPU"
+    ]
+  },
+  {
+    "id": "u-20261216-morgan-stanley-favors-broadcom-avgo-as-custom-chip",
+    "d": "2026-12-16",
+    "title": "Morgan Stanley Favors Broadcom (AVGO) as Custom Chip Demand and New Customers Increase",
+    "body": "Morgan Stanley Favors Broadcom (AVGO) as Custom Chip Demand and New Customers Increase",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Broadcom",
+      "Morgan Stanley Favors Broadcom",
+      "AVGO"
+    ],
+    "src": {
+      "t": "FXLeaders",
+      "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQlZYb3dadVRtTk9wc2dpaTg2ajVFTW9DOTcwNkUyRmFkWFpvVkFPX1ZRSGotWDdGemVndVhxYnFCeWZqRXVMelZWM3FNM0xud3BkSDNjSzRmbUtXWVdidUh4TGNPTWVLd1Y5V0xFeFUyLWt3Zm5rRDI1TjR0aGphOGdBT3ZxeW1jTzljNmc5eEpyLUpfLXBpeExWTGtEOU9Ob2U3YllEOGxlYXBBT1NMQnZYWU9NTGZZbXA3TXRkU1VWNHJzWHc?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "Morgan Stanley Favors Broadcom",
+      "AVGO"
+    ]
+  },
+  {
     "id": "u-20261215-without-trumpf-s-lasers-there-would-be-no-asml-euv",
     "d": "2026-12-15",
     "title": "Without TRUMPF’s lasers, there would be no ASML EUV machines",
@@ -69,6 +147,99 @@
     "auto": true,
     "orgs": [
       "Center"
+    ]
+  },
+  {
+    "id": "u-20261215-hygon-unveils-ai-accelerator-to-rival-nvidia-s-pro",
+    "d": "2026-12-15",
+    "title": "Hygon Unveils AI Accelerator to Rival Nvidia's Product",
+    "body": "Hygon Unveils AI Accelerator to Rival Nvidia's Product",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "www.citynewsservice.cn",
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUxUZEdjOVFuNXNISXZlczFjZmROZUlGcWYxUTBMel9HVFZEOGZxbGYyNTE4bTIyWENueXNOcDRtODFXRGpPOW1sZTRYTFpIeFpYRF85N01rY1B2SkVid01odWMyM1QyVVcxbDlEWmdiZ1BDbVpXYmtCTUU4TXlRVUpqakN1U3lTSlMxa0NvRlRmZlRiN2E5bnJodllmTmNSQi1KTW92RHN0S3RYVm9hUzNOTmNsZjV3c0FPVG83VQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "Nvidia"
+    ]
+  },
+  {
+    "id": "u-20261215-applied-materials-chip-products-president-raja-get",
+    "d": "2026-12-15",
+    "title": "Applied Materials Chip Products President Raja Gets Awards",
+    "body": "Applied Materials Chip Products President Raja Gets Awards",
+    "why": "This sector shows the upstream suppliers that control the tools needed to make chips.",
+    "sectors": [
+      "equipmentmaterials"
+    ],
+    "type": "News",
+    "companies": [
+      "Applied Materials"
+    ],
+    "src": {
+      "t": "StockTitan",
+      "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR0I4bXZEX1NCdmFra3V3WFhEcWtncjdIbXYtVGdsVnFpT2Z2Zy1rOV9zNUJlSUVid1lvWGZtRnppOEZLMXlSNzNYdmJqS2p3ZmlqTmNMLTJZanpMTUJraVllNWVXZ3k4OThRNGtDRVBJN1RkQTNiMFo1TjZsTkJJQ0Q0WFNCcWpyaU54dDV4dmY1a2JIQU9HZXY2N21neEVaM1dic0ZEbXZiV0x2RDRvN0F2alBtb00wdEE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "Applied Materials Chip Products"
+    ]
+  },
+  {
+    "id": "u-20261215-cargo-theft-value-jumps-55-amid-ai-chip-demand",
+    "d": "2026-12-15",
+    "title": "Cargo Theft Value Jumps 55% Amid AI Chip Demand",
+    "body": "Cargo Theft Value Jumps 55% Amid AI Chip Demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "PYMNTS.com",
+      "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRi0yUU5yLThkajJ1UnNzNW1kNFptcTBwZ05ERzRka3BCZ1NDc3ZMY2pvY0kzTDY4YzR3VENEeVlkQ1NPQTRPY05UWVFPdXEzYjU3LUVLUDg4S2pkVUoxSmp0UVlPQTJadmtKTUcyS1dnN0pDMFNOQVZaNkZBZEJ6OEp6bzZtNjY3cXpacll4VVNha3Vud1E?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261215-data-center-build-outs-are-really-slowing-down-aft",
+    "d": "2026-12-15",
+    "title": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+    "body": "Data Center Build-Outs Are “Really Slowing Down” After the Midterms, per Dan Niles. Nvidia Feels It First",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Data Center"
+    ],
+    "src": {
+      "t": "TIKR.com",
+      "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZlRFcGNVdTB5QmJLSTd4Szc1QmpjRFJ6blFlVlhfT0E4Y0M1OWJlZGxERDc3bXo3S1BGX2JLMkk0eV9GN25DNkZ4SnA5ZHdrNnhxQ0xVaXZTUUp3ZXNIcnY5dUFKYU44dlh3Z3lHUnVxQi15QWo0ckpaMldaMDBmUHlNTENTTG14S08zQ2x1MXdHUWMwb3F0Sm1yS09ZRXlqZWxSRXVQN1lnRW50TmhGRTBSRFl4U0FJMnBESjJlSFYwaHdUWTc2VUNRN01PUGhXVEU5ZUx3V1BYQjgxdTZ0YnpkZlRqRDNJYnNBQzZHanZ6RmFVeldfbk90NEE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "Data Center"
     ]
   },
   {
@@ -373,6 +544,32 @@
     "orgs": []
   },
   {
+    "id": "u-20261214-asml-supplier-sindhauser-materials-removed-from-ch",
+    "d": "2026-12-14",
+    "title": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+    "body": "ASML Supplier Sindhauser Materials Removed From China Sanctions List",
+    "why": "This sector explains how political borders dictate who can access the world's best chips.",
+    "sectors": [
+      "geopoliticsexportcontrol"
+    ],
+    "type": "News",
+    "companies": [
+      "ASML",
+      "Sanctions"
+    ],
+    "src": {
+      "t": "marketscreener.com",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYUdQZm1GVnJSM3F5dWVneWwtdGRlMGVXODBLOUNPMXJjdjJRQmwtcUZHZFRpS1VqLU92d3Q0TEpxd05VXzQwSDYwVU9uX2pSTzk5N2c3dGJCYk5yRlMyaDBnSGY1ak15VTBPVWQxYUdVWG5melg4cVhwMEU3czZ6T2Z3UDI4c0ZXWDVtWXM5cUZhSk0zVlBTc1pZRk5fOHI2YU1jY1BlWkFoZlQ4OThzdjVUM2l3MVYxblFlbGdn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "ASML",
+      "Sanctions"
+    ]
+  },
+  {
     "id": "u-20261213-ai-chip-demand-drives-record-computer-price-increa",
     "d": "2026-12-13",
     "title": "AI chip demand drives record computer price increases",
@@ -391,6 +588,30 @@
     "addedAt": "2026-12-14T02:20:09.281Z",
     "auto": true,
     "orgs": []
+  },
+  {
+    "id": "u-20261213-tsmc-market-share-rises-to-74",
+    "d": "2026-12-13",
+    "title": "TSMC market share rises to 74%",
+    "body": "TSMC market share rises to 74%",
+    "why": "This sector tracks which players are actually winning the arms race for AI dominance.",
+    "sectors": [
+      "competitivelandscape"
+    ],
+    "type": "News",
+    "companies": [
+      "TSMC"
+    ],
+    "src": {
+      "t": "Taipei Times",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43SFdpaDRwNTVDYWVFRUhKWm9WazZKYmRwUmZIbzN2dG52SXJzVUhOS3g4bDhEbnJCLVBHTEp0NGxuSHc1cFRFVVdFd2hDSDhWOUQ5UW9uV1FmeF95Q25HSktQMVp2emhrU0QyRDBNSUF0dXlORFE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T04:56:08.547Z",
+    "auto": true,
+    "orgs": [
+      "TSMC"
+    ]
   },
   {
     "id": "u-20261212-ai-chip-demand-keeps-world-goods-trade-strong-desp",
