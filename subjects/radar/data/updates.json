@@ -46,6 +46,163 @@
     "orgs": []
   },
   {
+    "id": "u-20261216-antibiotics-vol-15-pages-1291-regional-antimicrobi",
+    "d": "2026-12-16",
+    "title": "Antibiotics, Vol. 15, Pages 1291: Regional Antimicrobial Resistance in Commercial Turkey Flocks from Central Hungary: Cross-Taxon Phenotypic Profiles and Production–Age-Stratum Comparisons",
+    "body": "Background/Objectives: Antimicrobial resistance in commercial turkeys is less well characterized than in other major poultry sectors.",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1291",
+      "q": "research"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-antibiotics-vol-15-pages-1289-rapid-phenotypic-ant",
+    "d": "2026-12-16",
+    "title": "Antibiotics, Vol. 15, Pages 1289: Rapid Phenotypic Antimicrobial Susceptibility Testing: Bridging Biological Principles and Clinical Practice",
+    "body": "Antimicrobial resistance presents a growing challenge to clinical microbiology, increasing the need for timely and reliable antimicrobial susceptibility testing (AST).",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1289",
+      "q": "research"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-xenon-pharmaceuticals-stocks-soar-23-8-after-depre",
+    "d": "2026-12-16",
+    "title": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+    "body": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "News",
+    "companies": [
+      "Xenon Pharmaceuticals"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": [
+      "Xenon Pharmaceuticals"
+    ]
+  },
+  {
+    "id": "u-20261216-xenon-pharma-x-nova2-phase-3-trial-for-azetukalner",
+    "d": "2026-12-16",
+    "title": "Xenon Pharma: X-NOVA2 Phase 3 Trial For Azetukalner Meets Primary Endpoint",
+    "body": "Xenon Pharma: X-NOVA2 Phase 3 Trial For Azetukalner Meets Primary Endpoint",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "News",
+    "companies": [
+      "Xenon Pharma"
+    ],
+    "src": {
+      "t": "Nasdaq",
+      "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjVGbnlocHh4blM2aXQ3dUlIaWduTjloQWItZkpIMXVUYkQ1bjN0dUx5LXJONlVaVkc3cFQxUjVtWERvWVVaLXRNazFubnl2aVJIQ25RQUJ0Qi03RnZoUlNJejNJYjRsbzlUeVJjSUoxdjNVdTVRdElMeVJsWnJ4eGk1SGl6T3ZSdWNMdEZLUjFLOHR5bl9BU0h6TEY3dUQtMnQ4?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": [
+      "Xenon Pharma"
+    ]
+  },
+  {
+    "id": "u-20261216-okyo-pharma-initiates-50-of-us-sites-in-phase-3-tr",
+    "d": "2026-12-16",
+    "title": "OKYO Pharma Initiates 50% of US Sites in Phase 3 Trial of Urcosimod for Neuropathic Corneal Pain",
+    "body": "OKYO Pharma Initiates 50% of US Sites in Phase 3 Trial of Urcosimod for Neuropathic Corneal Pain",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "News",
+    "companies": [
+      "OKYO Pharma"
+    ],
+    "src": {
+      "t": "Eyewire+",
+      "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWF9pb3BsTzhXRHBTRHNIdVp5X3JvZVNGbVNneXBpOXV3WkNkYXUweGZ4ZFR1TlJWQ2h6R0x3Q3NtRzBSQTJDTXM1bVl1ZTdhWXloUmlxeWdMMW1pWGR1OS1MOXVDb2xxOEtxSHlXNUpRVHJmM0R6YlgzZ3lmUmh5MXphQU0wcGV5T2U5VXVTQkFUOS15Nm5GYVdiX1NkY3RFX0ZjYWdLTTJudVEwSFVGTEE1X01HMkdZX3B2Rk1n?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": [
+      "OKYO Pharma"
+    ]
+  },
+  {
+    "id": "u-20261216-who-sounds-the-alarm-on-antimicrobial-resistance-t",
+    "d": "2026-12-16",
+    "title": "WHO sounds the alarm on antimicrobial resistance threat",
+    "body": "WHO sounds the alarm on antimicrobial resistance threat",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "World Health Organization",
+      "WHO"
+    ],
+    "src": {
+      "t": "Modern Ghana",
+      "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GRms1bWlEWVdfeWd0VnZOM09vMVF5UVRPbEZCamVjaXViRlNQeFpGc0ZfdzY4bm54NnFfdjFEdnJmeGF5Q2lZNGNiT0dKMHdXaUhFem5PWTRBdmoxU0hSVE44a293UdIBXEFVX3lxTE1WSjJaeU5KY0dHS3dOSXJxc19tVXM1UWswTUpuVnFWMVlTOTllRUF0azdfRjM5NWNfZnRwQTBlcm01QkJ2cjFiZUhWQ0prNTVwcS15TFcxbjZLaWhT?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": [
+      "WHO"
+    ]
+  },
+  {
+    "id": "u-20261216-ethiopia-mandates-antimicrobial-resistance-amr-tra",
+    "d": "2026-12-16",
+    "title": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing",
+    "body": "Ethiopia Mandates Antimicrobial Resistance (AMR) Training for Health Worker Licensing",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "ethiopiatoday.net",
+      "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZWtIaGlUU0FQNkowWDBZZUQybmFjMVNHNDhNVnRBZExrTzJ5NVZSdlVubW40REVuMWRpbmdUZUk0S0k4VlNOTEUxRU9iSE5SS095cHMzRkFMeTV1TXNKWlJieW8zeVFnc1Q2bGs4dXRiTFU1WDg2ZDFwSVBMcWgzWmFjRllKYURuQ3d1NkJFZnd4dzFJOVJmTUsxTFpwVnVnQUh2RV9oUkFoRF9iVzVV?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261215-new-research-fund-opens-to-tackle-asia-pacific-hea",
     "d": "2026-12-15",
     "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
@@ -204,6 +361,52 @@
     "orgs": []
   },
   {
+    "id": "u-20261215-apply-for-our-new-antimicrobial-resistance-communi",
+    "d": "2026-12-15",
+    "title": "Apply for our new Antimicrobial Resistance Community Grants Fund",
+    "body": "Apply for our new Antimicrobial Resistance Community Grants Fund",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "Fund"
+    ],
+    "src": {
+      "t": "Health and Social Care Alliance Scotland",
+      "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEdxaGxaX1Y1REtSSmMyQVkxYTN5U1NZNDBrVDZPaUMwYXdjSjVfcFd1Z0wzVnFvVm56Sm8wSkZQbENLSXQ3dGVtU2tvcFZWRWJXcGdZbHpaSldDekZrN3JUVEhXYUIzWjgwZThCV194OEFnN2k1d04xbFotUzlEV1Nra0NrV1ZSTm9kWWxEcXVLRHZVYTAxTFVHR0hDVjk0TkZSa0lsRFlVYWt4UTRNRUFn?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": [
+      "Fund"
+    ]
+  },
+  {
+    "id": "u-20261215-tinubu-orders-annual-reports-on-antimicrobial-resi",
+    "d": "2026-12-15",
+    "title": "Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
+    "body": "Tinubu Orders Annual Reports On Antimicrobial Resistance, Backs Tougher Measures To Curb Drug Misuse",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "Tinubu"
+    ],
+    "src": {
+      "t": "LEADERSHIP Newspapers",
+      "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQclJkY3FPWXRkb29uRXUxdTY4YjZGVk14UWY1c2twaU00U2tySVZRMUpObU1USTlyR1UxeWxhTTBXdWtHcDZIM0NpRjZwTDJYR2hoa2Y5SW50TTVrdU5aY3RxcU92aTJiM2lFdUVFLWxPMVl4VW5BQlg4OXJ1eTBuZVVTcmhlWGxCVVItN1BVbXdhWU5FQlpNY3FqUUJQTW55R0ctbkI4STZuejFrYWYzdEdVajNKcUxxRHNoOFcwSQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261214-stat-pharmalittle-we-re-reading-about-a-nearing-as",
     "d": "2026-12-14",
     "title": "STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more",
@@ -246,6 +449,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-15T08:16:05.756Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261214-heavy-metal-exposure-acts-as-an-ecological-driver-",
+    "d": "2026-12-14",
+    "title": "Heavy-metal exposure acts as an ecological driver of emerging high-risk pathogens, facilitating antimicrobial resistance",
+    "body": "Heavy-metal exposure acts as an ecological driver of emerging high-risk pathogens, facilitating antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Nature",
+      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNOEctM0FMbTVrbEZlam9mTUxzSjg0b1V6N1F6NHc2Z1dGRTJkb0o4eVJlVy1NRjlCMmxyU2dyeEdmXzVhOXE4SWRsWVp6M2JSc3FoM2FqZmJrOUNBeE1B?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:57.275Z",
     "auto": true,
     "orgs": []
   },
