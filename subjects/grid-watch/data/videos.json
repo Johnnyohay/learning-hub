@@ -1,12 +1,22 @@
 [
  {
+  "id": "8R3bO8raGac",
+  "title": "Wrap-up of GITEX Week | Intel Business",
+  "channel": "Intel",
+  "topic": "generation",
+  "d": "2026-12-16T09:34:47+00:00",
+  "short": false,
+  "views": 11,
+  "desc": "That's a wrap on an incredible week at GITEX Global! From engaging conversations and customer meetings to exciting moments alongside our partners at their booths, the week featured 5 MoUs signed, 4 executive panels, and many demos and workshops across 22 customer and partner…"
+ },
+ {
   "id": "sUb-LtVA0J0",
-  "title": "Zapheap Episode 2: Off-Roaders!",
+  "title": "Zapheap Episode 2: Off-Roaders - Scrapheap Challenge Returns!",
   "channel": "Fully Charged Show",
   "topic": "generation",
   "d": "2026-12-15T17:00:01+00:00",
   "short": false,
-  "views": 342963,
+  "views": 464862,
   "desc": "Robert Llewellyn and Colin Furze have officially teamed up to co-host Zapheap, a modern, all-electric reboot of the classic Scrapheap Challenge."
  },
  {
@@ -16,7 +26,7 @@
   "topic": "generation",
   "d": "2026-12-11T10:00:13+00:00",
   "short": false,
-  "views": 10592,
+  "views": 10797,
   "desc": "On today’s show Andrew and Ben begin by talking all things iPhone, including Mark Gurman’s column on the future of iOS, several eras of computing and disruptive leaps, why cloud-based AI is another such leap for mobile, cultural and economic obstacles to Apple evolution, Ben’s…"
  },
  {
@@ -36,7 +46,7 @@
   "topic": "generation",
   "d": "2026-12-09T18:44:29+00:00",
   "short": false,
-  "views": 358,
+  "views": 366,
   "desc": "Argonne is a multidisciplinary science and engineering research center where teams work together to solve complex scientific and technical challenges. Supporting that mission requires facilities that are clean, safe, and ready to serve the laboratory’s world-class science."
  },
  {
@@ -46,7 +56,7 @@
   "topic": "generation",
   "d": "2026-12-09T17:55:23+00:00",
   "short": false,
-  "views": 145,
+  "views": 147,
   "desc": "Argonne National Laboratory is a multidisciplinary science and engineering research center where scientists and engineers pioneer breakthroughs that address some of the world’s most pressing challenges."
  },
  {
@@ -56,7 +66,7 @@
   "topic": "generation",
   "d": "2026-12-08T17:00:00+00:00",
   "short": false,
-  "views": 1875095,
+  "views": 1898755,
   "desc": "Robert Llewellyn and Colin Furze have officially teamed up to co-host Zapheap, a modern, all-electric reboot of the classic Scrapheap Challenge."
  },
  {
@@ -66,7 +76,7 @@
   "topic": "generation",
   "d": "2026-12-07T19:42:18+00:00",
   "short": true,
-  "views": 16175,
+  "views": 16312,
   "desc": "It's ALMOST time! Join us tomorrow at 5pm for the 1st episode of Zapheap! Robert Llewellyn and Colin Furze have officially teamed up to co-host Zapheap, a modern, all-electric reboot of the classic Scrapheap Challenge! Two Teams, 10 Hours! Let's Go! ⚡🔩 🛠️ 👀 #zapheap…"
  },
  {
@@ -76,7 +86,7 @@
   "topic": "generation",
   "d": "2026-12-04T23:30:43+00:00",
   "short": false,
-  "views": 182,
+  "views": 188,
   "desc": "This demonstration showcases Intel's FPGA-based OBMF over USB proof of concept, presented at the 2026 OCP Summit."
  },
  {
@@ -96,7 +106,7 @@
   "topic": "generation",
   "d": "2026-12-04T10:00:18+00:00",
   "short": false,
-  "views": 10584,
+  "views": 10622,
   "desc": "Andrew Sharp and Ben Thompson spend the first hour on the future of e-commerce. They discuss two New York Times stories on online shopping, what Ben has managed to buy with AI agents, Google’s Universal Shopping Cart, and where they part ways with AI skeptics and doomers."
  },
  {
@@ -106,7 +116,7 @@
   "topic": "generation",
   "d": "2026-12-01T17:00:33+00:00",
   "short": false,
-  "views": 625959,
+  "views": 627580,
   "desc": "Robert Llewellyn gets his first look at Colin Furze's underground bunker, tunnel system and work-in-progress garage, and he's seeing it all in person after years of watching it online! Colin and Robert have also made two episodes of Zapheap Challenge, an electric reboot of…"
  },
  {
@@ -116,7 +126,7 @@
   "topic": "generation",
   "d": "2026-11-29T14:15:00+00:00",
   "short": true,
-  "views": 144470,
+  "views": 144497,
   "desc": "Robert and his roving reporter look at the latest exciting news from XPENG at this year's Guangzhou Auto Show @xpeng_global #xpengAIday Check out our sister channel Everything Electric TECH: https://www.youtube.com/@EverythingElectricShow Support our StopBurningStuff campaign:…"
  },
  {
@@ -126,7 +136,7 @@
   "topic": "generation",
   "d": "2026-11-26T17:00:15+00:00",
   "short": false,
-  "views": 104792,
+  "views": 105131,
   "desc": "Robert's been out and about in the new AION UT! It's a compact five-seat electric hatchback with a 60kWh LFP battery, impressive interior space and a surprisingly large boot."
  },
  {
@@ -156,7 +166,7 @@
   "topic": "generation",
   "d": "2026-11-25T22:12:47+00:00",
   "short": false,
-  "views": 1606,
+  "views": 1614,
   "desc": "Watch Intel in collaboration with SambaNova demonstrating how disaggregated inference can optimize latency-sensitive workloads by assigning prefill and decode to complementary compute architectures."
  },
  {
@@ -176,7 +186,7 @@
   "topic": "generation",
   "d": "2026-11-20T10:00:20+00:00",
   "short": false,
-  "views": 14338,
+  "views": 14345,
   "desc": "Ben Thompson and Andrew Sharp discuss why Jensen Huang is unlikely to return to Nvidia, what media coverage got wrong about Nvidia’s dealings in Southeast Asia, the outlook for China’s chip ecosystem, and how Huang’s judgment gave his policy opponents an opening."
  },
  {
@@ -186,7 +196,7 @@
   "topic": "generation",
   "d": "2026-11-18T20:27:34+00:00",
   "short": false,
-  "views": 617,
+  "views": 619,
   "desc": "11.12.2026 - Valerie Taylor, Julie Carrera, Nina Andrejevic, Sean Roget, Shawna Li In this installment of the Argonne OutLoud Public Lecture Series, meet the next generation of scientists helping shape the future of discovery at Argonne National Laboratory."
  },
  {
@@ -196,7 +206,7 @@
   "topic": "generation",
   "d": "2026-11-17T17:00:10+00:00",
   "short": false,
-  "views": 232093,
+  "views": 232434,
   "desc": "In this episode of Everything Electric CARS, Robert drives the brand new, all-electric BMW 3 Series. It’s a proper sport saloon, quick, and beautiful to drive with up to 500 miles of range! Could this be Roberts favourite EV of all time?"
  },
  {
@@ -206,7 +216,7 @@
   "topic": "generation",
   "d": "2026-11-13T16:30:11+00:00",
   "short": false,
-  "views": 809,
+  "views": 810,
   "desc": "As a global leader in energy storage research, Argonne National Laboratory’s cutting-edge science enables a more resilient grid, low-cost innovations in transportation and national security, longer-lasting electronic devices, and American energy leadership."
  },
  {
@@ -216,7 +226,7 @@
   "topic": "generation",
   "d": "2026-11-13T02:28:05+00:00",
   "short": false,
-  "views": 23375,
+  "views": 23383,
   "desc": "What would Nvidia—and the AI ecosystem—look like without Jensen Huang? Ben Thompson and Andrew Sharp examine the bets that built Nvidia, Huang’s role in the AI buildout, and what his absence could mean for startups, open models, and the company’s future."
  },
  {
@@ -226,7 +236,7 @@
   "topic": "generation",
   "d": "2026-11-10T16:39:25+00:00",
   "short": false,
-  "views": 240,
+  "views": 241,
   "desc": "Argonne National Laboratory is a multidisciplinary science and engineering research center where teams work together to solve complex scientific and technical challenges."
  },
  {
@@ -246,7 +256,7 @@
   "topic": "generation",
   "d": "2026-11-06T10:00:21+00:00",
   "short": false,
-  "views": 10835,
+  "views": 10839,
   "desc": "Ben and Andrew begin with reactions to this week’s elections and their implications across tech. First: The resounding rejection of AI data centers in localities across the country, why a pause in Texas is particularly problematic for U.S."
  },
  {
@@ -276,7 +286,7 @@
   "topic": "generation",
   "d": "2026-11-04T00:01:25+00:00",
   "short": false,
-  "views": 247355,
+  "views": 247613,
   "desc": "Robert drives the new Hyundai IONIQ 3! Could this small, light, aerodynamic and surprisingly affordable electric hatchback become Robert's new favourite EV?"
  },
  {
@@ -306,7 +316,7 @@
   "topic": "generation",
   "d": "2026-10-29T17:00:28+00:00",
   "short": false,
-  "views": 123055,
+  "views": 123074,
   "desc": "In this is a rather unusual episode of the Everything Electric show, Robert reviews three cars and one of them isn’t electric! First, Robert takes the BYD Seal 6 PHEV on a 300-mile run to Loch Lomond and buys petrol for the first time in 13 years."
  },
  {
@@ -336,7 +346,7 @@
   "topic": "generation",
   "d": "2026-10-23T19:40:15+00:00",
   "short": false,
-  "views": 140,
+  "views": 141,
   "desc": "Data centers need more performance while managing complexity. ​ Kenneth Lund and Marco Valle from Atea show how Intel QuickAssist Technology (#IntelQAT) can increase application performance and free up general-purpose CPU cores."
  },
  {
@@ -356,7 +366,7 @@
   "topic": "generation",
   "d": "2026-10-23T09:00:17+00:00",
   "short": false,
-  "views": 14671,
+  "views": 14677,
   "desc": "Ben and Andrew discuss Netflix’s growth problems, ominous cybersecurity developments, Meta’s VR glasses, and Anthropic’s approach to alignment."
  },
  {
@@ -366,7 +376,7 @@
   "topic": "generation",
   "d": "2026-10-22T16:00:20+00:00",
   "short": false,
-  "views": 51909,
+  "views": 51925,
   "desc": "We take the new Renault Twingo for a first drive around London with Renault brand CEO Fabrice Cambolive. The Twingo arrives in the UK very early next year. We got behind the wheel of a left-hand drive car ahead of the right-hand drive models."
  },
  {

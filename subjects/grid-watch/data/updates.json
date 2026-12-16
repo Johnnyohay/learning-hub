@@ -1,5 +1,85 @@
 [
   {
+    "id": "u-20261216-national-grid-palmer-to-ware-transmission-upgrade-",
+    "d": "2026-12-16",
+    "title": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+    "body": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+    "why": "Transmission limits dictate where new fabs can be sited cost‑effectively",
+    "sectors": [
+      "transmission"
+    ],
+    "type": "News",
+    "companies": [
+      "National Grid Palmer",
+      "to-Ware"
+    ],
+    "src": {
+      "t": "Yahoo",
+      "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFhIQXJJeldNSmJKbjFQcXlHS3hrYnhwU2FzTGRHOVh4dTR1NkI4Sm1kRnczU04tOWVjS01ZR3QtSHdGQWVaNFBTWmJyM3ZnQlFSeUdFM2NycjBXMk9YYVYtWUotNVhKRDFwcFlRaFBINjVzalBOU0R1aXZpNmZxY24wS0ZzWHl2WHVVVlJaN0ItZUFwb1Zv?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:50.184Z",
+    "auto": true,
+    "orgs": [
+      "National Grid Palmer",
+      "to-Ware"
+    ]
+  },
+  {
+    "id": "u-20261216-government-of-canada-canada-invests-in-smart-grid-",
+    "d": "2026-12-16",
+    "title": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
+    "body": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
+    "why": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+    "sectors": [
+      "gridmodernization"
+    ],
+    "type": "News",
+    "companies": [
+      "of Canada"
+    ],
+    "src": {
+      "t": "Education News Canada",
+      "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:50.184Z",
+    "auto": true,
+    "orgs": [
+      "of Canada"
+    ]
+  },
+  {
+    "id": "u-20261216-tata-power-ddl-signs-five-year-mou-with-bhutan-pow",
+    "d": "2026-12-16",
+    "title": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
+    "body": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
+    "why": "Modern grid tech improves reliability, a critical factor for continuous‑run semiconductor lines",
+    "sectors": [
+      "gridmodernization"
+    ],
+    "type": "News",
+    "companies": [
+      "Tata Power",
+      "DDL",
+      "Bhutan Power Corporation",
+      "Grid And Technical Cooperation"
+    ],
+    "src": {
+      "t": "SolarQuarter",
+      "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmhueW1HZFF0ZnUyd19NbVZsUEF1SXVwbUt5dmpUa1lXLW8yajdlZGNrYm44NFVsZlNmQ1VLQUxwOTBYU3FhZFBmZHdCM2ZoTU5EUk5RLWFKNnEwSkZMUHFiaTB6MnBTdTREUnBtdFVXU2NGRDNENlo5REZCQVJ4YmdCQVNJY2VHLXZfVTlRUHRoTkNIUVA2SjhXOVlaalB5VkIzWlIwRG00NFdRVHkwbDR5RVJhTU1fOEJfcDBXMnRfVE5aeHA4R3JMM2tmcVh2UmJVSV8wb2VZb3NwR25abFVUdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-16T20:08:50.184Z",
+    "auto": true,
+    "orgs": [
+      "Tata Power",
+      "DDL",
+      "Bhutan Power Corporation",
+      "Grid And Technical Cooperation"
+    ]
+  },
+  {
     "id": "u-20261215-japan-smart-grid-market-global-market-to-reach-us-",
     "d": "2026-12-15",
     "title": "Japan Smart Grid Market | Global Market to Reach US$372.43",
