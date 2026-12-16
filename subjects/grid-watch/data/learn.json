@@ -56,10 +56,10 @@
     },
     {
      "kind": "story",
-     "title": "Major transmission upgrade moves forward north of Kincardine",
-     "date": "2026-12-14",
-     "source": "Alloa Advertiser",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUlBvMUthSlVoM2NxaXM5SkxRRy04ejBTMi1MQTJLTzZYb2xkMmlZNkxHVmplYm1FM3ZCcXMwaDgtTUc2eFFIVWRYaWczVEhWelFwMFVVU0RzYVRZakhOdmhLbmxnNDBtTmNYQTVLYjRzWTdEZE9EVGdybkFUTDBPTUQ3SjJTNFNhLUVJSkVhMTRqVndpRWgzZ0s0Unh1ZExVNHYtaFFJRQ?oc=5"
+     "title": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+     "date": "2026-12-16",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFhIQXJJeldNSmJKbjFQcXlHS3hrYnhwU2FzTGRHOVh4dTR1NkI4Sm1kRnczU04tOWVjS01ZR3QtSHdGQWVaNFBTWmJyM3ZnQlFSeUdFM2NycjBXMk9YYVYtWUotNVhKRDFwcFlRaFBINjVzalBOU0R1aXZpNmZxY24wS0ZzWHl2WHVVVlJaN0ItZUFwb1Zv?oc=5"
     }
    ],
    "lesson": "Generation mix is the set of power sources that feed the grid, such as coal, natural gas, wind, and solar. Each source has a different capacity factor, which measures how much electricity it actually produces compared to its maximum possible output if it ran at full power all the time. For example, a wind farm may have a capacity factor of 35 % because the wind does not blow constantly.\n\nLoad profile is the pattern of electricity demand over time for a specific customer. A semiconductor fab typically runs 24 hours a day, 365 days a year, so its load profile is flat and high. This creates a need for baseload power, which is the continuous, reliable generation that can meet constant demand.\n\nLevelized cost of energy (LCOE) is the average cost per megawatt‑hour of electricity over a plant’s lifetime, including capital, fuel, and operation costs. LCOE lets planners compare cheap baseload coal (low LCOE but high emissions) with more expensive wind (higher LCOE but intermittent).\n\nThe mix of generation and the fab’s load profile together set the electricity price the fab pays. If the grid relies heavily on low‑LCOE baseload plants, the fab sees stable, low rates. If the grid adds intermittent renewables, the fab may face higher rates or need on‑site storage, such as the 1.1 GWh battery project OX2 announced to pair with Finnish wind farms [2026-12-03 OX2 to couple Finnish wind farms with 1.1 GWh of battery storage].\n\nBecause a fab’s power demand is a major part of its operating cost, understanding these grid concepts helps managers evaluate the financial impact of new process nodes, which can cost €5–20 billion per plant [Semiconductor fabrication plant - Wikipedia].",
@@ -110,6 +110,13 @@
     },
     {
      "kind": "story",
+     "title": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+     "date": "2026-12-16",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFhIQXJJeldNSmJKbjFQcXlHS3hrYnhwU2FzTGRHOVh4dTR1NkI4Sm1kRnczU04tOWVjS01ZR3QtSHdGQWVaNFBTWmJyM3ZnQlFSeUdFM2NycjBXMk9YYVYtWUotNVhKRDFwcFlRaFBINjVzalBOU0R1aXZpNmZxY24wS0ZzWHl2WHVVVlJaN0ItZUFwb1Zv?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Major transmission upgrade moves forward north of Kincardine",
      "date": "2026-12-14",
      "source": "Alloa Advertiser",
@@ -124,17 +131,10 @@
     },
     {
      "kind": "story",
-     "title": "Kumasi transmission upgrade completed, power supply to improve-Felix Kwakye Ofosu",
-     "date": "2026-12-14",
-     "source": "Ghanaian Times",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3hCX0QwYlBBc0tFa1p2QlZvNUJQVXF1VlBSNnppcW9zZjJpczZZSTdSRWFoMFpOTDBLckk1VlBleXFrMHhmSVRNZW5wREtxbHNPQnFQN0dwVFNlOGJKNy10eXlOSnRpdldFUDhOWUg5VVk2MUFSbDJzbmk5Um9VMXRXbFJuMFptN1ltdDhtUmMycC00VEdpRzJOSHpLaXhpY1R4c0h4MnZwVjk2b240?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Japan Smart Grid Market | Global Market to Reach US$372.43",
-     "date": "2026-12-15",
-     "source": "openPR.com",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ25CSWNIU3lHWU0xalEzUHJPbzI1Ql9vc2theERwc3ZJWERQTTBkeGNlR3FoRVY4bWVnZURxcWdPRGF2VEVRYy12QXVUeExJb2VEYmRmc3dTZHFodUtQa1NITUtNbGZGejVpSEI5NDU0dGNVclJyTE94QWVjUXl2RUt1cndScDhfYzlwcXZ4YmNHbGFyaldJ?oc=5"
+     "title": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
+     "date": "2026-12-16",
+     "source": "Education News Canada",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5"
     }
    ],
    "lesson": "Transmission congestion means the wires that move electricity cannot carry more power because they are at their limit. When this happens, the price of electricity rises and some power may be cut back. The definition comes from the learner’s site [Transmission Congestion: When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.].\n\nLine loss is the energy that disappears as heat while electricity travels along a wire. The longer the distance, the more loss, and the higher the cost for a factory that draws power far from the source.\n\nGrid topology describes how generators, transmission lines, and substations are arranged. A simple “hub‑spoke” layout can create bottlenecks if many users connect to the same hub.\n\nN-1 reliability is a rule that the grid must stay stable even if any single component (a line or a transformer) fails. Planners keep extra capacity so that losing one element does not cause outages.\n\nThe interconnection queue is the line‑up of projects waiting to tie into the transmission system. A fab must wait its turn, and the waiting time adds uncertainty to cost planning.\n\nExample: A chip maker looks at a site near a major substation in Brazil. The region recently announced a BRL 84 million transmission upgrade to relieve congestion [ISA Energia Brasil stock: BRL 84 million transmission upgrade]. The fab would face high line loss if it built far from the upgrade, and it would have to join the interconnection queue. The company must check that the grid can meet N-1 reliability after the upgrade before committing to the location.",
@@ -359,24 +359,24 @@
     },
     {
      "kind": "story",
+     "title": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
+     "date": "2026-12-16",
+     "source": "Education News Canada",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5"
+    },
+    {
+     "kind": "story",
+     "title": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
+     "date": "2026-12-16",
+     "source": "SolarQuarter",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmhueW1HZFF0ZnUyd19NbVZsUEF1SXVwbUt5dmpUa1lXLW8yajdlZGNrYm44NFVsZlNmQ1VLQUxwOTBYU3FhZFBmZHdCM2ZoTU5EUk5RLWFKNnEwSkZMUHFiaTB6MnBTdTREUnBtdFVXU2NGRDNENlo5REZCQVJ4YmdCQVNJY2VHLXZfVTlRUHRoTkNIUVA2SjhXOVlaalB5VkIzWlIwRG00NFdRVHkwbDR5RVJhTU1fOEJfcDBXMnRfVE5aeHA4R3JMM2tmcVh2UmJVSV8wb2VZb3NwR25abFVUdw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Japan Smart Grid Market | Global Market to Reach US$372.43",
      "date": "2026-12-15",
      "source": "openPR.com",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ25CSWNIU3lHWU0xalEzUHJPbzI1Ql9vc2theERwc3ZJWERQTTBkeGNlR3FoRVY4bWVnZURxcWdPRGF2VEVRYy12QXVUeExJb2VEYmRmc3dTZHFodUtQa1NITUtNbGZGejVpSEI5NDU0dGNVclJyTE94QWVjUXl2RUt1cndScDhfYzlwcXZ4YmNHbGFyaldJ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
-     "date": "2026-12-13",
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcXBmbTd5TzdRanB2TWhsWFRYRFJHbDl4UlZ1Z2tQSVU5UXE3NV8tQlFUVVNYaVJjX2FRWHBLanVWd0pGaXcwZ1AzWEYxdjE1TVE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Hanoi Power Sector: Accelerating Digitalization and Building a Smart Grid",
-     "date": "2026-12-12",
-     "source": "Vietnam.vn",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVpLS3MxZzR2TS1uRmtJNHpUcG1oMkpQanFfSjNGeURTX0RkZmt3bG5lQTRwcXFFVzdVMk5QS2tsUWpBdkpyMkNaNDU0VGd3ZWcwLUk2dVg5UER1QUNFTDBSaExlRXRyZnhsdzMzODdZUHF0azRMLWRxanlpVm5tMDdSQ2FJT0lrWl96OFM5UVp5X1paNjR4Sg?oc=5"
     },
     {
      "kind": "story",
@@ -494,17 +494,17 @@
     },
     {
      "kind": "story",
+     "title": "National Grid Palmer-to-Ware transmission upgrade set for 2027 start",
+     "date": "2026-12-16",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcFhIQXJJeldNSmJKbjFQcXlHS3hrYnhwU2FzTGRHOVh4dTR1NkI4Sm1kRnczU04tOWVjS01ZR3QtSHdGQWVaNFBTWmJyM3ZnQlFSeUdFM2NycjBXMk9YYVYtWUotNVhKRDFwcFlRaFBINjVzalBOU0R1aXZpNmZxY24wS0ZzWHl2WHVVVlJaN0ItZUFwb1Zv?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Kumasi transmission upgrade completed, full power restoration expected this week – Kwakye Ofosu",
      "date": "2026-12-14",
      "source": "Modern Ghana",
      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRkxwdDBOR2dEUTg0Umd4R2d6N01PdDVwUXZXb29sdWVSWDdfZFYxek01RTR4WnY4aEUwdENERGt5czdVLWprcGp2clphd2Yzd3FhU0JYUWg0cUNrN0wyajJxZ2l4Zy1NWWRSZ0JOaFZ4bzFfNlpkbk1GdTlLdXZwTUY0MGxsQ18tZXN3WWFuQmt1OGZWaHNQeVdR0gGYAUFVX3lxTFBjU2ZoUXQwRUNQS09teWd6Umlfc09IOHJsdEtzbWdKQWJKWGUydk9fcUEtU3dtNHRaejRHT2F6SWlWYThjUm1WbVJFcERnbmpRS2lNclRYa3c5UjFMU1F2ZGR3SFFWNGZvY3hzUjNlSXQ2YWZ1UVAwVnhZQlNqMGNtTVRVeW1ZR3RuY2NBamtkOFdWdmsxTzVt?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Kumasi transmission upgrade completed, power supply to improve-Felix Kwakye Ofosu",
-     "date": "2026-12-14",
-     "source": "Ghanaian Times",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOR3hCX0QwYlBBc0tFa1p2QlZvNUJQVXF1VlBSNnppcW9zZjJpczZZSTdSRWFoMFpOTDBLckk1VlBleXFrMHhmSVRNZW5wREtxbHNPQnFQN0dwVFNlOGJKNy10eXlOSnRpdldFUDhOWUg5VVk2MUFSbDJzbmk5Um9VMXRXbFJuMFptN1ltdDhtUmMycC00VEdpRzJOSHpLaXhpY1R4c0h4MnZwVjk2b240?oc=5"
     },
     {
      "kind": "story",
