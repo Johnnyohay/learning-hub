@@ -131,10 +131,10 @@
     },
     {
      "kind": "story",
-     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
-     "date": "2026-12-13",
-     "source": "Yahoo! Finance Canada",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xcXBmbTd5TzdRanB2TWhsWFRYRFJHbDl4UlZ1Z2tQSVU5UXE3NV8tQlFUVVNYaVJjX2FRWHBLanVWd0pGaXcwZ1AzWEYxdjE1TVE?oc=5"
+     "title": "Japan Smart Grid Market | Global Market to Reach US$372.43",
+     "date": "2026-12-15",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ25CSWNIU3lHWU0xalEzUHJPbzI1Ql9vc2theERwc3ZJWERQTTBkeGNlR3FoRVY4bWVnZURxcWdPRGF2VEVRYy12QXVUeExJb2VEYmRmc3dTZHFodUtQa1NITUtNbGZGejVpSEI5NDU0dGNVclJyTE94QWVjUXl2RUt1cndScDhfYzlwcXZ4YmNHbGFyaldJ?oc=5"
     }
    ],
    "lesson": "Transmission congestion means the wires that move electricity cannot carry more power because they are at their limit. When this happens, the price of electricity rises and some power may be cut back. The definition comes from the learner’s site [Transmission Congestion: When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.].\n\nLine loss is the energy that disappears as heat while electricity travels along a wire. The longer the distance, the more loss, and the higher the cost for a factory that draws power far from the source.\n\nGrid topology describes how generators, transmission lines, and substations are arranged. A simple “hub‑spoke” layout can create bottlenecks if many users connect to the same hub.\n\nN-1 reliability is a rule that the grid must stay stable even if any single component (a line or a transformer) fails. Planners keep extra capacity so that losing one element does not cause outages.\n\nThe interconnection queue is the line‑up of projects waiting to tie into the transmission system. A fab must wait its turn, and the waiting time adds uncertainty to cost planning.\n\nExample: A chip maker looks at a site near a major substation in Brazil. The region recently announced a BRL 84 million transmission upgrade to relieve congestion [ISA Energia Brasil stock: BRL 84 million transmission upgrade]. The fab would face high line loss if it built far from the upgrade, and it would have to join the interconnection queue. The company must check that the grid can meet N-1 reliability after the upgrade before committing to the location.",
@@ -359,6 +359,13 @@
     },
     {
      "kind": "story",
+     "title": "Japan Smart Grid Market | Global Market to Reach US$372.43",
+     "date": "2026-12-15",
+     "source": "openPR.com",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZ25CSWNIU3lHWU0xalEzUHJPbzI1Ql9vc2theERwc3ZJWERQTTBkeGNlR3FoRVY4bWVnZURxcWdPRGF2VEVRYy12QXVUeExJb2VEYmRmc3dTZHFodUtQa1NITUtNbGZGejVpSEI5NDU0dGNVclJyTE94QWVjUXl2RUt1cndScDhfYzlwcXZ4YmNHbGFyaldJ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (GRID) Stock Price, News, Quote & History",
      "date": "2026-12-13",
      "source": "Yahoo! Finance Canada",
@@ -370,13 +377,6 @@
      "date": "2026-12-12",
      "source": "Vietnam.vn",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQVpLS3MxZzR2TS1uRmtJNHpUcG1oMkpQanFfSjNGeURTX0RkZmt3bG5lQTRwcXFFVzdVMk5QS2tsUWpBdkpyMkNaNDU0VGd3ZWcwLUk2dVg5UER1QUNFTDBSaExlRXRyZnhsdzMzODdZUHF0azRMLWRxanlpVm5tMDdSQ2FJT0lrWl96OFM5UVp5X1paNjR4Sg?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund (NASDAQ:GRID) Stock Short Interest Rises 198.6%",
-     "date": "2026-12-12",
-     "source": "MarketBeat",
-     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSWNHQlFuakg4M1BMTy1TR05YZDhYOURXVS1Jb0FackR3RDRobjRJUHZaODVBQ0xBRGc5NGpjWFA3bnRoYjgyZG4yZnl6eW5HaGtsVDF4NlJBQ3JKVkRUQjZmZldta1BHR095NDVzZUV6WnJ4b1doSEZHcW9BM3pJc3Z6bVY5dk0wNkUxVzIweXItU1RvdjZtTjZLNG8zSzBPUVdad180TGtBME1RbHlpZzRrSWptVl9GSVQ5ZWM4MmFiV3ZUYnAzQm83bldIbU1VbXVIT0Q3dnJvamJ3Z1lET2dsbUc4SlRfeW1lalduOUdXQ05FYWNQRVpiVmVBX1lacUE?oc=5"
     },
     {
      "kind": "story",
