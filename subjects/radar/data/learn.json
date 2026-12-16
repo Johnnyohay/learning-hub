@@ -28,6 +28,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
+     "date": "2026-12-16",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaE0xUDFQeTRZbGhBZ1JJenNpMHNNR1FGUTRvUGxJaTd3djRnYUcxUUZxdkVDaVlkOEFaT25BSTZ6aHl2NlRYaU8zaWVkX01ybTU5OGE4QjF6WE9RdC1JQ2FSaFRjZ1A3ZGZWTUgwdHRGdW1CUF9ZblgwcjduS1JYLTJDX0FNY2F6SmlUX01VN2drQzFyR3dycVpvWnU1dWY1Wk10dVJpZG9ibERsVF9MZFY3OG5YTTM0WWpfejN1cVdSSklHSXVjZ05henhVV09vRklNMVBaNk4?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
      "date": "2026-12-15",
      "source": "PharmTech.com",
@@ -46,36 +53,29 @@
      "date": "2026-12-15",
      "source": "Business Wire",
      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "The Welfare Costs of Pharmaceutical Paternalism: The Case Against Mandatory FDA Approval | Richard Parrish",
-     "date": "2026-12-09",
-     "source": "Independent Institute",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmI5aEstOHBTYjE4cG1ZbkJxYnR6VFVNNmxGNU1jcGtsUElXQ0dsY0hOVEJIUFhUZ0NXVXIzejVrcnpDMG05dkxjWkVwN0RWcmZXT1pTU29UZkpkcXo4ZS11N2RvNlk4MmRxZFhmaDAtclpEVjhfUFVMR013cmhwdXVkenI0U1FnVlB6NjdNNnl0WC1mT05oUFd1MA?oc=5"
     }
    ],
-   "lesson": "The FDA uses specific terms to track a drug from lab to pharmacy. An Investigational New Drug (IND) is the first permission a sponsor needs to test a new molecule in people. For example, GSK filed an IND before starting a phase 3 trial of its Shingrix vaccine to see if it reduces heart events [MedWatch]. After successful trials, the sponsor submits a New Drug Application (NDA). The NDA is a formal request for the FDA to approve the drug for marketing. If the FDA finds the data convincing, the drug receives a marketing authorization and a label.\n\nWhen a drug is already approved, another company can seek an Abbreviated New Drug Application (ANDA). An ANDA does not repeat full safety studies; it shows the generic product is bio‑equivalent to the brand name. Once the ANDA is approved, the generic receives a National Drug Code (NDC). The NDC is a unique 10‑digit identifier that tells pharmacies exactly which product, strength, and package they are dispensing.\n\nAll approved drugs, both brand and generic, are listed in the FDA’s Orange Book. The Orange Book shows which patents protect a drug and which ANDAs are allowed to market generics. Knowing these terms helps analysts track when a new drug may face competition, when shortages might arise, and how pricing can change after generic entry.",
+   "lesson": "Understanding FDA regulatory terms is the first step for any drug analyst. \n\nInvestigational New Drug (IND) is the permission a sponsor needs to start human trials. Xenon Pharmaceuticals could enroll patients in a Phase 3 depression study only after filing an IND, as reported on 2026‑12‑16 [TradingView]. \n\nNew Drug Application (NDA) is the formal request to the FDA to approve a new drug for market. Ianalumab received FDA approval through an NDA on 2026‑12‑15, showing how a biologic moves from development to commercial use [PharmTech.com]. \n\nAbbreviated New Drug Application (ANDA) is used to seek approval for a generic version of an already approved drug. An ANDA does not repeat safety or efficacy studies; it relies on the reference listed drug’s data. \n\nNational Drug Code (NDC) is an 11‑digit identifier that uniquely labels each drug product, package size, and manufacturer. It is used in billing, inventory, and tracking. \n\nThe Orange Book is the FDA’s “Approved Drug Products” list. It records each drug’s NDA or ANDA number, its patent status, and a therapeutic equivalence code that tells pharmacists whether a generic can be substituted for the brand product. \n\nTogether these terms map the path from early research (IND) to market approval (NDA or ANDA), product identification (NDC), and ongoing reference (Orange Book).",
    "check": [
     {
-     "q": "What is the purpose of an IND and when is it required?",
-     "a": "An IND authorizes a sponsor to begin human trials of a new drug; it is required before any clinical testing in people."
+     "q": "What does an IND allow a sponsor to do?",
+     "a": "It authorizes the sponsor to begin clinical trials in human subjects."
     },
     {
      "q": "How does an ANDA differ from an NDA?",
-     "a": "An ANDA seeks approval for a generic version by showing bio‑equivalence, while an NDA provides full safety and efficacy data for a new drug."
+     "a": "An ANDA seeks approval for a generic version using existing safety and efficacy data, while an NDA is a full submission for a new, previously unapproved drug."
     },
     {
-     "q": "What information does the Orange Book provide to market analysts?",
-     "a": "It lists approved drugs, their NDCs, patent status, and which generic ANDAs are authorized, helping predict competition and pricing changes."
+     "q": "What information does the Orange Book provide?",
+     "a": "It lists FDA‑approved drugs, their NDA or ANDA numbers, patent details, and therapeutic equivalence codes for generic substitution."
     }
    ],
    "ask": [
-    "How do patent expirations shown in the Orange Book affect generic entry timelines?",
-    "What are the key data elements required in an NDA submission?",
-    "How can analysts use NDC codes to monitor drug shortages?"
+    "How do supplemental NDAs, like the one for ERZOFRI®, change a product’s labeling or dosing options?",
+    "What role does the NDC play in tracking drug shortages across the supply chain?",
+    "When might a company prefer filing an ANDA rather than developing a new drug from scratch?"
    ],
-   "writtenAt": "2026-12-09T00:26:17.484Z",
+   "writtenAt": "2026-12-16T20:11:22.389Z",
    "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
@@ -443,10 +443,10 @@
     },
     {
      "kind": "story",
-     "title": "New research fund opens to tackle Asia-Pacific health security on antimicrobial resistance",
-     "date": "2026-12-15",
-     "source": "Australian Academy of Science",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNR255STBJRUJHMjQ4Um9zZGxPaHFxZ3ByY2FTejJ2N2xaY25YQXpHa25rSEhyOG55Y25OX0VmQTJrcEljckkwWWhpZmpYTTRJeXlQRU04TDZiRnhpTEdCUVNDNVk3T0Q5c3FmQlRVT2dKSDJZWTVBUmlfS3I3alRKYVIyczBoZXAxZHd4MHhyNjk1T2tyUWRmVXFoaTdXUF9NOUhZdDVDNy1TRUxIZFBfR09ZelZLUkpPN2FNYTBZZGc5NXpiZ29La3lR?oc=5"
+     "title": "Antibiotics, Vol. 15, Pages 1291: Regional Antimicrobial Resistance in Commercial Turkey Flocks from Central Hungary: Cross-Taxon Phenotypic Profiles and Production–Age-Stratum Comparisons",
+     "date": "2026-12-16",
+     "source": "Antibiotics (MDPI, open access)",
+     "url": "https://www.mdpi.com/2079-6382/15/12/1291"
     },
     {
      "kind": "story",

@@ -25,11 +25,11 @@
   },
   {
     "id": "clinicalevidence",
-    "heat": 3,
-    "state": "A recent study published on 2026-12-07 found that the COVID‑19 vaccine is safe for adults with hereditary angioedema (HAE). GSK announced on 2026-12-04 that it is launching a phase‑3 trial of the Shingrix vaccine to assess its impact on cardiovascular events. NovaBiotics reported on 2026-12-02 that its phase‑3 trial of NM002 (Nylexa®) in critically ill patients with severe pneumonia yielded positive results.",
-    "money": "No financial figures were disclosed in these reports. The studies did not provide cost or reimbursement data.",
-    "watch": "Watch for regulatory review of the HAE safety data and potential labeling changes, GSK’s enrollment progress and interim results from the Shingrix cardiovascular trial, and NovaBiotics’ submission for approval and possible market launch.",
-    "briefedAt": "2026-12-09T00:25:15.486Z"
+    "heat": 5,
+    "state": "Xenon Pharmaceuticals’ depression drug cleared phase 3, driving a 23.8% jump in shares on 2026‑12‑16. Its X‑NOVA2 phase 3 trial for Azetukalner also met the primary endpoint. GSK has launched a phase 3 study of Shingrix to evaluate cardiovascular outcomes, while a separate trial targets heart attack and stroke prevention. NovaBiotics reported positive phase 3 results for NM002 (Nylexa®) in critically ill severe pneumonia patients, and OKYO Pharma has opened 50% of U.S. sites for a phase 3 trial of Urcosimod for neuropathic corneal pain.",
+    "money": "Key numbers: Xenon shares rose 23.8% after the depression drug’s phase 3 success; no other cost or reimbursement figures were disclosed in the recent trials.",
+    "watch": "Watch for regulatory review of the HAE safety data, GSK’s enrollment and interim results for the Shingrix cardiovascular trial, NovaBiotics’ FDA submission for NM002, and the progress of Xenon’s market launch and OKYO’s site expansion.",
+    "briefedAt": "2026-12-16T20:10:09.195Z"
   },
   {
     "id": "companyactivity",
@@ -41,11 +41,11 @@
   },
   {
     "id": "antimicrobialresistance",
-    "heat": 3,
-    "state": "AIIMS doctor in Delhi reports rising antimicrobial resistance in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, underscoring misuse in primary care. Nigeria has 75 countries registered for its upcoming AMR summit, and President Tinubu has ordered annual AMR reporting from ministers; the UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries.",
-    "money": "75 countries registered for the Nigeria AMR summit, and the UK has committed £3 million to a project in Abuja; Africa has 1.4 % laboratory testing capacity in 14 countries, with over 1 million deaths annually attributed to AMR, and a SEK 36 million research investment in Gothenburg.",
-    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy; also monitor the outcomes of the Malaysia online‑scam crackdown, the survivors’ demand for person‑centred actions, the new Asia‑Pacific research fund, and the adoption of point‑of‑care devices and AI‑driven workshops.",
-    "briefedAt": "2026-12-16T04:57:40.693Z"
+    "heat": 4,
+    "state": "AIIMS doctors in Delhi report rising antimicrobial resistance (AMR) in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, highlighting misuse in primary care. Nigeria’s upcoming AMR summit has 75 countries registered, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries, and over 1 million deaths annually are attributed to AMR.",
+    "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Abuja; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths annually linked to AMR; SEK 36 million research investment in Gothenburg.",
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy. Also monitor the outcomes of the new Asia‑Pacific research fund and the adoption of point‑of‑care devices and AI‑driven workshops.",
+    "briefedAt": "2026-12-16T20:11:19.711Z"
   },
   {
     "id": "markettrends",
