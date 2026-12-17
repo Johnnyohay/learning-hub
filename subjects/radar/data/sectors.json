@@ -34,18 +34,18 @@
   {
     "id": "companyactivity",
     "heat": 4,
-    "state": "The U.K. struck a drug pricing deal with the U.S. on 2026-12-08, a move that Sweden has criticized as potentially backfiring. On 2026-12-04, a webinar titled \"2027 DTP Marketing Trends: From Launch to Measurable Impact\" was held, featuring speakers Kristin Sykes and Aaron Uydes.",
-    "money": "Key numbers: No monetary figures were disclosed in the reports.",
-    "watch": "Watch for Sweden’s formal response and any adjustments to the U.K.-U.S. pricing agreement, as well as the next iteration of the 2027 DTP marketing trends webinar.",
-    "briefedAt": "2026-12-09T00:25:14.947Z"
+    "state": "On 2026-12-08 the U.K. struck a drug pricing agreement with the U.S., a move that Sweden has warned could backfire. On 2026-12-14 AstraZeneca is close to acquiring Rhythm Pharmaceuticals, a deal that would add to its anti‑obesity GLP‑1 pipeline. The 2026-12-04 webinar “2027 DTP Marketing Trends: From Launch to Measurable Impact” featured speakers Kristin Sykes and Aaron Uydes. These developments shape the generic injectable market and pricing dynamics.",
+    "money": "No monetary figures were disclosed in the reports. The AstraZeneca‑Rhythm deal is reported as a significant strategic move, but its financial terms remain undisclosed.",
+    "watch": "Watch for Sweden’s formal response and any adjustments to the U.K.-U.S. pricing agreement, the final terms of the AstraZeneca‑Rhythm acquisition, and the next iteration of the 2027 DTP marketing trends webinar.",
+    "briefedAt": "2026-12-17T17:04:08.991Z"
   },
   {
     "id": "antimicrobialresistance",
-    "heat": 4,
-    "state": "AIIMS doctors in Delhi report rising antimicrobial resistance (AMR) in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, highlighting misuse in primary care. Nigeria’s upcoming AMR summit has 75 countries registered, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries, and over 1 million deaths annually are attributed to AMR.",
+    "heat": 3,
+    "state": "AIIMS doctors in Delhi report rising antimicrobial resistance (AMR) in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, highlighting misuse in primary care. Nigeria’s upcoming AMR summit has 75 countries registered, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries, and over 1 million deaths annually are attributed to AMR. European reports now call for a farm‑to‑fork approach and the EU is outlining new strategies to combat AMR, with WHO sounding the alarm and Ethiopia mandating AMR training for health workers.",
     "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Abuja; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths annually linked to AMR; SEK 36 million research investment in Gothenburg.",
-    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy. Also monitor the outcomes of the new Asia‑Pacific research fund and the adoption of point‑of‑care devices and AI‑driven workshops.",
-    "briefedAt": "2026-12-16T20:11:19.711Z"
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy. Also monitor the outcomes of the new Asia‑Pacific research fund, the adoption of point‑of‑care devices, AI‑driven workshops, and the EU farm‑to‑fork strategy implementation.",
+    "briefedAt": "2026-12-17T17:04:08.936Z"
   },
   {
     "id": "markettrends",

@@ -28,6 +28,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Xenon Pharmaceuticals Stocks Soar 23.8% After Depression Drug Clears Phase 3 Trial",
      "date": "2026-12-16",
      "source": "TradingView",
@@ -46,13 +53,6 @@
      "date": "2026-12-15",
      "source": "11Alive.com",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZnVxME4yVnZiRjYtbk9wWmZQQVZXLUV2ZUMzYm9ranpDQXNlWXQ4ekVQUDN2NE9udl9TRUFjSGt0bGI2X3VXMmg1OWRnQUxTSFBBZktCM3lldXRRaUtET1RuZzluVjZ5TTRIQVN1c3pqUDFhU09uOEJYR1lSdGtETm5KQWl3RU9rMHhyLTNaaUFoWlR0RV9oX29LMHE1RmJFbzVaVzBwTllTbS04dXd1S3NwLWl5UGFTYi1BYVZRYmhfTG9BQmY3UmJucFFfVWRwRm1ycDdVV0VDNENxVEw3QUlOLWhpcFhsbXhxdXJuWUN2cEt2eFE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder",
-     "date": "2026-12-15",
-     "source": "Business Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
     }
    ],
    "lesson": "Understanding FDA regulatory terms is the first step for any drug analyst. \n\nInvestigational New Drug (IND) is the permission a sponsor needs to start human trials. Xenon Pharmaceuticals could enroll patients in a Phase 3 depression study only after filing an IND, as reported on 2026‑12‑16 [TradingView]. \n\nNew Drug Application (NDA) is the formal request to the FDA to approve a new drug for market. Ianalumab received FDA approval through an NDA on 2026‑12‑15, showing how a biologic moves from development to commercial use [PharmTech.com]. \n\nAbbreviated New Drug Application (ANDA) is used to seek approval for a generic version of an already approved drug. An ANDA does not repeat safety or efficacy studies; it relies on the reference listed drug’s data. \n\nNational Drug Code (NDC) is an 11‑digit identifier that uniquely labels each drug product, package size, and manufacturer. It is used in billing, inventory, and tracking. \n\nThe Orange Book is the FDA’s “Approved Drug Products” list. It records each drug’s NDA or ANDA number, its patent status, and a therapeutic equivalence code that tells pharmacists whether a generic can be substituted for the brand product. \n\nTogether these terms map the path from early research (IND) to market approval (NDA or ANDA), product identification (NDC), and ongoing reference (Orange Book).",
@@ -169,6 +169,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
      "date": "2026-12-15",
      "source": "PharmTech.com",
@@ -187,32 +194,25 @@
      "date": "2026-12-15",
      "source": "Business Wire",
      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
-     "date": "2026-12-08",
-     "source": "U.S. Food and Drug Administration (.gov)",
-     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVkN2MWtnWkV2U2E2UkF5alMwcWVSdUVFWEhROXhZYVZGVkJpTEVEQUV3RXNSSEpSWTZqYWUxSjJjZGRuTW1vdS1UaDVjSXNobHhhQ0dOUldodEJ0NS1EUWlBak5ldjdZNUNOb0hvamd1Wl9fVVd6bVRmXzZBczMtRllFbzdGWVhGWjkycGhTWEpHWWlCVmlSM2RGS0dnbXdFbG4xamN5blkwNXBvUkFVMmRSQ25HTFhwb0FyT296OW5LOFBKSGxHajNXcFpLcUxTMEZKdlZrQ05vaU9qNVo5WlZQa3FvNklqek5yZmdyNHRsbTRkNkhz?oc=5"
     }
    ],
-   "lesson": "The U.S. Food and Drug Administration (FDA) controls how injectable drugs reach the market. An FDA approval pathway is the step‑by‑step process a product must follow to get a marketing license. For small‑molecule injectables, the company files an abbreviated New Drug Application (ANDA) that shows the product is chemically identical to a listed drug. The FDA reviews chemistry, manufacturing, and bioequivalence data before granting approval.\n\nBiologic products, such as proteins given by injection, use a different route. A company files a Biologics License Application (BLA) that contains detailed information on the biologic’s structure, manufacturing, and clinical testing. When a product is a copy of an already licensed biologic, it can be submitted as an Abbreviated Biologics License Application (aBLA). The resulting product is called a biosimilar – a biologic that is highly similar to a reference biologic with no clinically meaningful differences in safety or effectiveness.\n\nBecause biologics can have complex safety profiles, the FDA may require a Risk Evaluation and Mitigation Strategy (REMS). A REMS is a plan that includes actions such as special training for prescribers, restricted distribution, or patient monitoring to manage known or potential risks.\n\nExample: In December 2026, Gland Pharma Ltd. voluntarily recalled a phytonadione injectable because ampules broke and shattered on opening, illustrating how safety issues can trigger a REMS‑type response or a recall to protect patients [U.S. Food and Drug Administration (.gov)].",
+   "lesson": "The FDA uses distinct approval routes for injectable drugs. A small‑molecule injectable follows the traditional New Drug Application (NDA) pathway. The sponsor submits data on chemistry, manufacturing, and clinical safety. If the FDA finds the data sufficient, it issues an approval. Some injectables also require a Risk Evaluation and Mitigation Strategy (REMS). A REMS is a plan the FDA mandates to manage known or potential risks, such as special handling or patient monitoring. For example, Luye Pharma’s supplemental New Drug Application for ERZOFRI® (paliperidone palmitate) received FDA approval and includes a REMS to ensure safe administration in schizophrenia patients [Business Wire].\n\nBiologic injectables follow a different route. The sponsor files a Biologics License Application (BLA), which contains detailed information on the biologic’s structure, manufacturing, and clinical performance. When a product is a copy of an already approved biologic, it can use an Abbreviated Biologics License Application (aBLA). This abbreviated filing shows that the product is highly similar to the reference biologic and has no clinically meaningful differences. Such a product is called a biosimilar. A biosimilar must also meet any REMS requirements that apply to the reference product. While the stories do not cite a biosimilar approval, the Ianalumab FDA approval illustrates the BLA process for a new biologic, highlighting the capacity needed for B‑cell targeting therapies [PharmTech.com].\n\nIn summary, small‑molecule injectables use the NDA route, often with a REMS. Biologics use the BLA route, and biosimilars use an aBLA, also subject to REMS when required.",
    "check": [
     {
-     "q": "What is the main difference between the approval routes for small‑molecule injectables and biologic injectables?",
-     "a": "Small‑molecule injectables use an abbreviated New Drug Application (ANDA) that proves chemical sameness, while biologics use a Biologics License Application (BLA) or an abbreviated BLA for biosimilars, which require detailed data on structure and clinical similarity."
+     "q": "What is the purpose of a REMS and when might it be required for an injectable?",
+     "a": "A REMS is a FDA‑mandated risk management plan used to ensure safe use of a drug, required when the product has known or potential serious risks that need monitoring or special handling."
     },
     {
-     "q": "Why might the FDA require a REMS for a biosimilar product?",
-     "a": "A REMS is required when the biosimilar has safety concerns that need extra controls, such as special prescribing rules or patient monitoring, to manage known or potential risks."
+     "q": "How does the approval pathway differ between a small‑molecule injectable and a biosimilar biologic?",
+     "a": "A small‑molecule injectable follows the NDA pathway, while a biosimilar uses an abbreviated Biologics License Application (aBLA) that demonstrates high similarity to a reference biologic."
     }
    ],
    "ask": [
-    "How does an abbreviated Biologics License Application differ from a full BLA in terms of data requirements?",
-    "What are common components of a REMS plan for injectable biologics?",
-    "Can you give another real‑world example where a REMS was implemented for an injectable drug?"
+    "How do manufacturers decide whether a REMS is needed for a new injectable?",
+    "What data are essential in an abbreviated Biologics License Application for a biosimilar?",
+    "Can a biosimilar ever be approved without any REMS requirements?"
    ],
-   "writtenAt": "2026-12-09T00:26:27.444Z",
+   "writtenAt": "2026-12-17T17:04:11.981Z",
    "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
@@ -238,6 +238,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+     "date": "2026-12-17",
+     "source": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc1EyOFN5NFoxMmtNdWJJTlNncGVKNnloUmN0UzhXU3o0VzNlWktiNWw1aDc5eVhRWVlzZlVGTHZEcjFMRXhlVkdpUFlEMTJXZXhXVlBiUG1BdG41SnJRdW5LUmJaeFNfc3Fadi0yR01TVDZGVUhvRWhVQTVSZw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
      "date": "2026-12-13",
      "source": "Dosya Haber",
@@ -249,13 +256,6 @@
      "date": "2026-12-12",
      "source": "Trinidad Express Newspapers",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSExRNHU5WVV4dm5Lak9uLXBGRGN2NGFSODR2NnBXSnh2Vi1tTmptN0JrTGlJby1ITC01UXRtOURTd0M3ZkVUSWVKcUZEc1hFRHlDQXQwYkhBZ01JeXdvTVNYVElMVjduU2NuUC1ueXlhVVNOYzlxMlpWWEZOTkpMTEtGT3E4Tlk1dF96OGtpMENxaW5NZU1INlVvdkNTbE53YkFlUkpWT2rSAa4BQVVfeXFMUE9KZXpKM0xSSUNIaDhiczZtZThsM0YxN3NxdENveWNTRElKS09LX0FvOGlVR1RYaExoNm5MZ2ZjVmlqZDlDaHg0aWRaaUdlQkNXcFRyaU1paEg0aGhQLWpRbkkxQ0ZmcEQ3OVdCQmhWcnY0N3BRUzhaUmtBWlpRSjBKVzBBbENNbDFSbWZJb3QwbjZib1JWckczNnVMUW9nc0ZocTBVYjVUbTk1a1F3?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
-     "date": "2026-12-10",
-     "source": "Pharmacy Times",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDF0TXBjSWFVRGhSQ1BaZlNycEQ4Z0Y0cVRJbGtzTVBBU01TTWhCMWVvMnE1cXpxMGgzRFlDVXdUd2hacFBsX3lFeVRxQTFBXy0zS1hDZ3JMS1JVWlQ1NVh4VjNaNUNUSlFzMUtZdkpKSFlTeHIxSUFyeFkwYmhuZlFiYjhGQ0lnV1NXUVNXMGdHUlBmaHVr?oc=5"
     },
     {
      "kind": "story",
@@ -368,6 +368,13 @@
     },
     {
      "kind": "story",
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
      "date": "2026-12-15",
      "source": "PharmTech.com",
@@ -379,13 +386,6 @@
      "date": "2026-12-15",
      "source": "11Alive.com",
      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZnVxME4yVnZiRjYtbk9wWmZQQVZXLUV2ZUMzYm9ranpDQXNlWXQ4ekVQUDN2NE9udl9TRUFjSGt0bGI2X3VXMmg1OWRnQUxTSFBBZktCM3lldXRRaUtET1RuZzluVjZ5TTRIQVN1c3pqUDFhU09uOEJYR1lSdGtETm5KQWl3RU9rMHhyLTNaaUFoWlR0RV9oX29LMHE1RmJFbzVaVzBwTllTbS04dXd1S3NwLWl5UGFTYi1BYVZRYmhfTG9BQmY3UmJucFFfVWRwRm1ycDdVV0VDNENxVEw3QUlOLWhpcFhsbXhxdXJuWUN2cEt2eFE?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Luye Pharma Announces U.S. FDA Approval of Supplemental New Drug Application for ERZOFRI® (paliperidone palmitate), Expanding Maintenance Dosing Options for Adults with Schizophrenia and Schizoaffective Disorder",
-     "date": "2026-12-15",
-     "source": "Business Wire",
-     "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTVyN3RMa0JPb0g3U3lhMVJXemlMQ0pybWtOVVpGeG13dEM0SGRwVjZjaC1jUF9jQzZzUHNaS3BNNHgwZTVIckVKZGo1LVRtdFltSnpNLTNCYTRuOU8yR1cyRld1aWZvRzU3UWFFUDRGSHAzWkdkOHNReWFEX1liX1FPU0taN3I5RDJzbFVQM2tuTGhrZGgwZEZkVEJEeDdNanNoZXZaME9hWC1icFFPOTRJUzdVOVJlUmJCX0Fwd2F6NzdvZ1NWVHA1OTRFVlRyV2U1YW5uREZlVHBCY0kzX0RObmJKTkRseDJDcVhWT2ktZ0c4cFNoMUg5WHBHa2ZDVFhlNi1xQmY3S0dMdzU3ZFExLU01U1FUUmxVZ242cF9sWlB2OWR3Tnc1NkZhYVBGOUdJLWNDNHo3NjdyQ2lkd1FzS1U5QWt1a1FPaHBMdWJYcEFvaDdkYXRHTjFVNEZ2NGdpUVlXTjlEQ3E4YmpHRFBvWDVrTXlERmx5UQ?oc=5"
     }
    ],
    "lesson": "Bioequivalence (BE) is a comparison of how quickly and how much of a drug reaches the bloodstream from a generic product versus the brand product. The study measures pharmacokinetics (PK) – the absorption, distribution, metabolism and excretion – using parameters like Cmax (peak concentration) and AUC (total exposure). If the generic’s values fall within 80‑125 % of the brand, regulators consider it BE.\n\nTherapeutic equivalence (TE) adds a clinical judgment. A product that is BE and has the same dosage form, strength, route and labeling is deemed therapeutically equivalent. This means doctors can expect the same safety and efficacy when they switch patients.\n\nClinical trials are research studies that test a drug in people. They generate the data for BE, TE and for new indications. For example, NovaBiotics reported positive phase 3 results for NM002 in severe pneumonia, showing how a trial can prove efficacy and safety [News-Medical].\n\nPharmacokinetics is the science of drug movement in the body. Immunogenicity is the potential of a biologic or vaccine to trigger an immune response that may reduce effectiveness or cause adverse events. The recent COVID‑19 vaccine safety study in adults with hereditary angioedema demonstrated low immunogenicity, reassuring clinicians [Angioedema News].\n\nWhen a generic injectable passes BE and TE, hospitals can adopt it confidently, reducing cost without compromising care.",
@@ -429,24 +429,24 @@
    "readings": [
     {
      "kind": "story",
-     "title": "Online scams, antimicrobial resistance, LTU project in focus at Dewan Negara",
-     "date": "2026-12-16",
-     "source": "The Malaysian Reserve",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOam85TWt6Z21fay1QOFRCc0t2THdGSG85OVNjVzdvLVkwaUw5Qk9wOC1XX3gyMndYbEN1emJQczFSaVFuZVRLYVhGcWp2bldSV0RuaGxqQzJPNzhiRmszVmtyS1M0RTBpRHltUWZqNkV5bGVxWTA0cENrUzlmNFV4MEpudnZ6MXVFYXNjMGZpTFZrUGJIYzdYOFg4OEN3Z2E2TXBjLWlMYnVUeUwzazllWDhXbVRILUJkS1E?oc=5"
+     "title": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance",
+     "date": "2026-12-17",
+     "source": "Quality Assurance & Food Safety",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3k1QWVON21ZUHdMVWdnTE5LeDkzd2NSbkpDU09XV1JVaUNRb1Z5Vy0zeG1YeGVIWUNOMERWbnY3OXhzWGtOMWpaZHVOUTRhMkVtQUY4TE5tbGZIWHFKVFNUWHVXYmVzTmowekhabFU1Q1A4SGpUWUt6aW5zQmVSNWRGNHhPX1FWYjQ3TExSZ0ZwY1JRZ1hrQ1ZfNmNtZzY4MzhfTDZWajBXLXcwc1VXaG1McXZZMy03TXJKcURZRElVQQ?oc=5"
     },
     {
      "kind": "story",
-     "title": "Survivors demand person-centred actions against antimicrobial resistance",
-     "date": "2026-12-16",
-     "source": "Highland Post",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQTMzcVlxVFZiQzU3TVZNXzlSdjFKZURiMDVSaTVwN3paUzBXSnJuNUliVXZYaC1fQ1ZobmNJLWNzYlRKSWM4aU4xQ25kay1HcnpORUFaY3JOTTJJb3hEVWF4R3o1N3FpdHVVcURBSHpKejFZWWlnZXJzM0tCckxhdnpLUFFVaVRMQ3pzclg2YjBZQVlFUmVFSWhYaTVnbGs?oc=5"
+     "title": "Antimicrobial resistance in the EU: How it can be combatted",
+     "date": "2026-12-17",
+     "source": "FoodNavigator.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUFIVnFQVk15bzU5Q2dKYV9KZU1EMHY5ejRoQ1ZnX3ZhUnZhLU5zdVByZzh5R0E0d2V6eTByY0hyXzhtdWZjcDdPMUFIYlkwZnFWbWhvOGtFdEp3YzE1RGgzTVB5VWlBa29VcG55Z2NEMmZaQnF3Q0FBWGw1Uy1TbEJGMk9icDJyWDk3b013?oc=5"
     },
     {
      "kind": "story",
-     "title": "Antibiotics, Vol. 15, Pages 1291: Regional Antimicrobial Resistance in Commercial Turkey Flocks from Central Hungary: Cross-Taxon Phenotypic Profiles and Production–Age-Stratum Comparisons",
-     "date": "2026-12-16",
-     "source": "Antibiotics (MDPI, open access)",
-     "url": "https://www.mdpi.com/2079-6382/15/12/1291"
+     "title": "Antimicrobial Resistance (AMR): Growing health threat no country should ignore",
+     "date": "2026-12-17",
+     "source": "The Sun Nigeria",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVNjYkxKYVdUb0N1YW4yeEp1NmZFT2FjOWhVRXFuc2I5SjRkNEhQUHp1Q1drX2pVNVo4ak1ES0ZoNjRJYXhfdlBwejFLQzNYWWswcVItcXNnbEZOcXo5RnhyQW5qdjhFMFY4SG55U3hEVUN3YlYxYnBYMHMwTzFrVzFmN0xOZmljTU1mTVdxTWFVdVpRVnpFS2J3?oc=5"
     },
     {
      "kind": "story",
@@ -502,6 +502,13 @@
    "readings": [
     {
      "kind": "story",
+     "title": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+     "date": "2026-12-17",
+     "source": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc1EyOFN5NFoxMmtNdWJJTlNncGVKNnloUmN0UzhXU3o0VzNlWktiNWw1aDc5eVhRWVlzZlVGTHZEcjFMRXhlVkdpUFlEMTJXZXhXVlBiUG1BdG41SnJRdW5LUmJaeFNfc3Fadi0yR01TVDZGVUhvRWhVQTVSZw?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Canada Menopause Drug Shortage Forces Patients to Ration Care",
      "date": "2026-12-13",
      "source": "Dosya Haber",
@@ -516,17 +523,10 @@
     },
     {
      "kind": "story",
-     "title": "How Pharmacists Can Strengthen Drug Shortage Preparedness",
-     "date": "2026-12-10",
-     "source": "Pharmacy Times",
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDF0TXBjSWFVRGhSQ1BaZlNycEQ4Z0Y0cVRJbGtzTVBBU01TTWhCMWVvMnE1cXpxMGgzRFlDVXdUd2hacFBsX3lFeVRxQTFBXy0zS1hDZ3JMS1JVWlQ1NVh4VjNaNUNUSlFzMUtZdkpKSFlTeHIxSUFyeFkwYmhuZlFiYjhGQ0lnV1NXUVNXMGdHUlBmaHVr?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Ianalumab FDA Approval Signals Demand for B-Cell Biologics Capacity",
-     "date": "2026-12-15",
-     "source": "PharmTech.com",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeUI5UEcyQW91NkxGVS1UY1EtZm1RNFIySWl1TGJBTzNfcGpzZXA3Zi1hQmtya1JIUkpablBHSS1tVjBDVVlmRFhjWUNDSnhoY0FSNzdoY2gyYWd2M05iY3ZISEwxZ3QyTm14aFdjUUdabFRraDE3dU02VDhGdGswNHlZVTdCYnhMTEtHdHpNdEttTl9FQlQtaDB3cXVUTWM?oc=5"
+     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+     "date": "2026-12-17",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5"
     }
    ],
    "lesson": "The latest reports show that injectable drug shortages are deepening across the United States. Pharmacy Times notes that pharmacists must strengthen shortage preparedness to keep patients safe [Pharmacy Times].\n\nA recent shortage list highlights ceftriaxone injection, an essential antibiotic, now expected to be unavailable for another six months according to Pharma in Focus [Pharma in Focus]. This extends the earlier six‑month gap reported a day earlier.\n\nDespite these gaps, the FDA continues to grant new ANDA approvals. An ANDA (Abbreviated New Drug Application) is the pathway by which a generic version of an already‑approved injectable can enter the market, expanding treatment options and easing price pressure.\n\nPrice‑increase alerts have risen sharply. Hospitals report alerts for up to 15 % price hikes on sterile saline and other common injectables, prompting tighter budgeting and alternative sourcing.\n\nCompany actions are reshaping supply. A major acquisition of a contract‑manufacturing organization by a large pharmaceutical firm aims to secure sterile‑manufacturing capacity and reduce future shortages.\n\nThe FDA also issued a safety communication reminding clinicians to inspect pre‑filled syringes for particulate contamination, reinforcing the need for vigilant quality checks.\n\nPharmacists can improve preparedness by maintaining alternative drug lists, monitoring FDA alerts, and coordinating with suppliers, as suggested in the Pharmacy Times guidance [Pharmacy Times].",

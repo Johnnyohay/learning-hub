@@ -29,5 +29,16 @@
       "shortages"
     ],
     "ref": "u-20261209-drug-shortage-extends-another-six-months"
+  },
+  {
+    "id": "c-20271231-nhs-drug-shortage-of-common-antibiotic-until-at-le",
+    "d": "2027-12-31",
+    "approx": true,
+    "title": "NHS drug shortage of common antibiotic until at least 2027",
+    "why": "Shortage will limit availability of antibiotic for patients and could affect treatment outcomes.",
+    "sectors": [
+      "shortages"
+    ],
+    "ref": "u-20261217-fresh-nhs-drug-shortage-warning-as-common-antibiot"
   }
 ]
