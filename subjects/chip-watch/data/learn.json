@@ -259,6 +259,13 @@
     },
     {
      "kind": "story",
+     "title": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+     "date": "2026-12-17",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jNlJVOUtIWDljVmRTajhZMnlfT1JzXzVUTVhDX002QXloeDBFYVpWVHQ0OE5iREU1LUVJVzJHZ2d5cVllSnVqY2JNY3Fibkk?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Laser Chips and Custom Silicon: AI Is More Than GPUs",
      "date": "2026-12-16",
      "source": "Live Trading News",
@@ -270,13 +277,6 @@
      "date": "2026-12-02",
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWFYzSU1BWGF0T1ZqRHVWSjdEM3FNaUgzdjA2c2h2UllLNHc0T3BwQVlYVlRjZWF0d3FEd1l4WDVXalpXVnVDclMtcFV6ZHRoMkIxQUpzcm9oaWlHX2pRb0JQSFJuU3MwTURJSHVXdWxkaGZQVG1td0dteHVnU3NyWWVYZkxRWkY1RmhGVjNXbTFCSlJPUUU5Y0duZXpLY0YzS1FGYXZjck5xMXpGRUNyWmswS20xTWwxQlBnc0xLbzRBdw?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
-     "date": "2026-12-16",
-     "source": "Seoul Economic Daily",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPN1RnWE9BbzB1MV9kS1pNYXF4dkNab0lvTEJhMThOeVd1dnY2Z2RvMndqeFZuNU43TjBBcTBXZHp5bGlzbWN2WTV6eklhOEkzR3AwMWhhMTh0UVdUNWozZEs3TFEtVnZQZ2tPcU8tS3E2M1FyRW1uS0J0d3otR3Ria050QU1ZckNHMUxGRkRXYkxaQ0FOdi0zemlSd0ZONWhXZjc4?oc=5"
     },
     {
      "kind": "story",
@@ -437,23 +437,23 @@
      "url": "https://siliconangle.com/2026/12/04/tsmc-to-invest-another-100b-in-us-chip-infrastructure/"
     }
    ],
-   "lesson": "Foundries make money by selling wafers, the thin silicon disks that become chips. A wafer is counted in units called \"wafers sold\"; each wafer contains many die, the individual chips. The price per wafer depends on the process node (the size of transistors) and the volume the customer orders.\n\nCapacity utilization measures how much of a fab’s total production time is actually used for paying work. A fab that runs at 90 % utilization spreads its fixed costs—clean‑room space, expensive lithography tools—over more wafers, lowering the average cost per wafer. When utilization falls, the same fixed costs are spread over fewer wafers, squeezing profit.\n\nMargin compression occurs when competition forces the price per wafer down while the fab’s costs stay high. This is common in the pure‑play foundry market, where many customers (fabless companies) shop around for the lowest price. The fab must keep yields high and cycle time short to protect margins.\n\nThe industry split into two roles in the 1990s. Integrated device manufacturers (IDMs) own both design and fabrication. Fabless firms design chips but outsource production to pure‑play foundries, which own no designs themselves [Semiconductor fabrication plant - Wikipedia]. For example, Nvidia contracts TSMC to produce its AI GPUs; TSMC sells the wafers, while Nvidia focuses on design and market.\n\nProfit therefore lives in the spread between wafer price and the fully‑absorbed cost of running the fab at high utilization. Managing capacity, yields, and pricing is the core of the foundry profit model.",
+   "lesson": "Foundries make money by selling wafers, the thin silicon disks that become chips. A wafer is priced per unit area, so larger wafers let a fab spread fixed costs—chemicals, equipment time, clean‑room overhead—over more chips. The industry has chased ever‑bigger wafers to improve this spread; 300 mm (12 in) is common today, and a move to 450 mm was once planned but halted in 2016 [Semiconductor fabrication plant - Wikipedia].\n\nCapacity utilization measures how much of a fab’s total production ability is actually used. A plant running at 90 % can amortize its capital expenses better than one at 50 %, which squeezes margins. When demand falls or competition forces price cuts, margin compression occurs: revenue per wafer drops while fixed costs stay the same.\n\nPure‑play foundries—companies that own fabs but do not design chips—monetize this model by selling capacity to fabless designers, who focus on architecture and leave manufacturing to the foundry. The 1990s split created IDMs (integrated device manufacturers) that both design and fabricate, and fabless firms that outsource to pure‑play foundries [Semiconductor fabrication plant - Wikipedia].\n\nA concrete example: In December 2026 TSMC announced a 10 % price increase for mature‑node wafers while its market share rose to 74 % [Taipei Times]. The hike boosts revenue per wafer, helping offset any margin pressure from high utilization rates in its US expansion project [Silicon Angle].",
    "check": [
     {
-     "q": "What does capacity utilization tell a foundry about its financial health?",
-     "a": "It shows the percentage of production time that is billable; higher utilization spreads fixed costs over more wafers, improving profit margins."
+     "q": "What does capacity utilization indicate for a semiconductor fab and how does it affect profitability?",
+     "a": "It shows the percentage of the fab’s total output that is actually produced. Higher utilization spreads fixed costs over more wafers, improving profit; low utilization leaves many costs uncovered, compressing margins."
     },
     {
-     "q": "Why can margin compression be especially painful for pure‑play foundries?",
-     "a": "Because they compete on price with many fabless customers, so any drop in wafer price reduces the gap between revenue and the high fixed costs of the fab."
+     "q": "How do pure‑play foundries earn profit differently from IDMs?",
+     "a": "Pure‑play foundries sell manufacturing capacity to fabless designers and earn revenue per wafer sold, while IDMs keep both design and manufacturing in‑house, earning profit from the entire product stack rather than just wafer sales."
     }
    ],
    "ask": [
-    "How do wafer size trends, such as the move from 300 mm to 450 mm, affect the profit model?",
-    "What strategies can a foundry use to protect margins when utilization drops?",
-    "How does the relationship between fabless designers and pure‑play foundries shape pricing power?"
+    "How would a successful shift to 450 mm wafers change the economics of capacity utilization and margin compression?",
+    "What risks do fabless companies face if a pure‑play foundry raises mature‑node wafer prices?",
+    "How does TSMC’s US investment strategy influence its profit model compared to competitors."
    ],
-   "writtenAt": "2026-12-10T01:20:20.793Z",
+   "writtenAt": "2026-12-17T17:05:47.615Z",
    "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
@@ -507,10 +507,10 @@
     },
     {
      "kind": "story",
-     "title": "Laser Chips and Custom Silicon: AI Is More Than GPUs",
-     "date": "2026-12-16",
-     "source": "Live Trading News",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSDhiVjYyaE1VU0RCWVRXY1k3TGlvX3lkVThGbXBFX2lYU0owNnJ5T2dJNXRCdktDdzVDamZmWnlsckQyMUl0QTV1aXI0N2EteGNFaklLd2lQOVB0ek42X1dNYkY4eVFuODRIMExtOXVLQVEwOFNIQU9GOS02V0d1anktOENnbXdhaklj?oc=5"
+     "title": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+     "date": "2026-12-17",
+     "source": "매일경제",
+     "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jNlJVOUtIWDljVmRTajhZMnlfT1JzXzVUTVhDX002QXloeDBFYVpWVHQ0OE5iREU1LUVJVzJHZ2d5cVllSnVqY2JNY3Fibkk?oc=5"
     }
    ],
    "lesson": "The *market share* of a chip maker is the slice of total sales it controls.  In 2026 Nvidia holds the biggest slice of the AI‑accelerator market, followed by Broadcom, AMD, Marvell and Astera Labs, according to a recent ranking of AI‑accelerator leaders [kalkine.ca].  The *technology node race* is the competition to produce chips on ever‑smaller process geometries – measured in nanometers – because smaller nodes give higher performance and lower power.  A new node usually requires a brand‑new fab, because the equipment to outfit a fab for the latest node is far more expensive than older generations and cannot be retro‑fitted easily [Semiconductor fabrication plant - Wikipedia].\n\nA *dominant player* is the company that consistently leads the node race and captures the most market share.  Nvidia’s H100 and B200 GPUs, built on the latest node, are in such high demand that rental prices have spiked this year [Yahoo Finance].  That price pressure shows Nvidia’s dominance and also signals that rivals must invest heavily to catch up.\n\nThe *innovation cycle* is the repeatable loop of research, design, fab construction, and product launch.  AMD illustrates a different strategy: it bets on chiplet flexibility, stitching together smaller dies to create custom AI silicon without waiting for a full‑node jump [digitimes].  This lets AMD stay competitive while the massive capital spend of a new fab is delayed.\n\nComparing strategies, Nvidia pushes the fastest node and captures premium market share; AMD leverages modular design to reduce fab risk; Broadcom and Marvell focus on integration with existing data‑center ecosystems.  The winner of the current hardware competition is the firm that can align its innovation cycle with the node race while keeping enough cash to build or access the needed fab capacity.",

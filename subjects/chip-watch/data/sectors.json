@@ -9,7 +9,7 @@
   },
   {
     "id": "chipdesignnpu",
-    "heat": 5,
+    "heat": 4,
     "state": "Amazon is expanding its Trainium3SR and Graviton5 portfolio and secured a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2. Hygon unveiled a 290‑billion‑transistor AI accelerator that delivers up to 70 % of the performance of GB300 and a DCU‑4G unit with 288 GB of memory and diamond cooling. LG Innotek is betting 3 trillion won on chip substrates to target the AI accelerator market, and Samsung is in talks with Google about a TPU partnership while MediaTek tests hybrid Intel EMIB with TSMC CoWoS packaging for a new TPU v10.",
     "money": "Amazon, Synopsys, Intel, Marvell, Broadcom and Hygon are the clear winners, each reporting record deals or revenue growth. Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
     "watch": "The next limiting factor will be the supply of high‑bandwidth memory and advanced packaging substrates, as companies like LG Innotek and MediaTek push for EMIB‑CoWoS integration to meet the 38.4 TB/s bandwidth of Huawei’s Ascend 960DT and other high‑performance AI chips.",
@@ -37,7 +37,7 @@
   },
   {
     "id": "equipmentmaterials",
-    "heat": 4,
+    "heat": 2,
     "state": "Applied Materials reported record Q4 revenue of $34.4 billion with a 50.4% gross margin, and it has added 1,000 hires each quarter. Its shares fell 8% on Dec 10, 19% over the month, and 56% from the June peak, but the company remains the highest‑margin player in the sector. TSMC’s CEO cited a shortage of tools from ASML, Lam Research and Applied Materials as a cap on wafer output, while Lam Research shares slid 6‑7% and Tokyo Electron fell about 8%. KLA Corp received an upgrade from New Street, and investors still price a peak in equipment capex around 2027.",
     "money": "Applied Materials is the clear winner in the equipment arena, holding the highest margin and adding 1,000 hires each quarter. Lam Research and Tokyo Electron are losing ground with double‑digit share declines, while KLA is gaining traction after analyst upgrades. The AI‑driven demand for chip equipment keeps Applied Materials ahead, but the broader tech sell‑off has weighed on its stock.",
     "watch": "The next bottleneck will be ASML’s ability to ship enough EUV lithography tools to keep TSMC’s fabs at full capacity, and any slowdown in that supply could tighten the tool shortage that is already capping output.",
@@ -45,11 +45,11 @@
   },
   {
     "id": "aidemanddrivers",
-    "heat": 5,
-    "state": "TSMC announced a 10% price hike as chip demand tightens; Oracle revenue jumped 146% in cloud infrastructure driven by AI chip demand; Broadcom shares rose 8.7% on earnings; SK Hynix stock gained in Seoul after Micron earnings highlighted AI memory demand. Qualcomm shares slid as AI boom squeezes smartphone chip demand; Nscale paused its West Virginia data‑center build amid funding delays; Japan and Europe are seeking Korean AI chips amid Nvidia GPU shortage; Oracle says AI data‑center build‑out is fully funded through fiscal 2030 with $24.4 B cash burn; TrendForce projects AI data‑center laser chip demand to rise 20‑fold to nearly 4.95 billion units by 2031.",
-    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains; losers include Qualcomm and Nscale, whose shares slipped or projects stalled; Morgan Stanley now favors Broadcom as custom chip demand and new customers increase.",
-    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs after the midterms and a projected shortfall of US capacity to meet AI chip demand by 2030; the need for Korean AI chips by Japan and Europe due to Nvidia GPU shortage may further strain supply chains.",
-    "briefedAt": "2026-12-16T20:09:40.720Z"
+    "heat": 4,
+    "state": "TSMC has announced a 10% price hike as chip demand tightens, while Oracle’s cloud revenue surged 146% in Q4, driven by AI data‑center build‑outs. Broadcom shares rose 8.7% on earnings, and SK Hynix stock gained after Micron’s earnings highlighted AI memory demand, but Qualcomm shares fell as AI‑driven smartphone demand wanes. Infineon reports that data‑centre power‑chip demand now exceeds its factory output, and TrendForce projects laser‑chip demand for AI data centres to reach nearly 4.95 billion units by 2031, a 20‑fold increase.",
+    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm and Meta, whose shares slipped or whose data‑center build‑out targets lag. Morgan Stanley now prefers Broadcom as custom‑chip demand and new customers grow.",
+    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs after the U.S. midterms and a projected shortfall of U.S. capacity to meet AI chip demand by 2030, while Japan and Europe’s push for Korean AI chips amid Nvidia GPU shortages may further strain the supply chain.",
+    "briefedAt": "2026-12-17T17:04:31.774Z"
   },
   {
     "id": "competitivelandscape",
