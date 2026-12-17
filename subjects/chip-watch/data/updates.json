@@ -1,5 +1,56 @@
 [
   {
+    "id": "u-20261217-chinese-military-unit-sought-nvidia-h100-chips-des",
+    "d": "2026-12-17",
+    "title": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+    "body": "Chinese Military Unit Sought Nvidia H100 Chips Despite U.S. Export Controls",
+    "why": "This sector identifies which companies are actually building the engines that drive AI revenue.",
+    "sectors": [
+      "chipdesignnpu"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA",
+      "Chinese Military Unit"
+    ],
+    "src": {
+      "t": "매일경제",
+      "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9jNlJVOUtIWDljVmRTajhZMnlfT1JzXzVUTVhDX002QXloeDBFYVpWVHQ0OE5iREU1LUVJVzJHZ2d5cVllSnVqY2JNY3Fibkk?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:34.003Z",
+    "auto": true,
+    "orgs": [
+      "Chinese Military Unit"
+    ]
+  },
+  {
+    "id": "u-20261217-infineon-s-data-centre-power-chip-demand-outruns-i",
+    "d": "2026-12-17",
+    "title": "Infineon's Data-Centre Power Chip Demand Outruns Its Factory Floors",
+    "body": "Infineon's Data-Centre Power Chip Demand Outruns Its Factory Floors",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Infineon",
+      "Centre"
+    ],
+    "src": {
+      "t": "AD HOC NEWS",
+      "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNV9sTEM0ZF9mdTBXWEVfcGowSTkyOU5IeHdvMHZHX3JQMHk3bEdqcFdGM2xRczRIdW9jeW9UU3JsMEU4WDg4WGRJOEFPS1VSRDNualotUVQ0b0JtVWEtVUQ0UTk1RTdXRVQ1dEVvdjFsRnp5cXBIY0RZQUZ5VTg0MV9hOTJVT3U2dFkwZVJqR0IzSWlzNElNMlBpVWhWYmF4QWJIamwzejFOMlNXZ0VEbEdVQV9uNXcxS01PMWJLZGZweHdKX3A5M1VBVC1UV0ZsSjJWY253?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:34.003Z",
+    "auto": true,
+    "orgs": [
+      "Infineon",
+      "Centre"
+    ]
+  },
+  {
     "id": "u-20261216-lg-innotek-bets-3-trillion-won-on-chip-substrates-",
     "d": "2026-12-16",
     "title": "LG Innotek Bets 3 Trillion Won on Chip Substrates, Targets AI Accelerator Market",
@@ -504,6 +555,28 @@
     ]
   },
   {
+    "id": "u-20261216-ed-yardeni-dismisses-ai-trade-slowdown-highlights-",
+    "d": "2026-12-16",
+    "title": "Ed Yardeni dismisses AI trade slowdown, highlights massive NVIDIA chip demand",
+    "body": "Ed Yardeni dismisses AI trade slowdown, highlights massive NVIDIA chip demand",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "NVIDIA"
+    ],
+    "src": {
+      "t": "FOX One",
+      "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNUQ0ekVUdVJJLXpGNFdzYWF1N3d5ZFc5M3hHNjI1RnpLeGhYamhyTE1xRnJjYUVHVTRoSElsaHhJbnhyZHQwNHhOUm5rX0trNFJjN0ZQaEsyV1BtXzlQQVZHMDZfYURxS3A3aFZiRFNjLWJIZDQ5VmQ4bGNIRDBIUWg3bmhsTl9icW5xeFQwaWhNX2lxS1BvSXRoUDk1dDJUNU5vN3JVd1dxT3ktWHgtbEtxbTZIeThheWJZWjA5OUxrVkRuVlRz?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:34.003Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261215-without-trumpf-s-lasers-there-would-be-no-asml-euv",
     "d": "2026-12-15",
     "title": "Without TRUMPF’s lasers, there would be no ASML EUV machines",
@@ -993,6 +1066,30 @@
     "orgs": [
       "ASML",
       "Sanctions"
+    ]
+  },
+  {
+    "id": "u-20261214-south-korea-s-samsung-expects-record-profit-as-ai-",
+    "d": "2026-12-14",
+    "title": "South Korea’s Samsung expects record profit as AI chip demand surges",
+    "body": "South Korea’s Samsung expects record profit as AI chip demand surges",
+    "why": "This sector connects the final user (AI models) back to the hardware they need.",
+    "sectors": [
+      "aidemanddrivers"
+    ],
+    "type": "News",
+    "companies": [
+      "Samsung Electronics"
+    ],
+    "src": {
+      "t": "IntelliNews",
+      "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR3QxbGlEMV9zeHV2aE02bVZzVGp0MFFYT3Q4V3JYUEM2SkZmcVJUQ0NvdnQ0d3d0NDdQMUt3SFJ6YVFucDNrcWRpbEo2bDQyTHk3YThOelczcS1FU191djV5ZmZGLThiU0VUcFFJc2RVd3F4ZXk4aWstazlfSUZpRFdpYXlXdDZtLXBxc0xYZ0otcXE3OGpSaFlNV3dmS2E4RGxXTnlB?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:34.003Z",
+    "auto": true,
+    "orgs": [
+      "Samsung"
     ]
   },
   {
