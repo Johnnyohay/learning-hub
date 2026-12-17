@@ -1,5 +1,140 @@
 [
   {
+    "id": "u-20261217-alpha-tau-receives-fda-approval-to-initiate-first-",
+    "d": "2026-12-17",
+    "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+    "body": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
+    "why": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+    "sectors": [
+      "approvals"
+    ],
+    "type": "Approval",
+    "companies": [
+      "U.S. Food and Drug Administration",
+      "Alpha Tau",
+      "FDA"
+    ],
+    "src": {
+      "t": "TradingView",
+      "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOSzBySUZFZjUxblU4OURuaFA3REY3Wm5NLUZzemVlbmh4aHVNY1AtS3A0Zm9PTkZXUW9MREt0YXktc1hxT2FleW5FUjhfSzZEWHdQU1gwSm1GclhqSG80Z2V4aXNobUlFa05ITzIyM2h4aXhHVzVhWGE0eW9SUWNaYVJKTDNwbVJvdWhIb09fVVIxLVV5VDAxSHJlLUJ1aEZ6Yy1Jal9IYkZENkczcVNrWkdoc1hhYzA0Q0tMa3FKWUtUa0ptVHVnS0YxQTl0Zm9jdzE4NHoteUdkam94S2FKQlBoazdKMHZBTGZSTllPaS1YTG53TjZXZU5Wamc5RGxwbURqeGdCOA?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": [
+      "Alpha Tau",
+      "FDA"
+    ]
+  },
+  {
+    "id": "u-20261217-fresh-nhs-drug-shortage-warning-as-common-antibiot",
+    "d": "2026-12-17",
+    "title": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+    "body": "Fresh NHS drug shortage warning as common antibiotic ‘in limited supply’ until at least 2027 - are you impacted?",
+    "why": "Impacts hospital inventory and patient care, indicating risk of treatment delays.",
+    "sectors": [
+      "shortages"
+    ],
+    "type": "Shortage",
+    "companies": [
+      "NHS"
+    ],
+    "src": {
+      "t": "The Sun",
+      "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lc1EyOFN5NFoxMmtNdWJJTlNncGVKNnloUmN0UzhXU3o0VzNlWktiNWw1aDc5eVhRWVlzZlVGTHZEcjFMRXhlVkdpUFlEMTJXZXhXVlBiUG1BdG41SnJRdW5LUmJaeFNfc3Fadi0yR01TVDZGVUhvRWhVQTVSZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": [
+      "NHS"
+    ]
+  },
+  {
+    "id": "u-20261217-gsk-starts-phase-3-trial-of-shingrix-vaccine-to-ev",
+    "d": "2026-12-17",
+    "title": "GSK starts phase 3 trial of Shingrix vaccine to evaluate reduction in risk of heart attack and stroke",
+    "body": "GSK starts phase 3 trial of Shingrix vaccine to evaluate reduction in risk of heart attack and stroke",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "News",
+    "companies": [
+      "GSK"
+    ],
+    "src": {
+      "t": "PMLiVE",
+      "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY1kyUS01TWtIVUdWS1RFTDVMSUFTd0VFSlpOR3NKWG9wVlgtNlk2dkxrcUx5TjFjaWRsVkFoc3lGSnVxbTlfRV9JU0ZLcFRhcjhWUVEtdWdXdTR1MXRTVXBHMXg1bUN4aW43TXRsZjN6UmI2S1RteFNmZ3pzLWk3WEFhdGhOcmU1bmswakZWU1RhT0VqVFdiS2Z0cGM1X0NYUWpYRVVQQUptMHNLOGtLa1NDdHFNOEloRUhsc0RxMFNQdkVURXlhNm1fS3pCQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": [
+      "GSK"
+    ]
+  },
+  {
+    "id": "u-20261217-european-report-calls-for-farm-to-fork-approach-to",
+    "d": "2026-12-17",
+    "title": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance",
+    "body": "European Report Calls for Farm-to-Fork Approach to Combat Antimicrobial Resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Quality Assurance & Food Safety",
+      "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3k1QWVON21ZUHdMVWdnTE5LeDkzd2NSbkpDU09XV1JVaUNRb1Z5Vy0zeG1YeGVIWUNOMERWbnY3OXhzWGtOMWpaZHVOUTRhMkVtQUY4TE5tbGZIWHFKVFNUWHVXYmVzTmowekhabFU1Q1A4SGpUWUt6aW5zQmVSNWRGNHhPX1FWYjQ3TExSZ0ZwY1JRZ1hrQ1ZfNmNtZzY4MzhfTDZWajBXLXcwc1VXaG1McXZZMy03TXJKcURZRElVQQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-antimicrobial-resistance-in-the-eu-how-it-can-be-c",
+    "d": "2026-12-17",
+    "title": "Antimicrobial resistance in the EU: How it can be combatted",
+    "body": "Antimicrobial resistance in the EU: How it can be combatted",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "FoodNavigator.com",
+      "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMUFIVnFQVk15bzU5Q2dKYV9KZU1EMHY5ejRoQ1ZnX3ZhUnZhLU5zdVByZzh5R0E0d2V6eTByY0hyXzhtdWZjcDdPMUFIYlkwZnFWbWhvOGtFdEp3YzE1RGgzTVB5VWlBa29VcG55Z2NEMmZaQnF3Q0FBWGw1Uy1TbEJGMk9icDJyWDk3b013?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261217-antimicrobial-resistance-amr-growing-health-threat",
+    "d": "2026-12-17",
+    "title": "Antimicrobial Resistance (AMR): Growing health threat no country should ignore",
+    "body": "Antimicrobial Resistance (AMR): Growing health threat no country should ignore",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "The Sun Nigeria",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSVNjYkxKYVdUb0N1YW4yeEp1NmZFT2FjOWhVRXFuc2I5SjRkNEhQUHp1Q1drX2pVNVo4ak1ES0ZoNjRJYXhfdlBwejFLQzNYWWswcVItcXNnbEZOcXo5RnhyQW5qdjhFMFY4SG55U3hEVUN3YlYxYnBYMHMwTzFrVzFmN0xOZmljTU1mTVdxTWFVdVpRVnpFS2J3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
     "id": "u-20261216-online-scams-antimicrobial-resistance-ltu-project-",
     "d": "2026-12-16",
     "title": "Online scams, antimicrobial resistance, LTU project in focus at Dewan Negara",
@@ -199,6 +334,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-16T20:08:57.275Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-tackling-antimicrobial-resistance",
+    "d": "2026-12-16",
+    "title": "Tackling antimicrobial resistance",
+    "body": "Tackling antimicrobial resistance",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "New Age BD",
+      "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX21GdVcwVjNzTklmX1VsME1fSm5OdXNSOTlYcE9XTzJWUzJsajRDRU4ycDh0Rldpa2NqTHJBQjl3eWU0Um1HaUNXYW8tUE5qMXFXUlB3YnpBZzJIWHg4Q0hIQnVJbnZIdFRNVGc5M1d4X2kxQkxhT3h3UGRING9DTlBaQVotdw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-17T17:03:26.368Z",
     "auto": true,
     "orgs": []
   },
