@@ -98,7 +98,8 @@
     "topic": "main",
     "short": "Programs that incentivize electricity consumers to reduce or shift usage during peak grid periods.",
     "by": "openai/gpt-oss-20b on Groq (free tier)",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "long": "Demand Response (DR) is a set of programs that ask electricity users—industrial, commercial, or residential—to lower or shift their load when the grid is stressed, usually in exchange for financial incentives or price signals. For example, a semiconductor fab may receive a notification to cut non‑essential HVAC and lighting for a two‑hour window during a heat‑wave peak; the fab’s energy management system automatically curtails load and earns a DR payment. DR matters because it provides a flexible, cost‑effective alternative to building new generation or transmission, reduces exposure to volatile peak‑price spikes, and can improve the fab’s sustainability metrics, which are increasingly tied to corporate strategy and investor expectations."
   },
   {
     "term": "Capital Expenditure (CapEx)",
@@ -108,6 +109,64 @@
     "topic": "main",
     "short": "Funds spent by a company to acquire, upgrade, or maintain physical assets such as plants, equipment, or infrastructure.",
     "by": "openai/gpt-oss-20b on Groq (free tier)",
-    "at": "2026-12-10"
+    "at": "2026-12-10",
+    "long": "Capital Expenditure, or CapEx, refers to the funds a company spends to acquire, upgrade, or maintain long‑term physical assets such as factories, clean‑room equipment, or power infrastructure. In a chip‑maker, a typical CapEx project is the construction of a new 300‑mm wafer fab, which may require $10‑12 billion for lithography tools, water‑recycling systems, and on‑site substations. CapEx matters to a strategy candidate because it determines the firm’s capacity growth, technology roadmap, and cash‑flow profile; large, front‑loaded CapEx creates financing risk and influences decisions about location, supply‑chain resilience, and the timing of product launches. Understanding CapEx also helps evaluate the trade‑off between building in‑house power versus purchasing grid services, especially in regions with volatile electricity markets."
+  },
+  {
+    "term": "GRID",
+    "aliases": [
+      "GRID ETF",
+      "Smart Grid Infrastructure Fund"
+    ],
+    "topic": "main",
+    "short": "GRID is the ticker symbol for an exchange‑traded fund that tracks companies involved in smart‑grid and clean‑energy infrastructure.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
+  },
+  {
+    "term": "ETF",
+    "aliases": [],
+    "topic": "main",
+    "short": "An ETF is an investment product that trades on an exchange like a stock and holds a diversified basket of assets.",
+    "long": "An exchange‑traded fund (ETF) is a pooled investment product that is bought and sold on a stock exchange throughout the trading day, just like an individual share. It holds a diversified basket of assets—stocks, bonds, commodities, or a mix—according to a predefined index or strategy. For a chip‑maker, ETFs that track smart‑grid or energy‑transition themes give insight into how capital is flowing to suppliers of power‑electronics, battery management, and advanced packaging. Because ETFs must disclose holdings daily, they act as a transparent barometer of market sentiment, helping strategy teams gauge which technologies are gaining investor confidence and may affect component demand or supply‑chain risk.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
+  },
+  {
+    "term": "UCITS",
+    "aliases": [
+      "UCITS"
+    ],
+    "topic": "main",
+    "short": "UCITS is a European regulatory framework that sets common rules for mutual funds and ETFs sold to retail investors.",
+    "long": "Undertakings for Collective Investment in Transferable Securities (UCITS) is a set of EU directives that harmonise the rules for mutual funds and ETFs sold to retail investors across Europe. The framework imposes strict limits on portfolio concentration, liquidity, leverage and risk‑management, and requires regular, public disclosure of holdings and performance. For a semiconductor fab strategist, a UCITS‑compliant smart‑grid ETF provides a vetted, low‑risk vehicle that aggregates exposure to a wide range of equipment makers, software providers and grid‑services firms. Because the fund must meet EU transparency standards, its composition can be monitored in near real‑time, allowing the fab team to track emerging demand for power‑management chips, advanced interconnects and other components tied to grid modernization.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
+  },
+  {
+    "term": "WIRE",
+    "aliases": [
+      "WIRE ETF"
+    ],
+    "topic": "main",
+    "short": "WIRE is the ticker symbol for a European‑listed UCITS ETF focused on electrification and smart‑grid technologies.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
+  },
+  {
+    "term": "ST",
+    "aliases": [],
+    "topic": "main",
+    "short": "ST indicates that a security is listed on the primary stock exchange of Sweden.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
+  },
+  {
+    "term": "SASG26",
+    "aliases": [],
+    "topic": "main",
+    "short": "SASG26 is a reference code for a national smart‑grid development program targeting completion by 2026.",
+    "by": "openai/gpt-oss-20b on Groq (free tier)",
+    "at": "2026-12-17"
   }
 ]
