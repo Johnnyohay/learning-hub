@@ -2,10 +2,10 @@
   {
     "id": "generation",
     "heat": 1,
-    "state": "Radiant has received DOE authorization to advance its Kaleidos microreactor, the only microreactor cleared for a historic full‑power test. The startup aims to replace diesel generators with portable, plug‑in nuclear reactors.",
-    "money": "Key Financials: DOE authorization paves the way for potential funding, but specific amounts have not been disclosed.",
-    "watch": "Watch for the upcoming full‑power test schedule and any regulatory approvals that will determine commercial viability.",
-    "briefedAt": "2026-12-10T01:17:53.867Z"
+    "state": "Radiant has received DOE authorization to advance its Kaleidos microreactor, the only microreactor cleared for a historic full‑power test. The startup aims to replace diesel generators with portable, plug‑in nuclear reactors. OX2 plans to couple Finnish wind farms with 1.1 GWh of battery storage to improve grid reliability.",
+    "money": "DOE authorization opens potential funding pathways for Radiant, though specific amounts remain undisclosed. OX2’s battery integration likely involves capital investment, but the story does not disclose funding details.",
+    "watch": "Monitor Radiant’s full‑power test schedule and any subsequent regulatory approvals that will determine commercial viability. Also watch for OX2’s progress on deploying the 1.1 GWh battery system and any regulatory or market signals that could affect its deployment.",
+    "briefedAt": "2026-12-18T16:38:42.178Z"
   },
   {
     "id": "transmission",
@@ -17,15 +17,15 @@
   },
   {
     "id": "storage",
-    "heat": 3,
-    "state": "China has recently connected a 100 MW/400 MWh grid‑forming vanadium flow battery storage plant, marking a significant deployment of flow battery technology in the country. The plant is designed to provide grid‑forming capabilities, enhancing stability and resilience of the local grid. Meanwhile, Fast Company reports a surge in incidents where grid‑scale battery storage sites have exploded or burned, highlighting growing safety concerns around large‑scale battery installations.",
-    "money": "Key Financials: The 100 MW/400 MWh vanadium flow battery plant represents a substantial capital investment, though specific cost figures are not disclosed in the article. The rising number of battery storage incidents could increase insurance premiums and regulatory compliance costs for operators, potentially raising the overall cost of deploying grid‑scale battery projects.",
-    "watch": "What to Watch: Monitor regulatory responses to battery storage safety incidents and any new safety standards or inspection regimes that may be introduced. Track how these developments affect the cost and feasibility of future grid‑scale battery deployments.",
-    "briefedAt": "2026-12-10T01:17:54.196Z"
+    "heat": 1,
+    "state": "China has connected a 100 MW/400 MWh grid‑forming vanadium flow battery storage plant, the first of its kind in the country. France's battery storage market is advancing, driven by increased demand for ancillary services and grid flexibility, according to recent market data. In Germany, a firm is offering support for battery storage projects in the LESCO and MEPCO regions to address surplus solar power and grid constraints.",
+    "money": "The 100 MW/400 MWh vanadium flow battery plant represents a significant capital investment, though the article does not disclose exact costs. The rise in battery storage incidents reported by Fast Company could lead to higher insurance premiums and regulatory compliance expenses for operators, potentially raising the overall cost of deploying grid‑scale battery projects.",
+    "watch": "Monitor regulatory responses to battery storage safety incidents and any new safety standards or inspection regimes that may be introduced. Track how France's growing ancillary services demand and German support initiatives influence market dynamics and project feasibility.",
+    "briefedAt": "2026-12-18T16:38:29.300Z"
   },
   {
     "id": "gridmodernization",
-    "heat": 5,
+    "heat": 4,
     "state": "The First Trust NASDAQ Clean Edge Smart Grid Infrastructure ETF (GRID) trades at $160.62 and its short interest rose 198.6% as of Dec 12 2026. The Xtrackers Electrification Technologies & Smart Grid UCITS ETF (WIRE.ST) holds about $800 million in assets with a 0.45% expense ratio. Hitachi Energy’s Saudi Arabia Smart Grid 2026 (SASG26) plan calls for a $10 billion investment to integrate roughly 30 GW of renewable capacity. The global smart‑grid cybersecurity market is projected to reach US$41.18 billion, while the Japan smart‑grid market is expected to reach US$372.43 billion. Canada has announced new smart‑grid technology investments, and Tata Power‑DDL signed a five‑year MoU with Bhutan Power Corporation to advance smart‑grid cooperation. AI‑driven grid management is being piloted in Australia to reduce losses by about 5%, and Hanoi is accelerating digitalization and building a smart grid.",
     "money": "Key Financials: GRID price $160.62; WIRE.ST assets $800 million; Saudi project budget $10 billion; cybersecurity market forecast $41.18 billion; Japan market forecast $372.43 billion.",
     "watch": "Watch investor flow into GRID and WIRE.ST as short interest and trading volume fluctuate; monitor progress of the Saudi $10 billion grid upgrade, the Australian AI pilot results, and Hanoi’s digitalization milestones, as well as Canada’s new smart‑grid investment and the Bhutan MoU.",

@@ -138,23 +138,23 @@
      "url": "https://www.energycentral.com/intelligent-utility-qck4sqsl/post/call-for-authors-for-the-third-edition-of-a-smart-grid-grid-cGeeDv8VF4t0WYi"
     }
    ],
-   "lesson": "Transmission congestion means the wires that move electricity cannot carry more power because they are at their limit. When this happens, the price of electricity rises and some power may be cut back. The definition comes from the learner’s site [Transmission Congestion: When electricity cannot flow freely through the transmission network because of limited line capacity, causing price spikes and curtailments.].\n\nLine loss is the energy that disappears as heat while electricity travels along a wire. The longer the distance, the more loss, and the higher the cost for a factory that draws power far from the source.\n\nGrid topology describes how generators, transmission lines, and substations are arranged. A simple “hub‑spoke” layout can create bottlenecks if many users connect to the same hub.\n\nN-1 reliability is a rule that the grid must stay stable even if any single component (a line or a transformer) fails. Planners keep extra capacity so that losing one element does not cause outages.\n\nThe interconnection queue is the line‑up of projects waiting to tie into the transmission system. A fab must wait its turn, and the waiting time adds uncertainty to cost planning.\n\nExample: A chip maker looks at a site near a major substation in Brazil. The region recently announced a BRL 84 million transmission upgrade to relieve congestion [ISA Energia Brasil stock: BRL 84 million transmission upgrade]. The fab would face high line loss if it built far from the upgrade, and it would have to join the interconnection queue. The company must check that the grid can meet N-1 reliability after the upgrade before committing to the location.",
+   "lesson": "Transmission congestion occurs when a power line cannot carry more electricity because its capacity is full. The result is higher prices and sometimes the need to cut back generation. Line loss is the energy that turns into heat as electricity travels through wires; longer or heavily loaded lines lose more power. Grid topology describes how generators, substations, and transmission lines are arranged and connected. N-1 reliability is a safety rule that the grid must keep operating even if any single component fails. An interconnection queue is the waiting list of projects that want to connect to the transmission system; projects move forward as capacity becomes available.\n\nA fab that uses many megawatts of power must consider these factors. If a site sits behind a congested corridor, the utility may charge a congestion premium or delay the connection. For example, the 2026-12-17 MidAmerican Energy plan to upgrade transmission in Buena Vista County aims to relieve congestion and lower costs for new industrial loads [Storm Lake Radio].\n\nWhen evaluating locations, map the grid topology to see how many lines link the site to generation hubs. Estimate line loss; a site far from the source may see 3‑5% loss, raising electricity bills. Check the interconnection queue; a long queue can add years to the build schedule. Finally, verify that the local utility can meet N-1 reliability, ensuring the fab will not lose power if a nearby line trips. Balancing these factors helps choose a cost‑effective fab location.",
    "check": [
     {
-     "q": "What is transmission congestion and why does it matter for a fab’s electricity cost?",
-     "a": "Transmission congestion is when transmission lines reach their capacity, causing price spikes and possible curtailments. A fab then pays higher electricity rates or may face supply limits, raising operating costs."
+     "q": "What is transmission congestion and why does it matter for a new fab?",
+     "a": "Transmission congestion is when a line reaches its capacity, causing price spikes and possible curtailments. A fab may face higher electricity costs or delayed connection if built in a congested area."
     },
     {
-     "q": "How do line loss and grid topology together affect the choice of fab location?",
-     "a": "Line loss grows with distance, so a layout that forces power to travel far (grid topology) increases energy waste and cost. A site close to strong transmission paths reduces loss and improves reliability."
+     "q": "Name two grid‑related factors a fab planner should examine before site selection.",
+     "a": "The planner should look at line loss (energy lost as heat) and the interconnection queue length, as both affect operating cost and project timing."
     }
    ],
    "ask": [
-    "How would you evaluate the length of time a fab might wait in the interconnection queue for a given region?",
-    "What data would you need to confirm N-1 reliability after a planned transmission upgrade?",
-    "How could a fab mitigate the financial impact of line loss in a congested grid?"
+    "How does N-1 reliability influence the risk profile of a fab location?",
+    "What strategies can a fab use to mitigate line loss costs?",
+    "How might upcoming transmission upgrades, like the one in Buena Vista County, change a site's attractiveness?"
    ],
-   "writtenAt": "2026-12-10T01:19:05.009Z",
+   "writtenAt": "2026-12-18T16:38:44.123Z",
    "by": "openai/gpt-oss-20b on Groq (free tier)"
   },
   {
@@ -381,17 +381,17 @@
     },
     {
      "kind": "story",
+     "title": "Tata Power-DDL signs five-year MoU with Bhutan Power Corporation for smart grid, metering and EV charging cooperation",
+     "date": "2026-12-17",
+     "source": "PropNewsTime",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSEZmQjlaeFBubVVNYUhxUko5QUppNVRIZVUzUVc0YWRXWUdIR1lkOFJvSXdLYlNLOWlhdDJLSUJ1OWtMUkVvNndKTmx4UG14OWNLaFRyWXZNbkVBa3RVQ0ZSSGVoSGg1R3JVbE1yNkpHZ0JPZVctN21hdGRENDdxdXlTUUpUTHc2Ujh4T05RTTRQdGRNa3RPbTVHQXpHdlhMaGltd1FuYkpybDZYMG9mTlhsRUg0b3B5dm1SZGZvSjBnN2tCc1gzYmRPakFDc0c4Z0RrdjNZX1F0bGtRLW5zNmNPNlZjbzR3MFpqWlFpaDZxRWgzNTVpU0xkWVQ?oc=5"
+    },
+    {
+     "kind": "story",
      "title": "Government of Canada - Canada invests in smart grid technology for more reliable and affordable electricity",
      "date": "2026-12-16",
      "source": "Education News Canada",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxON3dvUjEyOFhUbURaa0pVeXBRUDBzdFNpSkx5eTZDN0ZDQjV5UXQyVFZPZzJKYmZtSmdLYk1iVXlPdkh0NXlNaWMtY012bEFUbjA5ck01czdGcGpULTRzSThpQW1FVy1HazU0aVlOaC1qX0pfMjBoemFRajVhTVRXU01VcXU5SEIzLWNkOHNsSHdPY2tVYmx1dXZDQTl0UVMzNDhVSGVtNTVhWnJBZm5PUEMxajVBOVV5Ujd3QUQ1SzFBM0xHRlVVZVpqVTFKNFBPYmozQmhnNzhJb1ExV0FrM0Etc0VjeExucDNaRG5tNjFLRUFGRVUyTi1R?oc=5"
-    },
-    {
-     "kind": "story",
-     "title": "Tata Power-DDL Signs Five-Year MoU With Bhutan Power Corporation To Advance Smart Grid And Technical Cooperation",
-     "date": "2026-12-16",
-     "source": "SolarQuarter",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUmhueW1HZFF0ZnUyd19NbVZsUEF1SXVwbUt5dmpUa1lXLW8yajdlZGNrYm44NFVsZlNmQ1VLQUxwOTBYU3FhZFBmZHdCM2ZoTU5EUk5RLWFKNnEwSkZMUHFiaTB6MnBTdTREUnBtdFVXU2NGRDNENlo5REZCQVJ4YmdCQVNJY2VHLXZfVTlRUHRoTkNIUVA2SjhXOVlaalB5VkIzWlIwRG00NFdRVHkwbDR5RVJhTU1fOEJfcDBXMnRfVE5aeHA4R3JMM2tmcVh2UmJVSV8wb2VZb3NwR25abFVUdw?oc=5"
     },
     {
      "kind": "story",
