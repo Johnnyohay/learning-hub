@@ -1,12 +1,32 @@
 [
  {
+  "id": "zFegYJfh8z0",
+  "title": "Decoding the AGP: Making sense of CGM",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-18T05:55:59+00:00",
+  "short": false,
+  "views": 314,
+  "desc": "Continuous glucose monitoring (CGM) provides a wealth of glucose information, but knowing where to start can sometimes feel overwhelming."
+ },
+ {
+  "id": "CdoeK3YU0cs",
+  "title": "High-Risk Localized Prostate Cancer: Navigating Perioperative Evidence",
+  "channel": "Medscape",
+  "topic": "approvals",
+  "d": "2026-12-17T20:56:23+00:00",
+  "short": false,
+  "views": 197,
+  "desc": "In this livestreamed discussion, Dr. Christian J. Gratzke and Dr. Tamim Niazi examine new clinical trial data on androgen receptor pathway inhibitors (ARPIs) in high-risk localized prostate cancer presented at this year's ESMO."
+ },
+ {
   "id": "aVH85x-kl3E",
   "title": "Hemophilia at the Crossroads: New Evidence for Individualized Care",
   "channel": "Medscape",
   "topic": "approvals",
   "d": "2026-12-17T11:40:02+00:00",
   "short": false,
-  "views": 284,
+  "views": 371,
   "desc": "Miss out on #ASH26? We have you covered check out this event. A case-based symposium that is designed to help healthcare professionals interpret and apply clinically relevant evidence to individualized treatment decisions for persons with hemophilia."
  },
  {
@@ -16,7 +36,7 @@
   "topic": "approvals",
   "d": "2026-12-16T20:47:47+00:00",
   "short": false,
-  "views": 355,
+  "views": 375,
   "desc": "Join us for Avoiding Clinical Surprises: Early Predictors of Parkinson’s Disease Psychosis."
  },
  {
@@ -26,18 +46,8 @@
   "topic": "approvals",
   "d": "2026-12-16T20:44:36+00:00",
   "short": true,
-  "views": 101,
+  "views": 143,
   "desc": "Having IBS doesn't mean the holidays have to be stressful. Structured, flexible, and personalized guidance can help reduce symptoms in IBS patients while still allowing room to enjoy holiday festivities and foods. How do you counsel patients with IBS before the holiday season?"
- },
- {
-  "id": "CdoeK3YU0cs",
-  "title": "High-Risk Localized Prostate Cancer: Navigating Perioperative Evidence",
-  "channel": "Medscape",
-  "topic": "approvals",
-  "d": "2026-12-16T13:58:10+00:00",
-  "short": false,
-  "views": 0,
-  "desc": "In this livestreamed discussion, Dr. Christian J. Gratzke and Dr. Tamim Niazi examine new clinical trial data on androgen receptor pathway inhibitors (ARPIs) in high-risk localized prostate cancer presented at this year's ESMO."
  },
  {
   "id": "zEphN9HIEXo",
@@ -46,7 +56,7 @@
   "topic": "approvals",
   "d": "2026-12-16T13:50:01+00:00",
   "short": false,
-  "views": 368,
+  "views": 384,
   "desc": "Miss out on #ASH26? We have you covered check out this event. Elevate your clinical practice by attending this high-impact, 90-minute symposium featuring renowned multiple myeloma (MM) experts Dr C. Ola Landgren, Dr Sikander Ailawadhi, and Dr Noopur Raje."
  },
  {
@@ -56,7 +66,7 @@
   "topic": "approvals",
   "d": "2026-12-15T20:06:44+00:00",
   "short": true,
-  "views": 83,
+  "views": 88,
   "desc": "How do you approach MASLD monitoring in your diabetic patients? #medscape #MASLD #diabetes #hepatology #endocrinology #metabolichealth #clinicalinsights #healthcareprofessionals"
  },
  {
@@ -66,7 +76,7 @@
   "topic": "approvals",
   "d": "2026-12-15T11:00:20+00:00",
   "short": false,
-  "views": 240,
+  "views": 251,
   "desc": "Matthew Frank Watto, MD, and Paul Nelson Williams, MD, review practical clinical updates on Lyme disease diagnosis and management, featuring insights from infectious disease specialist Sophie Woolston, MD."
  },
  {
@@ -76,7 +86,7 @@
   "topic": "approvals",
   "d": "2026-12-15T00:24:29+00:00",
   "short": false,
-  "views": 213,
+  "views": 216,
   "desc": "This live social media discussion will explore the frontline realities of obstructive sleep apnea (OSA), bridging primary care practice with specialized sleep medicine expertise to raise early clinical suspicion."
  },
  {
@@ -96,7 +106,7 @@
   "topic": "approvals",
   "d": "2026-12-14T17:50:41+00:00",
   "short": true,
-  "views": 241,
+  "views": 252,
   "desc": "Ketogenic diets can produce quick weight loss with early glycemic and blood pressure improvements, but long-term cardiovascular safety data are still lacking."
  },
  {
@@ -106,7 +116,7 @@
   "topic": "approvals",
   "d": "2026-12-13T21:20:23+00:00",
   "short": true,
-  "views": 104,
+  "views": 105,
   "desc": "What does the evidence actually say about creatine? @thecurbsiders break down where the research stands—from high-intensity performance gains to unproven brain health claims. Watch the full video for key takeaways for your practice!"
  },
  {
@@ -116,7 +126,7 @@
   "topic": "approvals",
   "d": "2026-12-12T22:43:31+00:00",
   "short": true,
-  "views": 63,
+  "views": 69,
   "desc": "Vice City is a fictional place, but many of the issues GTA 6 calls out are very real. STAT's Bob Herman explains how the game reflects how many Americans feel about the U.S. health care system."
  },
  {
@@ -126,7 +136,7 @@
   "topic": "approvals",
   "d": "2026-12-12T19:41:09+00:00",
   "short": true,
-  "views": 184,
+  "views": 186,
   "desc": "With Step 1 transitioning to pass/fail, the stakes for Step 2 have never been higher."
  },
  {
@@ -136,7 +146,7 @@
   "topic": "approvals",
   "d": "2026-12-12T17:30:08+00:00",
   "short": false,
-  "views": 511,
+  "views": 512,
   "desc": ""
  },
  {
@@ -146,7 +156,7 @@
   "topic": "approvals",
   "d": "2026-12-12T11:15:47+00:00",
   "short": false,
-  "views": 431,
+  "views": 434,
   "desc": "Acknowledging the Rare: Navigating Diagnostic and Therapeutic Complexities in Rare Hematologic Disorders"
  },
  {
@@ -236,7 +246,7 @@
   "topic": "approvals",
   "d": "2026-12-11T09:15:01+00:00",
   "short": false,
-  "views": 3581,
+  "views": 3667,
   "desc": "Like nearly 60 million people worldwide, I’ve been playing the new “Grand Theft Auto” video game since it was released last month."
  },
  {
@@ -360,16 +370,6 @@
   "desc": "Explore the rationale for earlier seizure termination, the REST paradigm, and the role of multidisciplinary care teams in identifying appropriate candidates and educating patients and caregivers on timely intervention."
  },
  {
-  "id": "zFegYJfh8z0",
-  "title": "Decoding the AGP: Making sense of CGM",
-  "channel": "Medscape",
-  "topic": "approvals",
-  "d": "2026-12-07T16:06:03+00:00",
-  "short": false,
-  "views": 0,
-  "desc": "Continuous glucose monitoring (CGM) provides a wealth of glucose information, but knowing where to start can sometimes feel overwhelming."
- },
- {
   "id": "qY9Vp6eQQas",
   "title": "Maximize Your STEP-Dedicated Study Time in Med School",
   "channel": "Medscape",
@@ -436,7 +436,7 @@
   "topic": "approvals",
   "d": "2026-11-20T19:40:18+00:00",
   "short": false,
-  "views": 1042,
+  "views": 1045,
   "desc": "At a panel discussion on a STAT stage at HLTH, a health technology conference in Las Vegas, Epic’s executives for the first time responded directly to a STAT investigation that found the company is undercutting competition by selectively withholding data access needed by rival…"
  },
  {
@@ -446,7 +446,7 @@
   "topic": "approvals",
   "d": "2026-11-19T01:47:28+00:00",
   "short": true,
-  "views": 366,
+  "views": 372,
   "desc": "App developers allege that Epic, the dominant electronic health record company, makes it harder than it should be to integrate their tools for patients and hospitals."
  },
  {
@@ -516,7 +516,7 @@
   "topic": "approvals",
   "d": "2026-10-30T08:15:10+00:00",
   "short": false,
-  "views": 900,
+  "views": 902,
   "desc": "For this week’s STATus report, I report from arguably the birthplace of American democracy, and my hometown, Boston. What better place is there to be ahead of next week’s midterm elections?"
  },
  {
@@ -536,7 +536,7 @@
   "topic": "approvals",
   "d": "2026-10-28T14:25:01+00:00",
   "short": true,
-  "views": 108,
+  "views": 109,
   "desc": "When Epic announces a competing feature—even without a release date—companies developing that product can find themselves “chilled out of the market.”"
  },
  {
@@ -556,7 +556,7 @@
   "topic": "approvals",
   "d": "2026-10-23T20:00:14+00:00",
   "short": true,
-  "views": 117957,
+  "views": 118086,
   "desc": "STAT health reporters discuss Nathan Fielder's interview style in his new Elizabeth Holmes documentary."
  },
  {

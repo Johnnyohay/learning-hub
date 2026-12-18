@@ -1,5 +1,186 @@
 [
   {
+    "id": "u-20261218-antibiotics-vol-15-pages-1299-azithromycin-in-dent",
+    "d": "2026-12-18",
+    "title": "Antibiotics, Vol. 15, Pages 1299: Azithromycin in Dentistry: A Critical Review of Clinical Evidence, Guideline Recommendations, and Antimicrobial Stewardship Trade-Offs",
+    "body": "Background/Objectives: Azithromycin is used in several areas of dental practice because of its convenient dosing, prolonged tissue persistence, accumulation in periodontal tissues and activity against selected oral microorganisms.",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1299",
+      "q": "research"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-antibiotics-vol-15-pages-1296-interpretable-xgboos",
+    "d": "2026-12-18",
+    "title": "Antibiotics, Vol. 15, Pages 1296: Interpretable XGBoost Improves Antimicrobial Resistance Prediction of Difficult-to-Predict Phenotypes in Klebsiella pneumoniae",
+    "body": "Background/Objectives: Klebsiella pneumoniae is a major cause of healthcare-associated infections and exhibits high levels of antimicrobial resistance to critical antibiotics, including carbapenems and third-generation cephalosporins.",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Antibiotics (MDPI, open access)",
+      "u": "https://www.mdpi.com/2079-6382/15/12/1296",
+      "q": "research"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-novo-nordisk-valuation-sits-at-a-low-level-as-new-",
+    "d": "2026-12-18",
+    "title": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+    "body": "Novo Nordisk Valuation Sits at a Low Level as New Drug Approval and Competitive Pressure Coexist",
+    "why": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+    "sectors": [
+      "approvals"
+    ],
+    "type": "News",
+    "companies": [
+      "Novo Nordisk Valuation"
+    ],
+    "src": {
+      "t": "NAI500",
+      "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSmUxRThyNXNzNV9Xd01WSnBiSE1oVlRMNmU5R3Ztdm96eS1iMEVmR0NCUEd5NW5JNGRKalprdFBMQ0F0emtieXk4NHVrSXJWNHdaRUhzWlFkR0htX3RwbVlCRmxoZ2kxQUpGNlFmTVBHMGVZOVpMYVBzVHN5VzlLTF9JeVlFMzZYQjE1TVhuTEhScWlCYURNNHotUG9EWElVWmhCWUNYT0l0TUVTZUQ2UGRNTy1SVUs3VHFzUHppa0xyMlhlc1RzTg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": [
+      "Novo Nordisk Valuation"
+    ]
+  },
+  {
+    "id": "u-20261218-alphamab-oncology-s-bispecific-adc-jskn022-wins-fd",
+    "d": "2026-12-18",
+    "title": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+    "body": "Alphamab Oncology's Bispecific ADC JSKN022 Wins FDA Approval for U.S. Clinical Trial Application",
+    "why": "Shows which new therapies become available and which generics enter the market, affecting prescribing and pricing.",
+    "sectors": [
+      "approvals"
+    ],
+    "type": "Approval",
+    "companies": [
+      "U.S. Food and Drug Administration",
+      "Alphamab Oncology",
+      "FDA"
+    ],
+    "src": {
+      "t": "BigGo Finance",
+      "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wM2Ywb201bTg4NnZ1QWJkek54X2VaWkwxWHpBSUZnQWk2VndPYzhSbmVRXzZucm5PbVh6UVk0OE1abW1HV2lzQzg0cUlmZXhoUV83elctaUtLcGdHbno1TVYzZmRkcy1waHBCS2Jaczlqb2pXVkE?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": [
+      "Alphamab Oncology",
+      "FDA"
+    ]
+  },
+  {
+    "id": "u-20261218-uk-regulators-escalate-lung-drug-recall-as-safety-",
+    "d": "2026-12-18",
+    "title": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+    "body": "UK regulators escalate lung drug recall as safety reports flag 2 'fatalities'",
+    "why": "Highlights risks to patients and potential market impact for the product.",
+    "sectors": [
+      "safetyrecalls"
+    ],
+    "type": "Recall",
+    "companies": [],
+    "src": {
+      "t": "Fierce Pharma",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU1BxWVlWM1NJbS00VXpGcVBNVmFQTTJaVkhUTGxuY0xZUW1YaEp1YUVNT1E4SXJwdFVka0JSeTl1NTFiRzJ1Tkt5ODFLd002RFA2Q2hRUWdGYUszY1dMU2MyZ0JTX3k5UFVtVm5QYUNkbndMMG1VNjJvcjdfcVdobldSSFdXN3FmMDZXVHVTenltU1lCUmhvVG9qX2ZQZjdhRzFQRWxJMjVEVU9yNk83LXUxWGJMZw?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-fibrobiologics-raises-1-9-million-ahead-of-interim",
+    "d": "2026-12-18",
+    "title": "FibroBiologics Raises $1.9 Million Ahead of Interim Diabetic Foot Ulcer Clinical Trial Results",
+    "body": "FibroBiologics Raises $1.9 Million Ahead of Interim Diabetic Foot Ulcer Clinical Trial Results",
+    "why": "Provides insight into therapeutic value and potential shifts in prescribing.",
+    "sectors": [
+      "clinicalevidence"
+    ],
+    "type": "Clinical",
+    "companies": [],
+    "src": {
+      "t": "Yahoo Finance",
+      "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ1NuN3N0WTNKZHhnSVpWMVZFSmx1dlV4OXpOU0FvTElvV2xvVXUzOHA2SzM4YTNGeTVOakY0QVJ1Z29EMUJlMWZXNFh1OGU3OUZibGdPRTZMdlh3VktKRWFqTEMwTVkwQnhWV21qclRTdEwyU083RE5NekY2Ty1waExFQ2h4WnFhV0UyRUNIeFdiN2FZOEtfY1N3?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261218-infex-therapeutics-wins-gbp-1m-from-iicon-to-run-e",
+    "d": "2026-12-18",
+    "title": "Infex Therapeutics wins GBP 1m from iiCON to run early-stage antimicrobial resistance platform",
+    "body": "Infex Therapeutics wins GBP 1m from iiCON to run early-stage antimicrobial resistance platform",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "Infex Therapeutics",
+      "iiCON"
+    ],
+    "src": {
+      "t": "AllSci",
+      "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0FJSk1SNE4xcmRzQXdHYlBMVUwzaEtuczN1b2pzbndyOXJLQXNCQ1NoUlBVVWJDendKS1MyVHRhSVk3cDhuNFpCdldzeWdNTklvNkZ2RXZualNzZElvQzVPdFpEQWs1TlIxNFZmWmg3dWR3WHNsV0FlVzBOTGh5cG0zNWo?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": [
+      "Infex Therapeutics",
+      "iiCON"
+    ]
+  },
+  {
+    "id": "u-20261218-ama-warns-of-antimicrobial-resistance-after-salmon",
+    "d": "2026-12-18",
+    "title": "AMA warns of antimicrobial resistance after salmon pen antibiotics",
+    "body": "AMA warns of antimicrobial resistance after salmon pen antibiotics",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [
+      "AMA"
+    ],
+    "src": {
+      "t": "The Saturday Paper",
+      "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZUlwcnlnenBWeVZBdWY2UmhQUDQxbkgxX1M4T0loaGhKSnltV19ZenExTTNJdUJBZDBybk9fZmxBbGxIUWJMNkZOZmw1ZnZKWG9QVXV6YTcwRnRpRy1KempUbmxYX3UybG9KRDBfUDZQU29rd3VUSGNMNGVuX2dlMFJhcmZMNFZBT3hqR0tuVHdPR0VmUkNyWWNkcFIzbE5lYW42ZjZXSDZwX2o2OUc0MlkwNGx4QQ?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
+    "auto": true,
+    "orgs": [
+      "AMA"
+    ]
+  },
+  {
     "id": "u-20261217-alpha-tau-receives-fda-approval-to-initiate-first-",
     "d": "2026-12-17",
     "title": "Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT Clinical Trial for Recurrent Brain Metastases",
@@ -354,6 +535,26 @@
       "q": "news"
     },
     "addedAt": "2026-12-17T17:03:26.368Z",
+    "auto": true,
+    "orgs": []
+  },
+  {
+    "id": "u-20261216-about-the-national-antimicrobial-resistance-monito",
+    "d": "2026-12-16",
+    "title": "About the National Antimicrobial Resistance Monitoring System (NARMS)",
+    "body": "About the National Antimicrobial Resistance Monitoring System (NARMS)",
+    "why": "Impacts demand for anti-infectives and informs hospital formulary decisions.",
+    "sectors": [
+      "antimicrobialresistance"
+    ],
+    "type": "News",
+    "companies": [],
+    "src": {
+      "t": "Centers for Disease Control and Prevention | CDC (.gov)",
+      "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9WbS14VFBpTjhNbjYtTGNubHE2NExHcE5NcnZUejE1SnRsa3dGVmhMRHd3NU9LNFFhMzlSdlpxQ3RzMEJhSFFvMGtxVGR6SnlrU2Zvbg?oc=5",
+      "q": "news"
+    },
+    "addedAt": "2026-12-18T16:37:04.656Z",
     "auto": true,
     "orgs": []
   },
