@@ -118,7 +118,7 @@
     "aliases": [
       "Micron Technology Inc."
     ],
-    "latest": "2026-12-09: Top 4 Chip Stocks Reviewed: Broadcom (NASDAQ:AVGO), NVIDIA, Micron or Tokyo Electron, and Which Story Resets Quickest After a Stall?"
+    "latest": "2026-12-18: Micron warns export controls, China slowdown pressuring chip demand"
   },
   {
     "id": "smic",
@@ -148,7 +148,7 @@
     "aliases": [
       "Applied Materials Inc."
     ],
-    "latest": "2026-12-16: Applied Materials India brings in 150 apprentices to build semiconductor talent pipeline"
+    "latest": "2026-12-18: Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears"
   },
   {
     "id": "kla",
@@ -193,7 +193,7 @@
     "aliases": [
       "Qualcomm Incorporated"
     ],
-    "latest": "2026-12-14: Qualcomm Stock Slides As AI Boom Squeezes Smartphone Chip Demand: What's Going On?"
+    "latest": "2026-12-18: Qualcomm Confirms Global Workforce Reductions as Smartphone Chip Demand Remains Subdued"
   },
   {
     "id": "cohere",
@@ -450,7 +450,7 @@
     ],
     "about": "A leading chip designer and manufacturer focusing on AI connectivity and custom silicon solutions, with significant revenue growth driven by data center demand.",
     "aliases": [],
-    "latest": "2026-12-07: Top 5 AI Accelerator and Custom-Silicon Leaders: Nvidia (NASDAQ:NVDA), Broadcom (NASDAQ:AVGO), AMD (NASDAQ:AMD), Marvell Technology (NASDAQ:MRVL), Astera Labs (NASDAQ:ALAB), Which Stands Out for Canadian Investors?",
+    "latest": "2026-12-18: MARVELL TECHNOLOGY (MRVL): Custom Silicon And Data-Centre Connectivity Underpin Ai Growth Narrative — What Investors Are Watching Next",
     "addedAt": "2026-12-07T16:38:00.175Z"
   },
   {
@@ -465,7 +465,7 @@
     ],
     "about": "A top-tier semiconductor equipment manufacturer specializing in lithography tools, facing pressure from TSMC regarding global compute shortages.",
     "aliases": [],
-    "latest": "2026-12-10: Applied Materials Sinks 7%, Lam Research Down 6% as Fed Hike Deepens Chip Selloff",
+    "latest": "2026-12-18: Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
     "addedAt": "2026-12-07T16:38:00.175Z"
   },
   {
@@ -480,7 +480,7 @@
     ],
     "about": "A prominent semiconductor company seeing AI chip demand drive its Q4 earnings expectations and sector upgrade status.",
     "aliases": [],
-    "latest": "2026-12-16: Morgan Stanley Favors Broadcom (AVGO) as Custom Chip Demand and New Customers Increase",
+    "latest": "2026-12-18: BROADCOM (AVGO): Ai Networking And Custom Silicon Remain Key Semiconductor Growth Themes — What Investors Are Watching Next",
     "addedAt": "2026-12-07T16:38:00.175Z"
   },
   {
@@ -569,7 +569,7 @@
     ],
     "about": "Memory and storage solutions provider, manufacturing DRAM, NAND flash, and emerging memory technologies for AI and data center applications.",
     "aliases": [],
-    "latest": "",
+    "latest": "2026-12-18: Micron warns export controls, China slowdown pressuring chip demand",
     "addedAt": "2026-12-15T08:17:35.825Z"
   }
 ]

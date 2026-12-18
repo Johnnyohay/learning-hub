@@ -10,10 +10,10 @@
   {
     "id": "chipdesignnpu",
     "heat": 4,
-    "state": "Amazon is expanding its Trainium3SR and Graviton5 portfolio and secured a $1 billion-plus chip deal that underpins Synopsys’ $14 billion backlog. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell’s $120 billion Google agreement is expected to bring $2.418 billion in Q1 and $2.70 billion in Q2. Hygon unveiled a 290‑billion‑transistor AI accelerator that delivers up to 70 % of the performance of GB300 and a DCU‑4G unit with 288 GB of memory and diamond cooling. LG Innotek is betting 3 trillion won on chip substrates to target the AI accelerator market, and Samsung is in talks with Google about a TPU partnership while MediaTek tests hybrid Intel EMIB with TSMC CoWoS packaging for a new TPU v10.",
-    "money": "Amazon, Synopsys, Intel, Marvell, Broadcom and Hygon are the clear winners, each reporting record deals or revenue growth. Nvidia is losing market share and facing higher rental costs, while AMD remains a challenger but has not yet matched the scale of the incumbents.",
-    "watch": "The next limiting factor will be the supply of high‑bandwidth memory and advanced packaging substrates, as companies like LG Innotek and MediaTek push for EMIB‑CoWoS integration to meet the 38.4 TB/s bandwidth of Huawei’s Ascend 960DT and other high‑performance AI chips.",
-    "briefedAt": "2026-12-16T20:09:41.861Z"
+    "state": "Amazon’s custom silicon portfolio now includes the Trainium3SR and Graviton5 chips, and its $1 billion‑plus deal with Synopsys helped lift Synopsys’s Q4 FY‑2026 backlog to a record $14 billion. Intel’s custom silicon business has reached a $5 billion revenue run rate, while Marvell and Broadcom are both betting on custom silicon and data‑center connectivity to drive AI growth. Hygon announced a 290‑billion‑transistor AI accelerator and a DCU‑4G unit with 288 GB of memory and diamond cooling. LG Innotek is investing 3 trillion won in chip substrates and MediaTek is funding TYLsemi and testing Intel‑EMIB/TSMC‑CoWoS hybrid packaging for a Google TPU v10.",
+    "money": "Winners are Amazon, Synopsys, Intel, Marvell, Broadcom, Hygon and LG Innotek, each reporting record deals, revenue runs or large substrate investments. Nvidia is seeing market‑share pressure as Chinese customers seek H100 chips despite export controls, and AMD remains a challenger without comparable scale. Samsung’s potential TPU partnership with Google could add another winner if the deal materialises.",
+    "watch": "The next bottleneck will be the supply of high‑bandwidth memory and advanced packaging substrates needed for EMIB‑CoWoS and diamond‑cooled AI accelerators. Chiplet ecosystem capacity, especially TYLsemi’s output for MediaTek, will also constrain rollout.",
+    "briefedAt": "2026-12-18T16:39:02.744Z"
   },
   {
     "id": "foundryeconomics",
@@ -30,10 +30,10 @@
   {
     "id": "geopoliticsexportcontrol",
     "heat": 4,
-    "state": "ASML is proposing new NDAA‑based restrictions that would limit the sale of EUV lithography equipment to Chinese firms, tightening the supply of advanced process tools to China. Nvidia’s chip sellers are shifting priority to US buyers as China restrictions tighten, increasing demand from the US side. Yle uncovered more than 300 middlemen shipping Nvidia parts to Russia, most of whom are not on US or EU sanctions lists, exposing a loophole in the supply chain.",
+    "state": "ASML has proposed NDAA‑based restrictions that would limit EUV lithography equipment sales to Chinese firms, tightening advanced process tool supply to China. Nvidia’s chip sellers are shifting priority to US buyers amid these tightening restrictions, increasing US demand. Yle uncovered more than 300 middlemen shipping Nvidia parts to Russia, most of whom are not on US or EU sanctions lists, exposing a loophole. Separately, Nvidia chips reportedly reached China’s military despite the US export ban, and ASML’s supplier Sindhauser Materials was removed from China’s sanctions list.",
     "money": "Winners include US companies such as Nvidia and ASML, which see higher demand and tighter control over their technology. Losers are Chinese chipmakers and Russian importers, who face supply bottlenecks and heightened scrutiny from sanctions enforcement.",
-    "watch": "The next supply limits will hinge on the enforcement of the new NDAA restrictions and potential sanctions on the identified middlemen network, as well as monitoring of EUV equipment export controls and Russian import channels.",
-    "briefedAt": "2026-12-10T01:18:06.837Z"
+    "watch": "The next supply limits will hinge on enforcement of the new NDAA restrictions and potential sanctions on the identified middlemen network, as well as monitoring of EUV equipment export controls and Russian import channels.",
+    "briefedAt": "2026-12-18T16:37:52.939Z"
   },
   {
     "id": "equipmentmaterials",
@@ -46,10 +46,10 @@
   {
     "id": "aidemanddrivers",
     "heat": 4,
-    "state": "TSMC has announced a 10% price hike as chip demand tightens, while Oracle’s cloud revenue surged 146% in Q4, driven by AI data‑center build‑outs. Broadcom shares rose 8.7% on earnings, and SK Hynix stock gained after Micron’s earnings highlighted AI memory demand, but Qualcomm shares fell as AI‑driven smartphone demand wanes. Infineon reports that data‑centre power‑chip demand now exceeds its factory output, and TrendForce projects laser‑chip demand for AI data centres to reach nearly 4.95 billion units by 2031, a 20‑fold increase.",
-    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm and Meta, whose shares slipped or whose data‑center build‑out targets lag. Morgan Stanley now prefers Broadcom as custom‑chip demand and new customers grow.",
-    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs after the U.S. midterms and a projected shortfall of U.S. capacity to meet AI chip demand by 2030, while Japan and Europe’s push for Korean AI chips amid Nvidia GPU shortages may further strain the supply chain.",
-    "briefedAt": "2026-12-17T17:04:31.774Z"
+    "state": "TSMC has raised prices 10% as demand tightens, while Oracle reports its AI data‑center build‑out is fully funded through fiscal 2030 with a $24.4 B cash burn. Micron warns that export controls and a China slowdown are pressuring chip demand, and Infineon notes its data‑centre power‑chip demand now exceeds factory output. TrendForce projects laser‑chip demand for AI data centres to reach 4.95 billion units by 2031, a 20‑fold increase. Qualcomm has confirmed global workforce reductions amid weak smartphone demand.",
+    "money": "Winners this quarter are TSMC, Oracle, Broadcom, and SK Hynix, all posting record revenue or share gains. Losers include Qualcomm, which confirmed global workforce reductions amid weak smartphone demand, and Meta, whose data‑center build‑out targets lag. Morgan Stanley now prefers Broadcom as custom‑chip demand and new customers grow.",
+    "watch": "Supply will next be limited by a slowdown in data‑center build‑outs after the U.S. midterms and a projected shortfall of U.S. capacity to meet AI chip demand by 2030. Japan and Europe’s push for Korean AI chips amid Nvidia GPU shortages may further strain the supply chain.",
+    "briefedAt": "2026-12-18T16:39:15.727Z"
   },
   {
     "id": "competitivelandscape",
