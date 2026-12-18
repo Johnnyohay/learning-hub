@@ -1,5 +1,16 @@
 [
   {
+    "id": "c-20270115-nhs-antibiotic-shortage-continues-into-2027",
+    "d": "2027-01-15",
+    "approx": true,
+    "title": "NHS antibiotic shortage continues into 2027",
+    "why": "Continued shortage could impact patient care and supply chain planning.",
+    "sectors": [
+      "shortages"
+    ],
+    "ref": "u-20261217-fresh-nhs-drug-shortage-warning-as-common-antibiot"
+  },
+  {
     "id": "c-20270120-2027-dtp-marketing-trends-webinar",
     "d": "2027-01-20",
     "approx": false,

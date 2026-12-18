@@ -2,10 +2,10 @@
   {
     "id": "approvals",
     "heat": 5,
-    "state": "Hong Kong has launched a new drug approval system overseen by the Department of Health, aimed at speeding approvals and reducing costs, though specific metrics are not yet disclosed. In the U.S., the FDA approved Ianalumab, a B‑cell biologic, signaling increased demand for manufacturing capacity. A Roswell‑based company also received FDA approval for a rare disease treatment, and Luye Pharma secured supplemental NDA approval for ERZOFRI® (paliperidone palmitate), expanding maintenance dosing options for schizophrenia and schizoaffective disorder. A new law passed on December 13 added $6 billion in funding to accelerate FDA approvals for medical devices and pharmaceuticals.",
-    "money": "Key numbers: $6 billion in new funding to speed FDA approvals; no other monetary figures were reported in the recent approvals.",
-    "watch": "Watch for the official rollout schedule of Hong Kong’s new approval framework, the impact of the $6 billion funding on FDA throughput, and any forthcoming data on capacity demands following the Ianalumab approval.",
-    "briefedAt": "2026-12-16T04:57:15.510Z"
+    "state": "Hong Kong has launched a new drug approval system overseen by the Department of Health, with no metrics yet disclosed. In the U.S., the FDA approved Ianalumab, a B‑cell biologic, and granted approval for Alphamab Oncology’s bispecific ADC JSKN022 to enter a U.S. clinical trial. Alpha Tau received FDA approval to initiate its first Alpha DaRT trial for recurrent brain metastases, while a Roswell‑based company secured approval for a rare disease treatment. Luye Pharma also received supplemental NDA approval for ERZOFRI® (paliperidone palmitate), expanding maintenance dosing options for schizophrenia and schizoaffective disorder.",
+    "money": "Key numbers: $6 billion in new funding added by the December 13 law to accelerate FDA approvals for medical devices and pharmaceuticals.",
+    "watch": "Watch for the official rollout schedule of Hong Kong’s new approval framework, the effect of the $6 billion funding on FDA throughput, and any forthcoming data on capacity demands following the Ianalumab approval.",
+    "briefedAt": "2026-12-18T16:37:42.024Z"
   },
   {
     "id": "shortages",
@@ -17,7 +17,11 @@
   },
   {
     "id": "safetyrecalls",
-    "heat": 1
+    "heat": 4,
+    "state": "UK regulators have escalated a recall of a lung drug after safety reports identified two fatalities linked to the product. The recall is now nationwide and is being monitored closely by health authorities. Separately, Gland Pharma Ltd. has issued a voluntary nationwide recall of its Phytonadione Injectable Emulsion, USP 10 mg/mL, single‑dose ampoules, 1 mL, due to reports that the ampoules break and shatter upon opening.",
+    "money": "Key numbers: the UK recall involves an unspecified number of units, with two confirmed fatalities. Gland Pharma’s recall covers an unspecified quantity of Phytonadione ampoules. No financial impact figures have been released by either regulator or company.",
+    "watch": "Watch for updates on the total number of units recalled in the UK and any additional safety findings. Monitor Gland Pharma’s supply chain adjustments and potential market shortages of Phytonadione injectable products.",
+    "briefedAt": "2026-12-18T16:37:41.477Z"
   },
   {
     "id": "pricingpolicy",
@@ -42,10 +46,10 @@
   {
     "id": "antimicrobialresistance",
     "heat": 3,
-    "state": "AIIMS doctors in Delhi report rising antimicrobial resistance (AMR) in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing, highlighting misuse in primary care. Nigeria’s upcoming AMR summit has 75 countries registered, and President Tinubu has ordered annual AMR reporting from ministers. The UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries, and over 1 million deaths annually are attributed to AMR. European reports now call for a farm‑to‑fork approach and the EU is outlining new strategies to combat AMR, with WHO sounding the alarm and Ethiopia mandating AMR training for health workers.",
-    "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Abuja; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths annually linked to AMR; SEK 36 million research investment in Gothenburg.",
-    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy. Also monitor the outcomes of the new Asia‑Pacific research fund, the adoption of point‑of‑care devices, AI‑driven workshops, and the EU farm‑to‑fork strategy implementation.",
-    "briefedAt": "2026-12-17T17:04:08.936Z"
+    "state": "AIIMS doctors in Delhi report rising antimicrobial resistance in newborns, with increasing treatment failures in neonatal sepsis. A nationwide Italian GP survey shows high self‑reported antibiotic prescribing in primary care. Nigeria’s upcoming AMR summit has 75 countries registered and President Tinubu has ordered annual AMR reports from ministers. The UK has launched a £3 million project in Abuja to tackle AMR, while Africa faces laboratory capacity gaps at 1.4 % in 14 countries, and over 1 million deaths annually are attributed to AMR. European reports now call for a farm‑to‑fork approach and the EU is outlining new strategies to combat AMR, with WHO sounding the alarm and Ethiopia mandating AMR training for health workers.",
+    "money": "Key numbers: 75 countries registered for the Nigeria AMR summit; £3 million UK project in Abuja; 1.4 % laboratory testing capacity in 14 African countries; over 1 million deaths annually linked to AMR; SEK 36 million research investment in Gothenburg; Infex Therapeutics wins GBP 1 million from iiCON to run an early‑stage AMR platform.",
+    "watch": "Watch for the release of Nigeria’s national AMR survey results, the impact of the UK £3 million project, the uptake of new WOAH aquaculture guidelines, and the influence of the Italian GP prescribing survey on policy, as well as the outcomes of the new Asia‑Pacific research fund and the adoption of point‑of‑care devices and AI‑driven workshops.",
+    "briefedAt": "2026-12-18T16:37:42.106Z"
   },
   {
     "id": "markettrends",
